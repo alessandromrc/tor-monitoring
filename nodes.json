@@ -2878,6 +2878,9 @@
     },
     {
         "nickname": "torexitams07a",
+        "exit_address": [
+            "45.66.35.27"
+        ],
         "asn": "AS61125"
     },
     {
@@ -17144,6 +17147,9 @@
     },
     {
         "nickname": "torexitams03a",
+        "exit_address": [
+            "45.66.35.23"
+        ],
         "asn": "AS61125"
     },
     {
@@ -20516,10 +20522,6 @@
     {
         "nickname": "0x12345",
         "asn": "AS24940"
-    },
-    {
-        "nickname": "nixytor",
-        "asn": "AS63949"
     },
     {
         "nickname": "Quintex516",
@@ -24981,7 +24983,6 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.217",
             "198.167.206.218"
         ],
         "asn": "AS39287"
@@ -26449,6 +26450,9 @@
     },
     {
         "nickname": "torexitams05a",
+        "exit_address": [
+            "45.66.35.25"
+        ],
         "asn": "AS61125"
     },
     {
@@ -29839,6 +29843,9 @@
     },
     {
         "nickname": "torexitams00a",
+        "exit_address": [
+            "45.66.35.20"
+        ],
         "asn": "AS61125"
     },
     {
@@ -30085,6 +30092,9 @@
     },
     {
         "nickname": "torexitams09a",
+        "exit_address": [
+            "45.66.35.29"
+        ],
         "asn": "AS61125"
     },
     {
@@ -32830,6 +32840,9 @@
     },
     {
         "nickname": "torexitams04a",
+        "exit_address": [
+            "45.66.35.24"
+        ],
         "asn": "AS61125"
     },
     {
@@ -38557,6 +38570,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "BridgeMcBoatee",
+        "asn": "AS24940"
+    },
+    {
         "nickname": "arelay4u",
         "asn": "AS11351"
     },
@@ -42459,6 +42476,9 @@
     },
     {
         "nickname": "torexitams06a",
+        "exit_address": [
+            "45.66.35.26"
+        ],
         "asn": "AS61125"
     },
     {
@@ -44959,6 +44979,9 @@
     },
     {
         "nickname": "torexitams08a",
+        "exit_address": [
+            "45.66.35.28"
+        ],
         "asn": "AS61125"
     },
     {
