@@ -13277,9 +13277,6 @@
     },
     {
         "nickname": "limitededition",
-        "exit_address": [
-            "89.147.111.87"
-        ],
         "asn": "AS44925"
     },
     {
@@ -21825,10 +21822,6 @@
         "asn": "AS136258"
     },
     {
-        "nickname": "TsukinuWa",
-        "asn": "AS215439"
-    },
-    {
         "nickname": "jubei",
         "asn": "AS701"
     },
@@ -22636,6 +22629,10 @@
             "109.70.100.14"
         ],
         "asn": "AS208323"
+    },
+    {
+        "nickname": "bridge1",
+        "asn": "AS7922"
     },
     {
         "nickname": "Geoff",
@@ -24979,6 +24976,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.156",
             "198.167.206.218"
         ],
         "asn": "AS39287"
@@ -29452,6 +29450,10 @@
             "185.100.87.174"
         ],
         "asn": "AS200651"
+    },
+    {
+        "nickname": "mongolefiere",
+        "asn": "AS4540"
     },
     {
         "nickname": "forest61",
@@ -33955,9 +33957,6 @@
     },
     {
         "nickname": "ArcticFrost",
-        "exit_address": [
-            "89.147.110.251"
-        ],
         "asn": "AS44925"
     },
     {
@@ -48956,10 +48955,6 @@
             "203.55.81.1"
         ],
         "asn": "AS213873"
-    },
-    {
-        "nickname": "MYDSOR4675",
-        "asn": "AS12322"
     },
     {
         "nickname": "tor26",
