@@ -15152,6 +15152,9 @@
     },
     {
         "nickname": "IndianTorMonitor",
+        "exit_address": [
+            "16.171.43.104"
+        ],
         "asn": "AS16509"
     },
     {
@@ -15637,6 +15640,10 @@
     {
         "nickname": "Hxp",
         "asn": "AS208172"
+    },
+    {
+        "nickname": "payitforward7",
+        "asn": "AS24940"
     },
     {
         "nickname": "ForPrivacyNET",
@@ -26469,6 +26476,10 @@
         "asn": "AS31103"
     },
     {
+        "nickname": "Killix",
+        "asn": "AS399646"
+    },
+    {
         "nickname": "relayon1136",
         "asn": "AS60729"
     },
@@ -29327,6 +29338,9 @@
     },
     {
         "nickname": "IndianTorMonitor",
+        "exit_address": [
+            "13.60.40.210"
+        ],
         "asn": "AS16509"
     },
     {
@@ -35796,10 +35810,6 @@
         "asn": "AS207569"
     },
     {
-        "nickname": "977897e9c4",
-        "asn": "AS131160"
-    },
-    {
         "nickname": "DontBeEllison",
         "asn": "AS31898"
     },
@@ -37466,10 +37476,6 @@
     {
         "nickname": "ombpeezy",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "18d6becbd5",
-        "asn": "AS131160"
     },
     {
         "nickname": "myNiceRelay",
@@ -40814,6 +40820,10 @@
     {
         "nickname": "chococookie",
         "asn": "AS20473"
+    },
+    {
+        "nickname": "ObsidianMiddle",
+        "asn": "AS395904"
     },
     {
         "nickname": "Quintex527",
@@ -48011,6 +48021,10 @@
             "141.76.72.140"
         ],
         "asn": "AS680"
+    },
+    {
+        "nickname": "Killix",
+        "asn": "AS399646"
     },
     {
         "nickname": "lsnnt",
