@@ -4450,10 +4450,6 @@
         "asn": "AS31898"
     },
     {
-        "nickname": "MYDSOR467525",
-        "asn": "AS12322"
-    },
-    {
         "nickname": "NTH93R2",
         "exit_address": [
             "192.42.116.93"
@@ -20528,6 +20524,10 @@
         "asn": "AS1136"
     },
     {
+        "nickname": "SniffNode",
+        "asn": "AS9009"
+    },
+    {
         "nickname": "DOOM",
         "asn": "AS3209"
     },
@@ -30346,6 +30346,10 @@
     {
         "nickname": "X224",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "Kalanthia",
+        "asn": "AS5650"
     },
     {
         "nickname": "FromSwedenWithLove",
