@@ -5537,10 +5537,6 @@
         "asn": "AS13030"
     },
     {
-        "nickname": "zgato",
-        "asn": "AS26832"
-    },
-    {
         "nickname": "ryanfragdev",
         "asn": "AS16276"
     },
@@ -11192,7 +11188,7 @@
         "exit_address": [
             "185.93.89.96"
         ],
-        "asn": "AS213790"
+        "asn": "AS199457"
     },
     {
         "nickname": "bender",
@@ -18504,9 +18500,6 @@
     },
     {
         "nickname": "IFuccckdRKNmom",
-        "exit_address": [
-            "86.107.168.59"
-        ],
         "asn": "AS26832"
     },
     {
@@ -33319,7 +33312,7 @@
     },
     {
         "nickname": "bolar",
-        "asn": "AS29695"
+        "asn": "AS25400"
     },
     {
         "nickname": "MyRemoteRelay",
@@ -37786,6 +37779,10 @@
     {
         "nickname": "jdilla",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "PrivateRelay",
+        "asn": "AS204957"
     },
     {
         "nickname": "INSRelay14at5443",
