@@ -1833,7 +1833,10 @@
         "asn": "AS20473"
     },
     {
-        "nickname": "OpenCodeGuard",
+        "nickname": "VincentLasallesCP",
+        "exit_address": [
+            "76.13.125.20"
+        ],
         "asn": "AS47583"
     },
     {
@@ -13867,10 +13870,6 @@
     {
         "nickname": "burtchintusnet",
         "asn": "AS5645"
-    },
-    {
-        "nickname": "dismal",
-        "asn": "AS211619"
     },
     {
         "nickname": "prsv",
@@ -42688,6 +42687,10 @@
         "asn": "AS32338"
     },
     {
+        "nickname": "olMcdonaldhatafarm",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "TorBaconExit",
         "exit_address": [
             "159.195.137.114"
@@ -48216,7 +48219,7 @@
     },
     {
         "nickname": "StickyRelay99",
-        "asn": "AS208172"
+        "asn": "AS215224"
     },
     {
         "nickname": "bigmoe",
