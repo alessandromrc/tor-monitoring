@@ -2546,6 +2546,10 @@
         "asn": "AS22773"
     },
     {
+        "nickname": "aT2BbDi1cDQwwIs4j",
+        "asn": "AS8560"
+    },
+    {
         "nickname": "nfreal",
         "asn": "AS36849"
     },
@@ -35109,6 +35113,10 @@
         "asn": "AS214677"
     },
     {
+        "nickname": "AcadiTorRelay",
+        "asn": "AS7018"
+    },
+    {
         "nickname": "FacadeAliceBob",
         "asn": "AS403102"
     },
@@ -35506,9 +35514,6 @@
     },
     {
         "nickname": "Zoom",
-        "exit_address": [
-            "93.127.143.163"
-        ],
         "asn": "AS401479"
     },
     {
@@ -35517,9 +35522,6 @@
     },
     {
         "nickname": "HKExitAtomic",
-        "exit_address": [
-            "50.114.180.153"
-        ],
         "asn": "AS149440"
     },
     {
@@ -45844,10 +45846,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "DockerTorRelay",
-        "asn": "AS45102"
-    },
-    {
         "nickname": "prsv",
         "asn": "AS20860"
     },
@@ -49136,10 +49134,6 @@
         "asn": "AS20860"
     },
     {
-        "nickname": "DockerTorRelay",
-        "asn": "AS135377"
-    },
-    {
         "nickname": "Herobrine02",
         "asn": "AS30823"
     },
@@ -49560,6 +49554,10 @@
     {
         "nickname": "anion",
         "asn": "AS8560"
+    },
+    {
+        "nickname": "4thMeerkat",
+        "asn": "AS132203"
     },
     {
         "nickname": "dezember",
