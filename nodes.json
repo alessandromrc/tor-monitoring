@@ -14748,6 +14748,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "toradmin",
+        "asn": "AS7922"
+    },
+    {
         "nickname": "Quintex134",
         "exit_address": [
             "204.8.96.114"
@@ -33993,6 +33997,9 @@
     },
     {
         "nickname": "Unnamed",
+        "exit_address": [
+            "61.220.100.193"
+        ],
         "asn": "AS3462"
     },
     {
