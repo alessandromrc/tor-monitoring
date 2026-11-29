@@ -11170,7 +11170,6 @@
     {
         "nickname": "Runaz4",
         "exit_address": [
-            "185.93.89.96",
             "85.155.15.220"
         ],
         "asn": "AS199457"
@@ -20436,10 +20435,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "jailbreakuriphone",
-        "asn": "AS20473"
-    },
-    {
         "nickname": "bob",
         "asn": "AS36849"
     },
@@ -21313,10 +21308,6 @@
             "185.220.101.22"
         ],
         "asn": "AS60729"
-    },
-    {
-        "nickname": "Relay",
-        "asn": "AS3303"
     },
     {
         "nickname": "fadedout",
@@ -24155,6 +24146,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "Start9IPv6Test",
+        "asn": "AS14061"
+    },
+    {
         "nickname": "defconrelay17",
         "asn": "AS7922"
     },
@@ -26485,10 +26480,6 @@
     {
         "nickname": "Reichtagsrelay102",
         "asn": "AS51167"
-    },
-    {
-        "nickname": "ididnteditheconfig",
-        "asn": "AS48753"
     },
     {
         "nickname": "TruthSeeker",
@@ -46722,6 +46713,9 @@
     },
     {
         "nickname": "MoorishArt",
+        "exit_address": [
+            "194.53.137.42"
+        ],
         "asn": "AS9009"
     },
     {
