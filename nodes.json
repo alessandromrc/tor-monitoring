@@ -1833,6 +1833,10 @@
         "asn": "AS20473"
     },
     {
+        "nickname": "OpenCodeGuard",
+        "asn": "AS47583"
+    },
+    {
         "nickname": "NoodlePowered",
         "exit_address": [
             "103.234.62.99"
@@ -26539,10 +26543,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "DETL0002",
-        "asn": "AS8881"
-    },
-    {
         "nickname": "torchlitehost2",
         "asn": "AS215362"
     },
@@ -29361,10 +29361,6 @@
     {
         "nickname": "TensorKex",
         "asn": "AS31898"
-    },
-    {
-        "nickname": "TorExitHostwerk24",
-        "asn": "AS198590"
     },
     {
         "nickname": "mirage",
@@ -32677,10 +32673,6 @@
             "5.2.69.82"
         ],
         "asn": "AS60404"
-    },
-    {
-        "nickname": "DETL0001",
-        "asn": "AS8881"
     },
     {
         "nickname": "jstone",
@@ -37436,6 +37428,10 @@
     {
         "nickname": "BSDrelay10",
         "asn": "AS53667"
+    },
+    {
+        "nickname": "ifsnodede04",
+        "asn": "AS3320"
     },
     {
         "nickname": "kaminsky",
