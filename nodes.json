@@ -11621,10 +11621,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "b6971f656a",
-        "asn": "AS131160"
-    },
-    {
         "nickname": "tordotcissincdotca",
         "asn": "AS5769"
     },
@@ -15532,6 +15528,10 @@
     {
         "nickname": "zcc12",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "IndianTorMonitor",
+        "asn": "AS16509"
     },
     {
         "nickname": "Tartarus5",
@@ -27978,6 +27978,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS138754"
+    },
+    {
         "nickname": "prsv",
         "asn": "AS16276"
     },
@@ -28240,6 +28244,10 @@
     {
         "nickname": "royceda59",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "InVinoVeritas7",
+        "asn": "AS211019"
     },
     {
         "nickname": "Haxalicious",
@@ -33471,6 +33479,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "ImJustLooking",
+        "asn": "AS8447"
+    },
+    {
         "nickname": "0x012",
         "asn": "AS8560"
     },
@@ -35504,6 +35516,9 @@
     },
     {
         "nickname": "Zoom",
+        "exit_address": [
+            "93.127.143.163"
+        ],
         "asn": "AS401479"
     },
     {
@@ -45960,10 +45975,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "a0965604b2",
-        "asn": "AS131160"
-    },
-    {
         "nickname": "NTH164R1",
         "asn": "AS215125"
     },
@@ -47577,10 +47588,6 @@
     {
         "nickname": "ParadiseTorRelay6",
         "asn": "AS42675"
-    },
-    {
-        "nickname": "77245d2311",
-        "asn": "AS131160"
     },
     {
         "nickname": "CryptoCactus",
