@@ -13363,9 +13363,6 @@
     },
     {
         "nickname": "kn3mg8ct7g",
-        "exit_address": [
-            "23.27.169.42"
-        ],
         "asn": "AS149440"
     },
     {
@@ -14716,9 +14713,6 @@
     },
     {
         "nickname": "q7m2xr9k4t",
-        "exit_address": [
-            "166.88.117.52"
-        ],
         "asn": "AS149440"
     },
     {
@@ -14879,10 +14873,6 @@
     {
         "nickname": "Ti0Y2rq4SK",
         "asn": "AS20473"
-    },
-    {
-        "nickname": "59655895aa",
-        "asn": "AS131160"
     },
     {
         "nickname": "Solsticist",
@@ -25087,9 +25077,6 @@
     },
     {
         "nickname": "qc4rrhia8x",
-        "exit_address": [
-            "23.27.176.212"
-        ],
         "asn": "AS149440"
     },
     {
@@ -31469,6 +31456,10 @@
     {
         "nickname": "FigureItOut",
         "asn": "AS29802"
+    },
+    {
+        "nickname": "phobos",
+        "asn": "AS8560"
     },
     {
         "nickname": "Unnamed",
@@ -42695,6 +42686,9 @@
     },
     {
         "nickname": "olMcdonaldhatafarm",
+        "exit_address": [
+            "94.23.204.164"
+        ],
         "asn": "AS16276"
     },
     {
