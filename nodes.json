@@ -6661,6 +6661,10 @@
         "asn": "AS8560"
     },
     {
+        "nickname": "Shadow",
+        "asn": "AS6805"
+    },
+    {
         "nickname": "hai",
         "exit_address": [
             "109.70.100.13"
@@ -6697,10 +6701,6 @@
     {
         "nickname": "hopeforabetterworld",
         "asn": "AS197540"
-    },
-    {
-        "nickname": "SgExitNL100",
-        "asn": "AS211019"
     },
     {
         "nickname": "Quintex488",
@@ -7088,10 +7088,6 @@
     {
         "nickname": "NotAHoneyPot3",
         "asn": "AS31898"
-    },
-    {
-        "nickname": "eclipseX1",
-        "asn": "AS214677"
     },
     {
         "nickname": "Quintex434",
@@ -25530,10 +25526,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "570aefa032",
-        "asn": "AS131160"
-    },
-    {
         "nickname": "larkspursgp",
         "asn": "AS20473"
     },
@@ -30738,10 +30730,6 @@
     {
         "nickname": "noipv6",
         "asn": "AS8560"
-    },
-    {
-        "nickname": "RdpExit01",
-        "asn": "AS214961"
     },
     {
         "nickname": "gibby",
@@ -36885,6 +36873,10 @@
         "asn": "AS11878"
     },
     {
+        "nickname": "smoke",
+        "asn": "AS21100"
+    },
+    {
         "nickname": "jermainedupri",
         "asn": "AS36849"
     },
@@ -38668,10 +38660,6 @@
         "asn": "AS396507"
     },
     {
-        "nickname": "MYITSDEEPLUVAGEVIR",
-        "asn": "AS25693"
-    },
-    {
         "nickname": "NTH60R1",
         "asn": "AS215125"
     },
@@ -40305,6 +40293,9 @@
     },
     {
         "nickname": "LocalenbyITExit",
+        "exit_address": [
+            "172.232.209.254"
+        ],
         "asn": "AS63949"
     },
     {
@@ -44945,10 +44936,6 @@
     {
         "nickname": "RelayUli",
         "asn": "AS8560"
-    },
-    {
-        "nickname": "TusiekAvaHostingRO",
-        "asn": "AS48753"
     },
     {
         "nickname": "Wakako",
