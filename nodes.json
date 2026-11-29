@@ -18965,6 +18965,9 @@
     },
     {
         "nickname": "perpleto9vienna",
+        "exit_address": [
+            "83.141.81.227"
+        ],
         "asn": "AS203273"
     },
     {
@@ -27026,6 +27029,10 @@
         "asn": "AS200651"
     },
     {
+        "nickname": "FRRelay01",
+        "asn": "AS12322"
+    },
+    {
         "nickname": "XRPCMiamiRelay",
         "asn": "AS20473"
     },
@@ -28603,9 +28610,6 @@
     },
     {
         "nickname": "Unnamed",
-        "exit_address": [
-            "38.180.72.186"
-        ],
         "asn": "AS9009"
     },
     {
@@ -37626,10 +37630,6 @@
             "192.42.116.16"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "dkBorderRouter8",
-        "asn": "AS8473"
     },
     {
         "nickname": "waschbaer",
