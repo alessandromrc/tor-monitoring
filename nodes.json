@@ -610,6 +610,9 @@
     },
     {
         "nickname": "onionDAOrel0aded1",
+        "exit_address": [
+            "5.2.79.190"
+        ],
         "asn": "AS60404"
     },
     {
@@ -1351,10 +1354,6 @@
     {
         "nickname": "ChickenCrawl",
         "asn": "AS29802"
-    },
-    {
-        "nickname": "TRANS03",
-        "asn": "AS214677"
     },
     {
         "nickname": "UnredactedBinney",
@@ -22729,6 +22728,10 @@
     {
         "nickname": "spicyavocado",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "icewind",
+        "asn": "AS53667"
     },
     {
         "nickname": "INSRelay37at5443",
@@ -46011,6 +46014,10 @@
     {
         "nickname": "NTH128R1",
         "asn": "AS215125"
+    },
+    {
+        "nickname": "payitforward12",
+        "asn": "AS24940"
     },
     {
         "nickname": "rickrolltroll",
