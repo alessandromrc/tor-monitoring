@@ -23735,10 +23735,6 @@
         "asn": "AS63949"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS7922"
-    },
-    {
         "nickname": "Quintex39",
         "exit_address": [
             "204.8.96.88"
@@ -28150,9 +28146,6 @@
     },
     {
         "nickname": "eden",
-        "exit_address": [
-            "194.55.167.14"
-        ],
         "asn": "AS197648"
     },
     {
@@ -49135,6 +49128,9 @@
     },
     {
         "nickname": "Herobrine02",
+        "exit_address": [
+            "45.91.250.107"
+        ],
         "asn": "AS30823"
     },
     {
