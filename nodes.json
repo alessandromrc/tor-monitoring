@@ -10426,6 +10426,10 @@
         "asn": "AS7922"
     },
     {
+        "nickname": "MetalsAG",
+        "asn": "AS44925"
+    },
+    {
         "nickname": "MathijsRelay",
         "asn": "AS1136"
     },
@@ -17886,6 +17890,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "JustAnotherRelay",
+        "asn": "AS31898"
+    },
+    {
         "nickname": "Quintex567",
         "exit_address": [
             "204.8.96.156"
@@ -20518,6 +20526,9 @@
     },
     {
         "nickname": "SniffNode",
+        "exit_address": [
+            "38.180.72.186"
+        ],
         "asn": "AS9009"
     },
     {
