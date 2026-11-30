@@ -2277,6 +2277,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "j1ke9f",
+        "asn": "AS135377"
+    },
+    {
         "nickname": "thependingduck",
         "asn": "AS29580"
     },
@@ -6845,7 +6849,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "secondMeerkat",
+        "nickname": "2ndMeerkat",
         "asn": "AS132203"
     },
     {
@@ -11622,6 +11626,10 @@
     {
         "nickname": "bigboogie",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "idideditconfig",
+        "asn": "AS51319"
     },
     {
         "nickname": "blacksherif",
@@ -19959,6 +19967,9 @@
     },
     {
         "nickname": "StarDreamMST",
+        "exit_address": [
+            "94.249.177.104"
+        ],
         "asn": "AS215365"
     },
     {
@@ -29333,9 +29344,6 @@
     },
     {
         "nickname": "IndianTorMonitor",
-        "exit_address": [
-            "13.60.40.210"
-        ],
         "asn": "AS16509"
     },
     {
@@ -37554,6 +37562,10 @@
             "185.220.101.26"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS212477"
     },
     {
         "nickname": "ryanlewis",
@@ -48849,6 +48861,9 @@
     },
     {
         "nickname": "MoksedurRahman",
+        "exit_address": [
+            "103.166.187.253"
+        ],
         "asn": "AS137967"
     },
     {
