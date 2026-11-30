@@ -336,10 +336,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "1aa113d78e",
-        "asn": "AS131160"
-    },
-    {
         "nickname": "Quintex159",
         "exit_address": [
             "204.8.96.148"
@@ -1830,9 +1826,6 @@
     },
     {
         "nickname": "VincentLasallesCP",
-        "exit_address": [
-            "76.13.125.20"
-        ],
         "asn": "AS47583"
     },
     {
@@ -8129,11 +8122,10 @@
     },
     {
         "nickname": "artikel5ev10b",
+        "exit_address": [
+            "185.170.114.25"
+        ],
         "asn": "AS197540"
-    },
-    {
-        "nickname": "570aefa032",
-        "asn": "AS131160"
     },
     {
         "nickname": "NTH47R8",
@@ -21296,9 +21288,6 @@
     },
     {
         "nickname": "forest63",
-        "exit_address": [
-            "178.83.122.52"
-        ],
         "asn": "AS207847"
     },
     {
@@ -34422,6 +34411,9 @@
     },
     {
         "nickname": "artikel5ev10",
+        "exit_address": [
+            "185.170.114.25"
+        ],
         "asn": "AS197540"
     },
     {
