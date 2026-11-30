@@ -24795,6 +24795,9 @@
     },
     {
         "nickname": "Antisheep",
+        "exit_address": [
+            "5.255.117.56"
+        ],
         "asn": "AS60404"
     },
     {
@@ -30071,6 +30074,10 @@
         "asn": "AS131160"
     },
     {
+        "nickname": "ifsnodede04",
+        "asn": "AS3320"
+    },
+    {
         "nickname": "NTH102R2",
         "exit_address": [
             "192.42.116.102"
@@ -30287,6 +30294,10 @@
     {
         "nickname": "UmbrelBerlinRelay",
         "asn": "AS3209"
+    },
+    {
+        "nickname": "JohnFilch123",
+        "asn": "AS63023"
     },
     {
         "nickname": "X224",
@@ -35059,10 +35070,6 @@
     {
         "nickname": "asprinCannon",
         "asn": "AS40676"
-    },
-    {
-        "nickname": "RoseOfJericho001",
-        "asn": "AS199654"
     },
     {
         "nickname": "theTorDoor",
@@ -42365,10 +42372,6 @@
     {
         "nickname": "QuasiBakedCup",
         "asn": "AS60191"
-    },
-    {
-        "nickname": "QuietHarbor",
-        "asn": "AS14061"
     },
     {
         "nickname": "CyrrrtRelay",
