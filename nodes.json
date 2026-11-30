@@ -15147,9 +15147,6 @@
     },
     {
         "nickname": "IndianTorMonitor",
-        "exit_address": [
-            "16.171.43.104"
-        ],
         "asn": "AS16509"
     },
     {
@@ -25356,9 +25353,6 @@
     },
     {
         "nickname": "3",
-        "exit_address": [
-            "185.244.149.73"
-        ],
         "asn": "AS60117"
     },
     {
@@ -42884,10 +42878,6 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "zgato",
-        "asn": "AS36352"
     },
     {
         "nickname": "tor107",
