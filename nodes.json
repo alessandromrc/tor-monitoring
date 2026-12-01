@@ -347,6 +347,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "diuqilterces",
+        "asn": "AS8560"
+    },
+    {
         "nickname": "Marvin",
         "asn": "AS16276"
     },
@@ -4931,6 +4935,10 @@
             "185.220.101.174"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "BoingBoing",
+        "asn": "AS30176"
     },
     {
         "nickname": "ForPrivacyNET",
@@ -9592,6 +9600,9 @@
     },
     {
         "nickname": "wippvannwinkle",
+        "exit_address": [
+            "194.53.137.102"
+        ],
         "asn": "AS9009"
     },
     {
