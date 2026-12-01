@@ -8666,6 +8666,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "S0laRisBaY1",
+        "asn": "AS12322"
+    },
+    {
         "nickname": "marquisardtrois",
         "asn": "AS16276"
     },
@@ -12805,6 +12809,9 @@
     },
     {
         "nickname": "quartz",
+        "exit_address": [
+            "5.196.129.57"
+        ],
         "asn": "AS16276"
     },
     {
@@ -14143,10 +14150,6 @@
     {
         "nickname": "middy",
         "asn": "AS64073"
-    },
-    {
-        "nickname": "trusted134anchor",
-        "asn": "AS14061"
     },
     {
         "nickname": "ovhchimaca",
@@ -21958,6 +21961,10 @@
         "asn": "AS24940"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS136258"
+    },
+    {
         "nickname": "strtor02",
         "asn": "AS8560"
     },
@@ -22319,10 +22326,6 @@
     {
         "nickname": "INSRelay15at8443",
         "asn": "AS1205"
-    },
-    {
-        "nickname": "TwiddlyBits",
-        "asn": "AS7018"
     },
     {
         "nickname": "Quintex313",
@@ -25305,7 +25308,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.137"
+            "198.167.206.137",
+            "198.167.206.213"
         ],
         "asn": "AS39287"
     },
@@ -26359,9 +26363,6 @@
     },
     {
         "nickname": "e2bfe70cc1",
-        "exit_address": [
-            "185.186.76.110"
-        ],
         "asn": "AS136258"
     },
     {
