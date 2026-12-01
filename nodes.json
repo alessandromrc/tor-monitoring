@@ -3567,6 +3567,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "sh97CA101R",
+        "asn": "AS1002"
+    },
+    {
         "nickname": "NTH116R7",
         "exit_address": [
             "192.42.116.116"
@@ -4121,6 +4125,10 @@
     {
         "nickname": "svrhost",
         "asn": "AS36352"
+    },
+    {
+        "nickname": "whoelectedthem",
+        "asn": "AS51202"
     },
     {
         "nickname": "Digitalcourage4ipgb",
@@ -4771,6 +4779,10 @@
     {
         "nickname": "Mazetor1",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "whoelectedthem",
+        "asn": "AS51202"
     },
     {
         "nickname": "toradmin",
@@ -23673,6 +23685,10 @@
         "asn": "AS24768"
     },
     {
+        "nickname": "md2026ava0112midl",
+        "asn": "AS48753"
+    },
+    {
         "nickname": "fleelord",
         "asn": "AS36849"
     },
@@ -31392,10 +31408,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "MondialRelay",
-        "asn": "AS3215"
-    },
-    {
         "nickname": "dotsrcExit5",
         "exit_address": [
             "185.129.61.5"
@@ -32320,6 +32332,9 @@
     },
     {
         "nickname": "kitsuneblaze",
+        "exit_address": [
+            "138.226.243.223"
+        ],
         "asn": "AS43641"
     },
     {
@@ -32508,6 +32523,9 @@
     },
     {
         "nickname": "suckit",
+        "exit_address": [
+            "162.210.173.17"
+        ],
         "asn": "AS46841"
     },
     {
@@ -42959,7 +42977,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
@@ -45514,10 +45532,6 @@
         "asn": "AS56655"
     },
     {
-        "nickname": "AdamExit",
-        "asn": "AS16276"
-    },
-    {
         "nickname": "rem023",
         "asn": "AS51167"
     },
@@ -47728,6 +47742,10 @@
     {
         "nickname": "bumbum",
         "asn": "AS3209"
+    },
+    {
+        "nickname": "justifyDemocracy",
+        "asn": "AS51202"
     },
     {
         "nickname": "pilamurcha",
