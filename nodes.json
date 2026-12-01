@@ -1287,6 +1287,9 @@
     },
     {
         "nickname": "Delphos",
+        "exit_address": [
+            "23.137.255.85"
+        ],
         "asn": "AS40663"
     },
     {
@@ -1300,10 +1303,6 @@
     {
         "nickname": "relsb",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "thankfulfortoday",
-        "asn": "AS7922"
     },
     {
         "nickname": "morchel",
@@ -3814,10 +3813,6 @@
     {
         "nickname": "phonte",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "405tor8",
-        "asn": "AS7018"
     },
     {
         "nickname": "FZLBRelay",
@@ -9131,10 +9126,6 @@
         "asn": "AS197706"
     },
     {
-        "nickname": "DOOM",
-        "asn": "AS5089"
-    },
-    {
         "nickname": "Quetzalcoatl",
         "exit_address": [
             "192.3.212.126"
@@ -14268,10 +14259,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "405tor8",
-        "asn": "AS7018"
-    },
-    {
         "nickname": "hiddenubermensch",
         "asn": "AS209"
     },
@@ -16040,10 +16027,6 @@
             "192.42.116.96"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "Zoppo1",
-        "asn": "AS9136"
     },
     {
         "nickname": "CTtor03",
@@ -21111,6 +21094,10 @@
     {
         "nickname": "Dolnits",
         "asn": "AS50266"
+    },
+    {
+        "nickname": "kadare",
+        "asn": "AS213683"
     },
     {
         "nickname": "asapferg",
@@ -32186,6 +32173,9 @@
     },
     {
         "nickname": "txn1copeland",
+        "exit_address": [
+            "209.141.32.198"
+        ],
         "asn": "AS53667"
     },
     {
@@ -34342,10 +34332,6 @@
     {
         "nickname": "arbitraryMay0",
         "asn": "AS24940"
-    },
-    {
-        "nickname": "DockerTorRelay",
-        "asn": "AS45102"
     },
     {
         "nickname": "deemchive",
@@ -41854,10 +41840,6 @@
         "asn": "AS215381"
     },
     {
-        "nickname": "405tor1",
-        "asn": "AS7018"
-    },
-    {
         "nickname": "P12v1",
         "asn": "AS204957"
     },
@@ -42132,6 +42114,9 @@
     },
     {
         "nickname": "ProjectPrivacyX1",
+        "exit_address": [
+            "67.219.109.141"
+        ],
         "asn": "AS20473"
     },
     {
@@ -46955,10 +46940,6 @@
         "asn": "AS49981"
     },
     {
-        "nickname": "405tor6",
-        "asn": "AS7018"
-    },
-    {
         "nickname": "torburgerrelay",
         "asn": "AS16276"
     },
@@ -50509,10 +50490,6 @@
     {
         "nickname": "RCM21376",
         "asn": "AS9009"
-    },
-    {
-        "nickname": "405tor4",
-        "asn": "AS7018"
     },
     {
         "nickname": "eazye",
