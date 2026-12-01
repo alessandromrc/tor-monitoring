@@ -5758,9 +5758,6 @@
     },
     {
         "nickname": "BlackboxNode",
-        "exit_address": [
-            "31.133.0.204"
-        ],
         "asn": "AS51290"
     },
     {
@@ -10337,6 +10334,10 @@
         "asn": "AS9009"
     },
     {
+        "nickname": "justbytes",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "BahnhufPowah",
         "asn": "AS8473"
     },
@@ -11343,10 +11344,6 @@
     {
         "nickname": "bender",
         "asn": "AS208323"
-    },
-    {
-        "nickname": "ziplock321",
-        "asn": "AS16276"
     },
     {
         "nickname": "cujoila23",
@@ -20128,6 +20125,10 @@
     {
         "nickname": "CrewPupAndJoe",
         "asn": "AS5607"
+    },
+    {
+        "nickname": "justbits",
+        "asn": "AS36352"
     },
     {
         "nickname": "Quintex68",
@@ -29188,10 +29189,6 @@
             "5.230.249.72"
         ],
         "asn": "AS12586"
-    },
-    {
-        "nickname": "DockerTorRelay",
-        "asn": "AS8075"
     },
     {
         "nickname": "PremiumTorExit",
@@ -44161,10 +44158,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "mischiefbaiacu",
-        "asn": "AS20473"
-    },
-    {
         "nickname": "UnredactedShayler",
         "exit_address": [
             "23.191.200.91"
@@ -47931,10 +47924,6 @@
     {
         "nickname": "as215248tor7b",
         "asn": "AS215248"
-    },
-    {
-        "nickname": "TRRelay1",
-        "asn": "AS207459"
     },
     {
         "nickname": "Unnamed",
