@@ -4938,6 +4938,9 @@
     },
     {
         "nickname": "BoingBoing",
+        "exit_address": [
+            "204.11.50.131"
+        ],
         "asn": "AS30176"
     },
     {
@@ -19128,6 +19131,10 @@
         "asn": "AS31898"
     },
     {
+        "nickname": "oldInJoke",
+        "asn": "AS2586"
+    },
+    {
         "nickname": "NTH303R7",
         "asn": "AS8283"
     },
@@ -20793,6 +20800,10 @@
         "asn": "AS24940"
     },
     {
+        "nickname": "nixytor",
+        "asn": "AS63949"
+    },
+    {
         "nickname": "Quintex516",
         "exit_address": [
             "204.8.96.106"
@@ -20843,6 +20854,10 @@
             "45.66.35.44"
         ],
         "asn": "AS61125"
+    },
+    {
+        "nickname": "redacted",
+        "asn": "AS36352"
     },
     {
         "nickname": "gunnadrip",
@@ -37514,6 +37529,10 @@
         "asn": "AS2611"
     },
     {
+        "nickname": "ExitForu1",
+        "asn": "AS142002"
+    },
+    {
         "nickname": "hubert2themax",
         "exit_address": [
             "190.103.179.5"
@@ -37539,6 +37558,10 @@
     {
         "nickname": "hell",
         "asn": "AS20473"
+    },
+    {
+        "nickname": "PankyTR1",
+        "asn": "AS59895"
     },
     {
         "nickname": "mdfnet5",
@@ -38277,6 +38300,10 @@
     {
         "nickname": "jdilla",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "Kukers86PL",
+        "asn": "AS8374"
     },
     {
         "nickname": "PrivateRelay",
@@ -42935,7 +42962,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
@@ -48821,7 +48848,7 @@
     },
     {
         "nickname": "StickyRelay99",
-        "asn": "AS43350"
+        "asn": "AS215224"
     },
     {
         "nickname": "bigmoe",
@@ -49199,6 +49226,10 @@
     {
         "nickname": "bwanzie",
         "asn": "AS14061"
+    },
+    {
+        "nickname": "Zwiebel",
+        "asn": "AS7018"
     },
     {
         "nickname": "prsv",
