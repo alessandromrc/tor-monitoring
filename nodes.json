@@ -5183,10 +5183,6 @@
         "asn": "AS29075"
     },
     {
-        "nickname": "nosferatu",
-        "asn": "AS31898"
-    },
-    {
         "nickname": "liljon",
         "asn": "AS36849"
     },
@@ -14069,10 +14065,6 @@
         "asn": "AS8560"
     },
     {
-        "nickname": "BSDrelay11",
-        "asn": "AS3209"
-    },
-    {
         "nickname": "runesandrelics",
         "exit_address": [
             "54.36.108.162"
@@ -19129,6 +19121,9 @@
     },
     {
         "nickname": "oldInJoke",
+        "exit_address": [
+            "81.90.116.77"
+        ],
         "asn": "AS2586"
     },
     {
@@ -23306,10 +23301,6 @@
     {
         "nickname": "marquisardun",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS47583"
     },
     {
         "nickname": "prsv",
@@ -29983,6 +29974,10 @@
         "exit_address": [
             "104.223.85.48"
         ],
+        "asn": "AS36352"
+    },
+    {
+        "nickname": "Relay019D73F",
         "asn": "AS36352"
     },
     {
@@ -36665,6 +36660,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "tinyrelay1",
+        "asn": "AS54936"
+    },
+    {
         "nickname": "bonecrusher",
         "asn": "AS36849"
     },
@@ -37527,6 +37526,9 @@
     },
     {
         "nickname": "ExitForu1",
+        "exit_address": [
+            "165.154.241.8"
+        ],
         "asn": "AS142002"
     },
     {
@@ -38804,10 +38806,6 @@
     {
         "nickname": "ozarks0",
         "asn": "AS5617"
-    },
-    {
-        "nickname": "StumpRoutes",
-        "asn": "AS210558"
     },
     {
         "nickname": "sorgerecht",
