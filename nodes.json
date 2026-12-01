@@ -6638,10 +6638,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "refan2",
-        "asn": "AS212477"
-    },
-    {
         "nickname": "ForPrivacyNET",
         "exit_address": [
             "185.220.101.41"
@@ -17237,6 +17233,9 @@
     },
     {
         "nickname": "FederalEurope",
+        "exit_address": [
+            "193.218.118.85"
+        ],
         "asn": "AS207656"
     },
     {
@@ -47059,6 +47058,10 @@
     {
         "nickname": "hugin",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "toptor1",
+        "asn": "AS51202"
     },
     {
         "nickname": "TIMEWIND",
