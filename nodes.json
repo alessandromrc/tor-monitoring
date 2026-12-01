@@ -30959,6 +30959,10 @@
         "asn": "AS11878"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS213230"
+    },
+    {
         "nickname": "calator",
         "exit_address": [
             "178.17.174.164"
@@ -37568,6 +37572,10 @@
         "asn": "AS31898"
     },
     {
+        "nickname": "PiResearchRelay",
+        "asn": "AS20115"
+    },
+    {
         "nickname": "menhera100G4b",
         "asn": "AS63806"
     },
@@ -40591,6 +40599,9 @@
     },
     {
         "nickname": "juniper",
+        "exit_address": [
+            "5.135.200.35"
+        ],
         "asn": "AS16276"
     },
     {
