@@ -3339,6 +3339,9 @@
     },
     {
         "nickname": "oldInJoke",
+        "exit_address": [
+            "81.90.116.150"
+        ],
         "asn": "AS2586"
     },
     {
@@ -8315,6 +8318,10 @@
     {
         "nickname": "blrfortormd",
         "asn": "AS14061"
+    },
+    {
+        "nickname": "toradmin",
+        "asn": "AS7922"
     },
     {
         "nickname": "UnredactedWylie",
@@ -31169,10 +31176,6 @@
         "asn": "AS213354"
     },
     {
-        "nickname": "OurHost2",
-        "asn": "AS213881"
-    },
-    {
         "nickname": "Void",
         "asn": "AS24940"
     },
@@ -38807,10 +38810,6 @@
     {
         "nickname": "badc1ded",
         "asn": "AS38195"
-    },
-    {
-        "nickname": "OurHost1",
-        "asn": "AS213881"
     },
     {
         "nickname": "GEamsterdam",
@@ -48885,6 +48884,9 @@
     },
     {
         "nickname": "6391290208",
+        "exit_address": [
+            "62.84.172.195"
+        ],
         "asn": "AS214677"
     },
     {
