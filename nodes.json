@@ -3622,10 +3622,6 @@
         "asn": "AS51167"
     },
     {
-        "nickname": "sartre1",
-        "asn": "AS200651"
-    },
-    {
         "nickname": "cham",
         "asn": "AS36849"
     },
@@ -23406,6 +23402,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "VelvetPhantom47",
+        "asn": "AS24940"
+    },
+    {
         "nickname": "Wroooomie",
         "asn": "AS8473"
     },
@@ -25507,6 +25507,9 @@
     },
     {
         "nickname": "Darckis",
+        "exit_address": [
+            "57.129.201.204"
+        ],
         "asn": "AS16276"
     },
     {
@@ -33298,6 +33301,10 @@
         "asn": "AS53667"
     },
     {
+        "nickname": "opccamm3442",
+        "asn": "AS31898"
+    },
+    {
         "nickname": "ForPrivacyNET",
         "asn": "AS60729"
     },
@@ -35489,6 +35496,9 @@
     },
     {
         "nickname": "PeaceDividend",
+        "exit_address": [
+            "146.19.198.230"
+        ],
         "asn": "AS3236"
     },
     {
@@ -47340,10 +47350,6 @@
     {
         "nickname": "NTH59R1",
         "asn": "AS215125"
-    },
-    {
-        "nickname": "toradmin",
-        "asn": "AS7922"
     },
     {
         "nickname": "jstark1809n0n0n0",
