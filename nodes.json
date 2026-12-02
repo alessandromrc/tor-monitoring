@@ -10310,10 +10310,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "cwshack",
-        "asn": "AS7018"
-    },
-    {
         "nickname": "RCM21369",
         "asn": "AS9009"
     },
@@ -10468,10 +10464,6 @@
     {
         "nickname": "ygtut",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "whvger",
-        "asn": "AS8881"
     },
     {
         "nickname": "Assange045de",
@@ -10635,6 +10627,10 @@
     {
         "nickname": "blegit",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "VastHawk",
+        "asn": "AS211507"
     },
     {
         "nickname": "prsv",
@@ -12309,10 +12305,6 @@
             "84.16.224.227"
         ],
         "asn": "AS28753"
-    },
-    {
-        "nickname": "OaklandRelay37",
-        "asn": "AS46375"
     },
     {
         "nickname": "Quintex149",
@@ -16692,6 +16684,10 @@
         "asn": "AS51852"
     },
     {
+        "nickname": "OnionSisterSofiia",
+        "asn": "AS50867"
+    },
+    {
         "nickname": "forest43",
         "asn": "AS207590"
     },
@@ -17082,6 +17078,10 @@
     {
         "nickname": "SaruTorKoumori",
         "asn": "AS36352"
+    },
+    {
+        "nickname": "quietmiddle01",
+        "asn": "AS51167"
     },
     {
         "nickname": "FreeTor4all",
@@ -25268,6 +25268,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.142",
             "198.167.206.213"
         ],
         "asn": "AS39287"
@@ -25939,6 +25940,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "173.254.210.163"
+        ],
         "asn": "AS36352"
     },
     {
@@ -29826,6 +29830,9 @@
     },
     {
         "nickname": "ritalinHEad",
+        "exit_address": [
+            "212.86.121.141"
+        ],
         "asn": "AS43641"
     },
     {
@@ -35394,6 +35401,10 @@
         "asn": "AS6805"
     },
     {
+        "nickname": "DarkRadish",
+        "asn": "AS5483"
+    },
+    {
         "nickname": "FirstFamily",
         "asn": "AS174"
     },
@@ -36865,10 +36876,6 @@
             "185.220.101.30"
         ],
         "asn": "AS60729"
-    },
-    {
-        "nickname": "frenchconnect",
-        "asn": "AS399629"
     },
     {
         "nickname": "Digitalcourage4ip2b",
