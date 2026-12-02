@@ -9102,7 +9102,6 @@
 /ip firewall address-list add list=tor_ipv4 address=10.130.19.59 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=10.99.139.34 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=10.185.112.139 comment="tor_ipv4/tor-monitoring"
-/ip firewall address-list add list=tor_ipv4 address=10.202.217.116 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=10.220.116.13 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=10.71.16.60 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=10.27.201.219 comment="tor_ipv4/tor-monitoring"
