@@ -3630,10 +3630,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "BunkTorRelay",
-        "asn": "AS60781"
-    },
-    {
         "nickname": "Killix",
         "asn": "AS399646"
     },
@@ -9356,10 +9352,6 @@
     {
         "nickname": "iRelay",
         "asn": "AS50613"
-    },
-    {
-        "nickname": "thestudio",
-        "asn": "AS56322"
     },
     {
         "nickname": "ieditedtheconfig",
@@ -17279,10 +17271,6 @@
         "asn": "AS210731"
     },
     {
-        "nickname": "M4ri0",
-        "asn": "AS23470"
-    },
-    {
         "nickname": "artikel10ber90",
         "exit_address": [
             "185.220.101.23"
@@ -19272,6 +19260,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "RoamFree",
+        "asn": "AS211619"
+    },
+    {
         "nickname": "NTH64R2",
         "exit_address": [
             "192.42.116.64"
@@ -20833,9 +20825,6 @@
     },
     {
         "nickname": "SniffNode",
-        "exit_address": [
-            "38.180.72.186"
-        ],
         "asn": "AS9009"
     },
     {
@@ -25517,6 +25506,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "Darckis",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "InMemoryOfJohnKerr",
         "asn": "AS8560"
     },
@@ -26348,6 +26341,9 @@
     },
     {
         "nickname": "e2bfe70cc1",
+        "exit_address": [
+            "185.186.76.110"
+        ],
         "asn": "AS136258"
     },
     {
@@ -28627,10 +28623,6 @@
     {
         "nickname": "Haxalicious",
         "asn": "AS10242"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS51167"
     },
     {
         "nickname": "RealityNews12",
@@ -35496,6 +35488,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "PeaceDividend",
+        "asn": "AS3236"
+    },
+    {
         "nickname": "mmacedo",
         "asn": "AS53072"
     },
@@ -41011,10 +41007,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS51167"
-    },
-    {
         "nickname": "sanquinn",
         "asn": "AS36849"
     },
@@ -42270,10 +42262,6 @@
     {
         "nickname": "Playstar04",
         "asn": "AS199950"
-    },
-    {
-        "nickname": "DonAmancio",
-        "asn": "AS57269"
     },
     {
         "nickname": "artikel10ber07",
@@ -44596,6 +44584,9 @@
     },
     {
         "nickname": "Chupacabre",
+        "exit_address": [
+            "212.69.167.80"
+        ],
         "asn": "AS8218"
     },
     {
@@ -47028,8 +47019,8 @@
         "asn": "AS29802"
     },
     {
-        "nickname": "SecretDropUS",
-        "asn": "AS210558"
+        "nickname": "SecretDropNL2",
+        "asn": "AS60781"
     },
     {
         "nickname": "SEC6xFreeBSD64",
