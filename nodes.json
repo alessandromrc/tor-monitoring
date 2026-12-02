@@ -604,10 +604,6 @@
         "asn": "AS152992"
     },
     {
-        "nickname": "patchletter5",
-        "asn": "AS197540"
-    },
-    {
         "nickname": "LV426",
         "asn": "AS31898"
     },
@@ -6391,10 +6387,6 @@
         "asn": "AS204957"
     },
     {
-        "nickname": "TheSwissNode",
-        "asn": "AS3303"
-    },
-    {
         "nickname": "Quetzalcoatl",
         "exit_address": [
             "192.3.47.172"
@@ -11747,10 +11739,6 @@
     {
         "nickname": "FreedomVault",
         "asn": "AS46690"
-    },
-    {
-        "nickname": "n3m3515",
-        "asn": "AS212477"
     },
     {
         "nickname": "lumipGoesOnion2",
@@ -17790,6 +17778,9 @@
     },
     {
         "nickname": "protaper41",
+        "exit_address": [
+            "37.228.129.168"
+        ],
         "asn": "AS200651"
     },
     {
@@ -23075,10 +23066,6 @@
         "asn": "AS40029"
     },
     {
-        "nickname": "patchletter6",
-        "asn": "AS197540"
-    },
-    {
         "nickname": "NTH92R6",
         "exit_address": [
             "192.42.116.92"
@@ -25282,7 +25269,6 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.137",
             "198.167.206.213"
         ],
         "asn": "AS39287"
@@ -37684,6 +37670,10 @@
     {
         "nickname": "goodzdaanimal",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "empoisonneurdepute",
+        "asn": "AS15557"
     },
     {
         "nickname": "ForPrivacyNET",
