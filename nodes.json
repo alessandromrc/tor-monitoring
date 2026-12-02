@@ -10539,6 +10539,9 @@
     },
     {
         "nickname": "AirportWifi",
+        "exit_address": [
+            "222.167.220.51"
+        ],
         "asn": "AS57043"
     },
     {
@@ -19101,9 +19104,6 @@
     },
     {
         "nickname": "oldInJoke",
-        "exit_address": [
-            "81.90.116.77"
-        ],
         "asn": "AS2586"
     },
     {
@@ -21220,6 +21220,10 @@
         "asn": "AS399647"
     },
     {
+        "nickname": "geistslowysRelay2",
+        "asn": "AS8437"
+    },
+    {
         "nickname": "MoriartyGhost",
         "asn": "AS24961"
     },
@@ -22791,10 +22795,6 @@
             "185.220.100.255"
         ],
         "asn": "AS205100"
-    },
-    {
-        "nickname": "Narcos",
-        "asn": "AS197540"
     },
     {
         "nickname": "pizzasauce",
@@ -49286,6 +49286,9 @@
     },
     {
         "nickname": "bliss",
+        "exit_address": [
+            "193.218.118.178"
+        ],
         "asn": "AS207656"
     },
     {
@@ -49493,9 +49496,6 @@
     },
     {
         "nickname": "MoksedurRahman",
-        "exit_address": [
-            "103.166.187.253"
-        ],
         "asn": "AS137967"
     },
     {
