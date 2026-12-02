@@ -5182,6 +5182,10 @@
         "asn": "AS29075"
     },
     {
+        "nickname": "nosferatu",
+        "asn": "AS31898"
+    },
+    {
         "nickname": "liljon",
         "asn": "AS36849"
     },
@@ -17783,6 +17787,10 @@
             "23.191.200.112"
         ],
         "asn": "AS401401"
+    },
+    {
+        "nickname": "protaper41",
+        "asn": "AS200651"
     },
     {
         "nickname": "xrl4tjdevde",
@@ -37446,6 +37454,10 @@
         "asn": "AS210648"
     },
     {
+        "nickname": "cinderglow",
+        "asn": "AS212477"
+    },
+    {
         "nickname": "Aargau",
         "asn": "AS29222"
     },
@@ -49896,6 +49908,9 @@
     },
     {
         "nickname": "Scrooged",
+        "exit_address": [
+            "82.47.188.14"
+        ],
         "asn": "AS57043"
     },
     {
@@ -50386,6 +50401,10 @@
             "178.175.148.155"
         ],
         "asn": "AS43289"
+    },
+    {
+        "nickname": "juliansTorNode",
+        "asn": "AS3320"
     },
     {
         "nickname": "perpleto9almaty",
