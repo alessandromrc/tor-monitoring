@@ -310,6 +310,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "SFRnotCool",
+        "asn": "AS3215"
+    },
+    {
         "nickname": "GermanCraft15",
         "asn": "AS21336"
     },
@@ -1915,6 +1919,10 @@
     {
         "nickname": "TorRelay2b",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS3320"
     },
     {
         "nickname": "DFRI123",
@@ -5839,10 +5847,6 @@
         "asn": "AS208323"
     },
     {
-        "nickname": "2mpe3",
-        "asn": "AS53667"
-    },
-    {
         "nickname": "majoran",
         "exit_address": [
             "109.70.100.15"
@@ -7205,9 +7209,6 @@
     },
     {
         "nickname": "Platon01",
-        "exit_address": [
-            "94.249.177.63"
-        ],
         "asn": "AS215365"
     },
     {
@@ -17980,6 +17981,9 @@
     },
     {
         "nickname": "Kem0n0Neco",
+        "exit_address": [
+            "50.47.100.64"
+        ],
         "asn": "AS20055"
     },
     {
@@ -25033,10 +25037,6 @@
             "192.42.116.101"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "2mpe2",
-        "asn": "AS53667"
     },
     {
         "nickname": "Novastation",
@@ -35820,10 +35820,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "loopnetnode03",
-        "asn": "AS401833"
-    },
-    {
         "nickname": "pabstchampion",
         "asn": "AS204800"
     },
@@ -42906,7 +42902,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
