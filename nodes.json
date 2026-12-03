@@ -8190,10 +8190,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "BulkyRelay1",
-        "asn": "AS6128"
-    },
-    {
         "nickname": "fuckedopspain",
         "asn": "AS8560"
     },
@@ -11671,6 +11667,10 @@
     {
         "nickname": "mevolz2",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "Pasquino3",
+        "asn": "AS10929"
     },
     {
         "nickname": "theTorDoor",
@@ -32162,6 +32162,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "Quetzalcoatl",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "iuaudia6tdi",
         "asn": "AS3320"
     },
@@ -35152,7 +35156,7 @@
         "asn": "AS136258"
     },
     {
-        "nickname": "Hooyah2",
+        "nickname": "Hooyah",
         "asn": "AS212238"
     },
     {
@@ -37096,6 +37100,9 @@
     },
     {
         "nickname": "japan",
+        "exit_address": [
+            "141.11.139.101"
+        ],
         "asn": "AS212336"
     },
     {
@@ -42922,7 +42929,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
@@ -47252,7 +47259,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
