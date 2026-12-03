@@ -6252,10 +6252,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "XMRisGoldCrypto",
-        "asn": "AS26383"
-    },
-    {
         "nickname": "67",
         "asn": "AS29485"
     },
@@ -17023,10 +17019,6 @@
         "asn": "AS50629"
     },
     {
-        "nickname": "WereHereRelay",
-        "asn": "AS16276"
-    },
-    {
         "nickname": "TorScale2",
         "asn": "AS12876"
     },
@@ -17547,10 +17539,6 @@
     {
         "nickname": "icecreamcake",
         "asn": "AS20473"
-    },
-    {
-        "nickname": "GermanCraft25",
-        "asn": "AS16276"
     },
     {
         "nickname": "mimira14",
@@ -18998,10 +18986,6 @@
             "204.8.96.85"
         ],
         "asn": "AS62744"
-    },
-    {
-        "nickname": "GermanCraft25",
-        "asn": "AS16276"
     },
     {
         "nickname": "eyedea",
@@ -32170,6 +32154,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "107.175.123.189"
+        ],
         "asn": "AS36352"
     },
     {
@@ -35867,6 +35854,10 @@
     {
         "nickname": "killermike",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "Betamtts20",
+        "asn": "AS63949"
     },
     {
         "nickname": "Paphos",
@@ -40385,10 +40376,6 @@
     {
         "nickname": "jonathan",
         "asn": "AS32"
-    },
-    {
-        "nickname": "XmrTimeBuy",
-        "asn": "AS26383"
     },
     {
         "nickname": "jackharlowkfc",
@@ -47784,10 +47771,6 @@
         "asn": "AS8560"
     },
     {
-        "nickname": "NetvynRelay",
-        "asn": "AS7018"
-    },
-    {
         "nickname": "3rdMeerkat",
         "asn": "AS132203"
     },
@@ -48873,6 +48856,10 @@
             "171.25.193.37"
         ],
         "asn": "AS198093"
+    },
+    {
+        "nickname": "byron1",
+        "asn": "AS2856"
     },
     {
         "nickname": "KayleighLancaster",
