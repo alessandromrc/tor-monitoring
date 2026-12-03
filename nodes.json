@@ -7926,10 +7926,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "acabworldwide2",
-        "asn": "AS31898"
-    },
-    {
         "nickname": "fabiana",
         "asn": "AS24940"
     },
@@ -24149,10 +24145,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "Salmon",
-        "asn": "AS132203"
-    },
-    {
         "nickname": "godtfred",
         "asn": "AS14061"
     },
@@ -28481,6 +28473,9 @@
     },
     {
         "nickname": "eden",
+        "exit_address": [
+            "194.55.167.14"
+        ],
         "asn": "AS197648"
     },
     {
@@ -31457,6 +31452,10 @@
             "185.220.101.14"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS8612"
     },
     {
         "nickname": "magic848relay",
@@ -38431,10 +38430,6 @@
     {
         "nickname": "Esquie",
         "asn": "AS208226"
-    },
-    {
-        "nickname": "bsdshell",
-        "asn": "AS61125"
     },
     {
         "nickname": "relayon0172",
