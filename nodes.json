@@ -3031,6 +3031,9 @@
     },
     {
         "nickname": "Stone",
+        "exit_address": [
+            "191.101.136.75"
+        ],
         "asn": "AS57043"
     },
     {
@@ -13471,10 +13474,6 @@
     {
         "nickname": "BSDrelay02",
         "asn": "AS8560"
-    },
-    {
-        "nickname": "VortexiaRelay",
-        "asn": "AS24940"
     },
     {
         "nickname": "artikel10buc06",
@@ -23953,6 +23952,10 @@
         "asn": "AS49770"
     },
     {
+        "nickname": "MoneroRelay",
+        "asn": "AS207252"
+    },
+    {
         "nickname": "Gnagi",
         "asn": "AS29222"
     },
@@ -27182,6 +27185,10 @@
     {
         "nickname": "opencommunity",
         "asn": "AS36352"
+    },
+    {
+        "nickname": "Moonlight",
+        "asn": "AS24940"
     },
     {
         "nickname": "theTorDoor",
