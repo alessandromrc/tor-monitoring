@@ -8938,10 +8938,6 @@
         "asn": "AS14956"
     },
     {
-        "nickname": "fuckfbi",
-        "asn": "AS24940"
-    },
-    {
         "nickname": "Teutoburg",
         "asn": "AS395662"
     },
@@ -13602,6 +13598,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "1hand4you4privacy",
+        "asn": "AS6724"
+    },
+    {
         "nickname": "wiccaphase",
         "asn": "AS36849"
     },
@@ -16538,10 +16538,6 @@
             "192.42.116.143"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "c0der",
-        "asn": "AS24940"
     },
     {
         "nickname": "luna",
@@ -24849,10 +24845,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "nuker",
-        "asn": "AS24940"
-    },
-    {
         "nickname": "letslovelain",
         "asn": "AS7922"
     },
@@ -27264,10 +27256,6 @@
     {
         "nickname": "scrappie",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "BEEzar",
-        "asn": "AS24940"
     },
     {
         "nickname": "Quintex78",
@@ -30704,10 +30692,6 @@
             "192.42.116.50"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "defcon777",
-        "asn": "AS24940"
     },
     {
         "nickname": "atomcats1",
@@ -37675,7 +37659,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "empoisonneurdepute",
+        "nickname": "parlementempoisonne",
         "asn": "AS15557"
     },
     {
@@ -47462,10 +47446,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "bavariaboys",
-        "asn": "AS24940"
-    },
-    {
         "nickname": "FluffyFalafel",
         "asn": "AS39608"
     },
@@ -48205,6 +48185,9 @@
     },
     {
         "nickname": "TheMadHackerPPTiny",
+        "exit_address": [
+            "216.9.225.157"
+        ],
         "asn": "AS44382"
     },
     {
