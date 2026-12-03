@@ -3787,10 +3787,6 @@
         "asn": "AS51765"
     },
     {
-        "nickname": "FEEDMESEYMOUR",
-        "asn": "AS59253"
-    },
-    {
         "nickname": "NTH61R4",
         "exit_address": [
             "192.42.116.61"
@@ -10630,6 +10626,9 @@
     },
     {
         "nickname": "VastHawk",
+        "exit_address": [
+            "45.132.180.178"
+        ],
         "asn": "AS211507"
     },
     {
@@ -26337,9 +26336,6 @@
     },
     {
         "nickname": "e2bfe70cc1",
-        "exit_address": [
-            "185.186.76.110"
-        ],
         "asn": "AS136258"
     },
     {
@@ -35406,6 +35402,9 @@
     },
     {
         "nickname": "DarkRadish",
+        "exit_address": [
+            "84.3.219.251"
+        ],
         "asn": "AS5483"
     },
     {
@@ -37524,6 +37523,10 @@
             "190.103.179.5"
         ],
         "asn": "AS263812"
+    },
+    {
+        "nickname": "opensky",
+        "asn": "AS215904"
     },
     {
         "nickname": "mcdonald",
