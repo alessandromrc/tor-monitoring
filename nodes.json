@@ -11573,6 +11573,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "EAPRelay",
+        "asn": "AS2497"
+    },
+    {
         "nickname": "Intrepid",
         "asn": "AS35592"
     },
@@ -25978,6 +25982,9 @@
     },
     {
         "nickname": "ChicagoExit",
+        "exit_address": [
+            "66.55.67.190"
+        ],
         "asn": "AS36007"
     },
     {
@@ -34540,6 +34547,10 @@
     {
         "nickname": "movi2",
         "asn": "AS12479"
+    },
+    {
+        "nickname": "chippygabe",
+        "asn": "AS20845"
     },
     {
         "nickname": "wondagurl",
