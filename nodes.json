@@ -7358,9 +7358,6 @@
     },
     {
         "nickname": "ForPrivacyNET",
-        "exit_address": [
-            "185.220.101.47"
-        ],
         "asn": "AS60729"
     },
     {
@@ -8220,9 +8217,6 @@
     },
     {
         "nickname": "artikel5ev10b",
-        "exit_address": [
-            "185.170.114.25"
-        ],
         "asn": "AS197540"
     },
     {
@@ -11115,6 +11109,9 @@
     },
     {
         "nickname": "Quintex342",
+        "exit_address": [
+            "204.8.96.65"
+        ],
         "asn": "AS62744"
     },
     {
@@ -11772,6 +11769,10 @@
             "185.220.101.58"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "wfguard2",
+        "asn": "AS45102"
     },
     {
         "nickname": "bigboogie",
@@ -13421,6 +13422,9 @@
     },
     {
         "nickname": "Digitalcourage4iphb",
+        "exit_address": [
+            "185.220.101.103"
+        ],
         "asn": "AS60729"
     },
     {
@@ -14236,6 +14240,9 @@
     },
     {
         "nickname": "algrothendieck1",
+        "exit_address": [
+            "80.67.172.162"
+        ],
         "asn": "AS20766"
     },
     {
@@ -32876,6 +32883,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "ekadagami",
+        "asn": "AS3320"
+    },
+    {
         "nickname": "marcusn01",
         "asn": "AS206987"
     },
@@ -34023,6 +34034,10 @@
         "asn": "AS8560"
     },
     {
+        "nickname": "zerberusTor",
+        "asn": "AS15943"
+    },
+    {
         "nickname": "NTH62R6",
         "exit_address": [
             "192.42.116.62"
@@ -34818,9 +34833,6 @@
     },
     {
         "nickname": "artikel5ev10",
-        "exit_address": [
-            "185.170.114.25"
-        ],
         "asn": "AS197540"
     },
     {
@@ -43093,6 +43105,10 @@
         "asn": "AS3301"
     },
     {
+        "nickname": "wfguard1",
+        "asn": "AS45102"
+    },
+    {
         "nickname": "Mjolnir",
         "exit_address": [
             "205.185.117.149"
@@ -44561,6 +44577,10 @@
     {
         "nickname": "eclipse19",
         "asn": "AS8560"
+    },
+    {
+        "nickname": "Loki",
+        "asn": "AS24940"
     },
     {
         "nickname": "Quintex461",
@@ -47565,6 +47585,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "185.244.192.175"
+        ],
         "asn": "AS197540"
     },
     {
@@ -48445,6 +48468,10 @@
             "185.220.101.181"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "scruffedcat",
+        "asn": "AS55720"
     },
     {
         "nickname": "Islay",
