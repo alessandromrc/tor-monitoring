@@ -3955,6 +3955,10 @@
         "asn": "AS60404"
     },
     {
+        "nickname": "HHrelay01",
+        "asn": "AS15943"
+    },
+    {
         "nickname": "QuakePHOBOS",
         "asn": "AS16125"
     },
@@ -11394,10 +11398,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "superfoxrelay1",
-        "asn": "AS212655"
-    },
-    {
         "nickname": "s3riousRelay",
         "asn": "AS3320"
     },
@@ -12169,6 +12169,10 @@
     {
         "nickname": "pinksiifu",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "lcbdev",
+        "asn": "AS199741"
     },
     {
         "nickname": "lunar6",
@@ -13417,6 +13421,10 @@
         "asn": "AS29222"
     },
     {
+        "nickname": "FreeBeer",
+        "asn": "AS7018"
+    },
+    {
         "nickname": "youssoupha",
         "asn": "AS36849"
     },
@@ -13524,10 +13532,6 @@
     {
         "nickname": "pgdeae4p39",
         "asn": "AS149440"
-    },
-    {
-        "nickname": "Gacek",
-        "asn": "AS12912"
     },
     {
         "nickname": "Unnamed",
@@ -17155,10 +17159,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "struggleBus",
-        "asn": "AS206804"
-    },
-    {
         "nickname": "ShinobiKuma",
         "asn": "AS51659"
     },
@@ -20512,9 +20512,6 @@
     },
     {
         "nickname": "SwedenNewNew",
-        "exit_address": [
-            "82.39.155.148"
-        ],
         "asn": "AS207295"
     },
     {
@@ -24885,6 +24882,10 @@
         "asn": "AS396507"
     },
     {
+        "nickname": "Mithlond",
+        "asn": "AS8283"
+    },
+    {
         "nickname": "MaiaAlston",
         "asn": "AS34224"
     },
@@ -24973,10 +24974,6 @@
             "192.42.116.15"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "OnionTorInChicago",
-        "asn": "AS36352"
     },
     {
         "nickname": "MarieJoseph",
@@ -30141,6 +30138,9 @@
     },
     {
         "nickname": "ClubPhantom",
+        "exit_address": [
+            "84.239.46.144"
+        ],
         "asn": "AS201308"
     },
     {
@@ -36391,6 +36391,10 @@
         "asn": "AS26832"
     },
     {
+        "nickname": "FreebaseOperator",
+        "asn": "AS14061"
+    },
+    {
         "nickname": "NTH172R1",
         "asn": "AS215125"
     },
@@ -38033,6 +38037,9 @@
     },
     {
         "nickname": "TorRelay7604161",
+        "exit_address": [
+            "50.233.233.250"
+        ],
         "asn": "AS7922"
     },
     {
@@ -45505,6 +45512,10 @@
         "asn": "AS61125"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS12322"
+    },
+    {
         "nickname": "Quintex462",
         "exit_address": [
             "204.8.96.151"
@@ -47629,10 +47640,6 @@
     {
         "nickname": "sipesolidvps",
         "asn": "AS399275"
-    },
-    {
-        "nickname": "MyN150Relay",
-        "asn": "AS6730"
     },
     {
         "nickname": "DFRI149",
