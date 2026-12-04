@@ -21529,6 +21529,9 @@
     },
     {
         "nickname": "forest63",
+        "exit_address": [
+            "178.83.122.52"
+        ],
         "asn": "AS207847"
     },
     {
@@ -21939,7 +21942,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor4",
+        "nickname": "as214958tor5",
         "asn": "AS8283"
     },
     {
@@ -26612,6 +26615,9 @@
     },
     {
         "nickname": "StarDreamNYC",
+        "exit_address": [
+            "147.90.234.72"
+        ],
         "asn": "AS27284"
     },
     {
@@ -35935,6 +35941,10 @@
     {
         "nickname": "HKExitAtomic",
         "asn": "AS149440"
+    },
+    {
+        "nickname": "AltAMS03",
+        "asn": "AS7979"
     },
     {
         "nickname": "QuintexAirVPN10",
