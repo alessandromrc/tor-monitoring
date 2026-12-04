@@ -3777,6 +3777,10 @@
         "asn": "AS27284"
     },
     {
+        "nickname": "Travego",
+        "asn": "AS20473"
+    },
+    {
         "nickname": "Nasus",
         "exit_address": [
             "143.20.185.77"
@@ -25258,7 +25262,6 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.142",
             "198.167.206.152"
         ],
         "asn": "AS39287"
@@ -26235,10 +26238,6 @@
     {
         "nickname": "tee2",
         "asn": "AS43289"
-    },
-    {
-        "nickname": "relay",
-        "asn": "AS58507"
     },
     {
         "nickname": "fatpat",
@@ -29568,10 +29567,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "rnNODE",
-        "asn": "AS36352"
-    },
-    {
         "nickname": "NTH103R3",
         "exit_address": [
             "192.42.116.103"
@@ -30453,10 +30448,6 @@
             "171.25.193.36"
         ],
         "asn": "AS198093"
-    },
-    {
-        "nickname": "chonkycat",
-        "asn": "AS7018"
     },
     {
         "nickname": "ifsnodede04",
@@ -42949,7 +42940,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
