@@ -4480,6 +4480,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Quetzalcoatl",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "cpbtor",
         "asn": "AS20055"
     },
@@ -15120,7 +15124,7 @@
     },
     {
         "nickname": "Relay",
-        "asn": "AS7552"
+        "asn": "AS24086"
     },
     {
         "nickname": "TheShadowRoute03",
@@ -25274,7 +25278,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.152"
+            "198.167.206.152",
+            "198.167.206.235"
         ],
         "asn": "AS39287"
     },
@@ -39389,9 +39394,6 @@
     },
     {
         "nickname": "forest01",
-        "exit_address": [
-            "94.156.152.8"
-        ],
         "asn": "AS214209"
     },
     {
@@ -48171,6 +48173,10 @@
             "192.42.116.19"
         ],
         "asn": "AS215125"
+    },
+    {
+        "nickname": "RuegenRelay",
+        "asn": "AS3320"
     },
     {
         "nickname": "badc5ded",
