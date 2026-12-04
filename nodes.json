@@ -1042,9 +1042,6 @@
     },
     {
         "nickname": "flokinet2n7",
-        "exit_address": [
-            "185.246.188.74"
-        ],
         "asn": "AS200651"
     },
     {
@@ -7358,6 +7355,9 @@
     },
     {
         "nickname": "ForPrivacyNET",
+        "exit_address": [
+            "185.220.101.47"
+        ],
         "asn": "AS60729"
     },
     {
@@ -13574,10 +13574,6 @@
             "204.8.96.81"
         ],
         "asn": "AS62744"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS210558"
     },
     {
         "nickname": "redback",
@@ -33052,6 +33048,10 @@
         "asn": "AS60404"
     },
     {
+        "nickname": "DETL0001",
+        "asn": "AS8881"
+    },
+    {
         "nickname": "jstone",
         "asn": "AS36849"
     },
@@ -38903,6 +38903,9 @@
     },
     {
         "nickname": "ForPrivacyNET",
+        "exit_address": [
+            "185.220.101.52"
+        ],
         "asn": "AS60729"
     },
     {
@@ -42943,7 +42946,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
