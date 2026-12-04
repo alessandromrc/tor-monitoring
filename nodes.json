@@ -21615,6 +21615,10 @@
         "asn": "AS16342"
     },
     {
+        "nickname": "crimzone",
+        "asn": "AS24940"
+    },
+    {
         "nickname": "mnlabrelay2",
         "asn": "AS24940"
     },
@@ -37416,9 +37420,6 @@
     },
     {
         "nickname": "Yeereereeim",
-        "exit_address": [
-            "172.81.132.94"
-        ],
         "asn": "AS27176"
     },
     {
@@ -48168,6 +48169,10 @@
     {
         "nickname": "CryptoCactus",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "UnlistedVpsRelay",
+        "asn": "AS59729"
     },
     {
         "nickname": "NeelTorExit5B",
