@@ -6523,6 +6523,10 @@
         "asn": "AS58340"
     },
     {
+        "nickname": "Perlman",
+        "asn": "AS20473"
+    },
+    {
         "nickname": "Indigold",
         "asn": "AS24940"
     },
@@ -36091,6 +36095,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "prlvrelay7315",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "DryTortuga",
         "asn": "AS214379"
     },
@@ -37420,6 +37428,9 @@
     },
     {
         "nickname": "Yeereereeim",
+        "exit_address": [
+            "172.81.132.94"
+        ],
         "asn": "AS27176"
     },
     {
@@ -47554,9 +47565,6 @@
     },
     {
         "nickname": "Quetzalcoatl",
-        "exit_address": [
-            "185.244.192.175"
-        ],
         "asn": "AS197540"
     },
     {
