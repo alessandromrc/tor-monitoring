@@ -11741,10 +11741,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "FreedomVault",
-        "asn": "AS46690"
-    },
-    {
         "nickname": "lumipGoesOnion2",
         "asn": "AS197540"
     },
@@ -21514,10 +21510,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "yonk",
-        "asn": "AS136258"
-    },
-    {
         "nickname": "PommespanzerGB1",
         "asn": "AS8560"
     },
@@ -25237,7 +25229,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.142"
+            "198.167.206.142",
+            "198.167.206.152"
         ],
         "asn": "AS39287"
     },
@@ -26296,9 +26289,6 @@
     },
     {
         "nickname": "e2bfe70cc1",
-        "exit_address": [
-            "185.186.76.110"
-        ],
         "asn": "AS136258"
     },
     {
@@ -42902,7 +42892,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
