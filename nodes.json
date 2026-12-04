@@ -1042,6 +1042,9 @@
     },
     {
         "nickname": "flokinet2n7",
+        "exit_address": [
+            "185.246.188.74"
+        ],
         "asn": "AS200651"
     },
     {
@@ -14109,10 +14112,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "privacyguardRelay",
-        "asn": "AS24940"
-    },
-    {
         "nickname": "NTH99R4",
         "exit_address": [
             "192.42.116.99"
@@ -26833,6 +26832,10 @@
     {
         "nickname": "kasper",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "DETL0002",
+        "asn": "AS8881"
     },
     {
         "nickname": "torchlitehost2",
@@ -42946,7 +42949,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
@@ -44583,6 +44586,9 @@
     },
     {
         "nickname": "Loki",
+        "exit_address": [
+            "65.108.73.62"
+        ],
         "asn": "AS24940"
     },
     {
@@ -48474,6 +48480,9 @@
     },
     {
         "nickname": "scruffedcat",
+        "exit_address": [
+            "103.75.189.15"
+        ],
         "asn": "AS55720"
     },
     {
