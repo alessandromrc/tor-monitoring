@@ -21938,7 +21938,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor5",
+        "nickname": "as214958tor4",
         "asn": "AS8283"
     },
     {
@@ -31484,9 +31484,6 @@
     },
     {
         "nickname": "forest20",
-        "exit_address": [
-            "151.242.30.113"
-        ],
         "asn": "AS214209"
     },
     {
@@ -35558,6 +35555,10 @@
         "asn": "AS13037"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS40029"
+    },
+    {
         "nickname": "lennox",
         "asn": "AS31898"
     },
@@ -38712,6 +38713,10 @@
         "asn": "AS133210"
     },
     {
+        "nickname": "rreellaayy2",
+        "asn": "AS8560"
+    },
+    {
         "nickname": "NeelTorExit8A",
         "exit_address": [
             "147.90.234.118"
@@ -39455,6 +39460,10 @@
     {
         "nickname": "CouchOnTheBluf",
         "asn": "AS30600"
+    },
+    {
+        "nickname": "rreellaayy",
+        "asn": "AS8560"
     },
     {
         "nickname": "aieternal07",
@@ -48349,6 +48358,10 @@
     {
         "nickname": "PubliusAnonymous",
         "asn": "AS8758"
+    },
+    {
+        "nickname": "ChaosRelay",
+        "asn": "AS7018"
     },
     {
         "nickname": "OnionSisterEmilia",
