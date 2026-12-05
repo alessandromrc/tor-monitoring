@@ -20091,6 +20091,10 @@
         "asn": "AS36352"
     },
     {
+        "nickname": "Quetzalcoatl",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "Quintex68",
         "exit_address": [
             "204.8.96.157"
@@ -21942,7 +21946,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor5",
+        "nickname": "as214958tor4",
         "asn": "AS8283"
     },
     {
@@ -30026,6 +30030,10 @@
         "asn": "AS396507"
     },
     {
+        "nickname": "FastnerRelay1",
+        "asn": "AS58212"
+    },
+    {
         "nickname": "UnredactedWiebe",
         "exit_address": [
             "23.191.200.48"
@@ -32683,6 +32691,10 @@
     {
         "nickname": "zgato",
         "asn": "AS26042"
+    },
+    {
+        "nickname": "TorBeacon",
+        "asn": "AS6871"
     },
     {
         "nickname": "sh97US105RTMP",
@@ -44941,10 +44953,6 @@
     {
         "nickname": "NTH95R1",
         "asn": "AS215125"
-    },
-    {
-        "nickname": "rika",
-        "asn": "AS9050"
     },
     {
         "nickname": "SpiritBomb",
