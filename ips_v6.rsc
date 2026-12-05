@@ -1496,7 +1496,7 @@
 /ipv6 firewall address-list add list=tor_ipv6 address=2001:1600:10:100::836 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a0f:e586:f:f:9d3a:a853:b006:a45d comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a0e:bfc7::216:3cff:fe6f:c4ca comment="tor_ipv6/tor-monitoring"
-/ipv6 firewall address-list add list=tor_ipv6 address=2a02:3100:9d33:b200:4e52:62ff:fea9:96a6 comment="tor_ipv6/tor-monitoring"
+/ipv6 firewall address-list add list=tor_ipv6 address=2a02:3100:ad95:ae00:4e52:62ff:fea9:96a6 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a01:239:353:1400::1 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2001:470:e01f:700::20 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a11:840:74:1b::b8f3:7ac1 comment="tor_ipv6/tor-monitoring"
