@@ -31380,6 +31380,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "192.210.214.86"
+        ],
         "asn": "AS36352"
     },
     {
@@ -41616,10 +41619,6 @@
         "asn": "AS200019"
     },
     {
-        "nickname": "Relay01",
-        "asn": "AS12312"
-    },
-    {
         "nickname": "Unnamed",
         "asn": "AS213373"
     },
@@ -45351,10 +45350,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "Zurg",
-        "asn": "AS12322"
-    },
-    {
         "nickname": "sugafree",
         "asn": "AS36849"
     },
@@ -45721,6 +45716,10 @@
             "204.8.96.111"
         ],
         "asn": "AS62744"
+    },
+    {
+        "nickname": "undevfineR02",
+        "asn": "AS31898"
     },
     {
         "nickname": "YourRelayName",
@@ -47258,7 +47257,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
