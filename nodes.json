@@ -1739,6 +1739,10 @@
         "asn": "AS197451"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS3320"
+    },
+    {
         "nickname": "bigl",
         "asn": "AS36849"
     },
@@ -1915,10 +1919,6 @@
     {
         "nickname": "PayaRelay01",
         "asn": "AS216416"
-    },
-    {
-        "nickname": "TorRelay2b",
-        "asn": "AS197540"
     },
     {
         "nickname": "Unnamed",
@@ -2419,6 +2419,10 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "Aardman16",
+        "asn": "AS50266"
     },
     {
         "nickname": "basedtengri",
@@ -4402,6 +4406,10 @@
         "asn": "AS52048"
     },
     {
+        "nickname": "Aardman9",
+        "asn": "AS50266"
+    },
+    {
         "nickname": "Yam",
         "asn": "AS20473"
     },
@@ -5534,10 +5542,6 @@
     {
         "nickname": "troubledte",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "torchlitehost3",
-        "asn": "AS215362"
     },
     {
         "nickname": "NTH17R6",
@@ -6959,10 +6963,6 @@
             "192.42.116.15"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "TorRelay3a",
-        "asn": "AS197540"
     },
     {
         "nickname": "zandoli",
@@ -9635,6 +9635,10 @@
         "asn": "AS47610"
     },
     {
+        "nickname": "9frontinHU",
+        "asn": "AS21334"
+    },
+    {
         "nickname": "NTH53R4",
         "exit_address": [
             "192.42.116.53"
@@ -9834,10 +9838,6 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "TorRelay2c",
-        "asn": "AS197540"
     },
     {
         "nickname": "bananaanarchy",
@@ -13051,10 +13051,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "baiarenitzulera",
-        "asn": "AS7029"
-    },
-    {
         "nickname": "marquisarddeux",
         "asn": "AS16276"
     },
@@ -15311,6 +15307,10 @@
             "192.42.116.17"
         ],
         "asn": "AS215125"
+    },
+    {
+        "nickname": "mystizone",
+        "asn": "AS49372"
     },
     {
         "nickname": "NTH303R3",
@@ -23638,10 +23638,6 @@
         "asn": "AS211507"
     },
     {
-        "nickname": "TorRelay2a",
-        "asn": "AS197540"
-    },
-    {
         "nickname": "Estevez4893",
         "exit_address": [
             "104.244.76.237"
@@ -25253,7 +25249,6 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.152",
             "198.167.206.235"
         ],
         "asn": "AS39287"
@@ -35901,10 +35896,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "TorRelay3b",
-        "asn": "AS197540"
-    },
-    {
         "nickname": "tormiddleRvaultcc",
         "asn": "AS202053"
     },
@@ -38756,6 +38747,10 @@
         "asn": "AS207003"
     },
     {
+        "nickname": "relayNumber85793",
+        "asn": "AS11427"
+    },
+    {
         "nickname": "Quintex413",
         "exit_address": [
             "204.8.96.103"
@@ -41231,10 +41226,6 @@
             "37.114.50.142"
         ],
         "asn": "AS58087"
-    },
-    {
-        "nickname": "TorRelay3c",
-        "asn": "AS197540"
     },
     {
         "nickname": "CYPNODE1R2",
@@ -50319,6 +50310,10 @@
     {
         "nickname": "siperarecloud",
         "asn": "AS9009"
+    },
+    {
+        "nickname": "HacklabMondovi02",
+        "asn": "AS16276"
     },
     {
         "nickname": "Xolkrat7v",
