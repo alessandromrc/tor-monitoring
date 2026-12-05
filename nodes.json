@@ -7546,10 +7546,6 @@
         "asn": "AS200303"
     },
     {
-        "nickname": "atacama",
-        "asn": "AS8943"
-    },
-    {
         "nickname": "UnredactedRussia",
         "exit_address": [
             "23.191.200.16"
@@ -15310,6 +15306,9 @@
     },
     {
         "nickname": "mystizone",
+        "exit_address": [
+            "185.217.2.239"
+        ],
         "asn": "AS49372"
     },
     {
@@ -22520,6 +22519,10 @@
         "asn": "AS30217"
     },
     {
+        "nickname": "bodgerbodger",
+        "asn": "AS5607"
+    },
+    {
         "nickname": "giesskanne",
         "asn": "AS197540"
     },
@@ -25930,6 +25933,10 @@
         "asn": "AS197540"
     },
     {
+        "nickname": "psomip05",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "MajorCadenceRelay2",
         "asn": "AS16276"
     },
@@ -26937,6 +26944,10 @@
     {
         "nickname": "baguette",
         "asn": "AS21409"
+    },
+    {
+        "nickname": "MahdalCommunity",
+        "asn": "AS47583"
     },
     {
         "nickname": "leonardo",
@@ -31318,10 +31329,6 @@
     {
         "nickname": "yungbae",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS29066"
     },
     {
         "nickname": "NTH51R2",
