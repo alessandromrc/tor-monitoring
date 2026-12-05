@@ -189,6 +189,9 @@
     },
     {
         "nickname": "eo190",
+        "exit_address": [
+            "23.129.64.190"
+        ],
         "asn": "AS396507"
     },
     {
@@ -5786,6 +5789,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "Bishibosh",
+        "asn": "AS133159"
+    },
+    {
         "nickname": "Tanithil",
         "asn": "AS14061"
     },
@@ -6489,6 +6496,10 @@
     {
         "nickname": "fluffypancakes006nl",
         "asn": "AS199654"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS16276"
     },
     {
         "nickname": "KingPommes",
@@ -8856,10 +8867,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "rdExiTorNode",
-        "asn": "AS16276"
-    },
-    {
         "nickname": "anthonyhamilton",
         "asn": "AS36849"
     },
@@ -9726,6 +9733,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "BogalusaRelay",
+        "asn": "AS7018"
+    },
+    {
         "nickname": "kofatra",
         "exit_address": [
             "23.129.64.171"
@@ -9925,6 +9936,10 @@
     {
         "nickname": "Razservers",
         "asn": "AS12552"
+    },
+    {
+        "nickname": "SYSNde01",
+        "asn": "AS24961"
     },
     {
         "nickname": "SOL42",
@@ -21464,6 +21479,10 @@
     {
         "nickname": "SVTorRelay",
         "asn": "AS9299"
+    },
+    {
+        "nickname": "shadow",
+        "asn": "AS16276"
     },
     {
         "nickname": "code",
@@ -36437,10 +36456,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "FreedomVault",
-        "asn": "AS46690"
-    },
-    {
         "nickname": "prsv",
         "asn": "AS16276"
     },
@@ -46351,6 +46366,9 @@
     },
     {
         "nickname": "Quintex119",
+        "exit_address": [
+            "204.8.96.109"
+        ],
         "asn": "AS62744"
     },
     {
