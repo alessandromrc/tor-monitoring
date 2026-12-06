@@ -1042,6 +1042,9 @@
     },
     {
         "nickname": "flokinet2n7",
+        "exit_address": [
+            "185.246.188.74"
+        ],
         "asn": "AS200651"
     },
     {
@@ -2629,10 +2632,6 @@
     {
         "nickname": "birdsnest",
         "asn": "AS3209"
-    },
-    {
-        "nickname": "mgvx",
-        "asn": "AS8708"
     },
     {
         "nickname": "jorcali",
@@ -12917,6 +12916,9 @@
     },
     {
         "nickname": "Quintex161",
+        "exit_address": [
+            "204.8.96.150"
+        ],
         "asn": "AS62744"
     },
     {
@@ -22100,7 +22102,7 @@
         "asn": "AS11878"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS49808"
     },
     {
@@ -25394,6 +25396,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.34"
+        ],
         "asn": "AS27284"
     },
     {
@@ -45386,10 +45391,6 @@
         "asn": "AS201409"
     },
     {
-        "nickname": "AltSGP10",
-        "asn": "AS215859"
-    },
-    {
         "nickname": "technosyndical1",
         "asn": "AS16276"
     },
@@ -49927,6 +49928,9 @@
     },
     {
         "nickname": "Quintex235",
+        "exit_address": [
+            "204.8.96.84"
+        ],
         "asn": "AS62744"
     },
     {
@@ -50145,7 +50149,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS49808"
     },
     {
