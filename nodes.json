@@ -20274,10 +20274,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "FREEPALESTINE",
-        "asn": "AS213772"
-    },
-    {
         "nickname": "artikel10ber16",
         "exit_address": [
             "185.220.101.4"
@@ -21948,7 +21944,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor5",
+        "nickname": "as214958tor4",
         "asn": "AS8283"
     },
     {
@@ -38296,7 +38292,7 @@
     },
     {
         "nickname": "Kukers86PL",
-        "asn": "AS8374"
+        "asn": "AS12741"
     },
     {
         "nickname": "PrivateRelay",
@@ -50318,6 +50314,9 @@
     },
     {
         "nickname": "Quintex42",
+        "exit_address": [
+            "204.8.96.65"
+        ],
         "asn": "AS62744"
     },
     {
