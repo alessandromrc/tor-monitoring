@@ -7514,9 +7514,6 @@
     },
     {
         "nickname": "dim",
-        "exit_address": [
-            "45.9.156.110"
-        ],
         "asn": "AS211619"
     },
     {
@@ -10616,6 +10613,10 @@
             "5.2.69.85"
         ],
         "asn": "AS60404"
+    },
+    {
+        "nickname": "Starship",
+        "asn": "AS24940"
     },
     {
         "nickname": "kiew",
@@ -33956,10 +33957,6 @@
             "23.128.248.169"
         ],
         "asn": "AS400226"
-    },
-    {
-        "nickname": "sartre2",
-        "asn": "AS200651"
     },
     {
         "nickname": "judoka",
