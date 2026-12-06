@@ -3234,9 +3234,6 @@
     },
     {
         "nickname": "FlutterTor",
-        "exit_address": [
-            "46.247.108.163"
-        ],
         "asn": "AS58087"
     },
     {
@@ -8388,7 +8385,7 @@
         "asn": "AS7018"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS49808"
     },
     {
@@ -10315,7 +10312,7 @@
         "asn": "AS63949"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS49808"
     },
     {
@@ -12893,6 +12890,10 @@
         "asn": "AS24940"
     },
     {
+        "nickname": "RCM21323",
+        "asn": "AS9009"
+    },
+    {
         "nickname": "prsv",
         "asn": "AS16276"
     },
@@ -14193,6 +14194,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.22"
+        ],
         "asn": "AS27284"
     },
     {
@@ -16473,9 +16477,6 @@
     },
     {
         "nickname": "FreeExita8cc37d5",
-        "exit_address": [
-            "82.163.7.222"
-        ],
         "asn": "AS213929"
     },
     {
@@ -21947,7 +21948,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor4",
+        "nickname": "as214958tor5",
         "asn": "AS8283"
     },
     {
@@ -28916,6 +28917,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "185.207.107.216"
+        ],
         "asn": "AS197540"
     },
     {
@@ -34668,7 +34672,7 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS49808"
     },
     {
@@ -40691,9 +40695,6 @@
     },
     {
         "nickname": "FreeExit8bc61584",
-        "exit_address": [
-            "82.163.7.220"
-        ],
         "asn": "AS213929"
     },
     {
@@ -41942,10 +41943,6 @@
     {
         "nickname": "NTH75R1",
         "asn": "AS215125"
-    },
-    {
-        "nickname": "zgato",
-        "asn": "AS40156"
     },
     {
         "nickname": "ididntedithecofnig",
@@ -43775,7 +43772,7 @@
         "asn": "AS215248"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS49808"
     },
     {
@@ -44224,6 +44221,10 @@
             "195.176.3.24"
         ],
         "asn": "AS559"
+    },
+    {
+        "nickname": "RCM21354",
+        "asn": "AS9009"
     },
     {
         "nickname": "nickiminaj",
@@ -49348,6 +49349,9 @@
     },
     {
         "nickname": "ForPrivacyNET",
+        "exit_address": [
+            "185.220.101.60"
+        ],
         "asn": "AS60729"
     },
     {
