@@ -25254,6 +25254,9 @@
     },
     {
         "nickname": "europeantgah",
+        "exit_address": [
+            "198.167.206.238"
+        ],
         "asn": "AS39287"
     },
     {
@@ -28527,6 +28530,10 @@
     {
         "nickname": "f292b82fd6f083b6",
         "asn": "AS3215"
+    },
+    {
+        "nickname": "ObnoxiousRelay",
+        "asn": "AS852"
     },
     {
         "nickname": "DFRI131",
@@ -46654,6 +46661,10 @@
             "185.220.101.3"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "Piratenpartei09",
+        "asn": "AS197540"
     },
     {
         "nickname": "AdlerSRG",
