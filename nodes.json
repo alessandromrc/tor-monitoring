@@ -2622,6 +2622,10 @@
         "asn": "AS211507"
     },
     {
+        "nickname": "vipermint",
+        "asn": "AS136258"
+    },
+    {
         "nickname": "cray",
         "asn": "AS16276"
     },
@@ -3636,6 +3640,10 @@
             "185.227.68.78"
         ],
         "asn": "AS206804"
+    },
+    {
+        "nickname": "tormetormetoryou",
+        "asn": "AS5089"
     },
     {
         "nickname": "UnredactedDrake",
@@ -7215,6 +7223,10 @@
             "185.100.85.25"
         ],
         "asn": "AS200651"
+    },
+    {
+        "nickname": "OblongOrangutan",
+        "asn": "AS7922"
     },
     {
         "nickname": "chiiild",
@@ -20092,6 +20104,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "192.3.146.187"
+        ],
         "asn": "AS36352"
     },
     {
@@ -21901,6 +21916,10 @@
     {
         "nickname": "Unnamed",
         "asn": "AS136258"
+    },
+    {
+        "nickname": "fekarelay",
+        "asn": "AS20845"
     },
     {
         "nickname": "strtor02",
@@ -25733,10 +25752,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "when",
-        "asn": "AS16276"
-    },
-    {
         "nickname": "torexitams00",
         "exit_address": [
             "45.66.35.20"
@@ -26320,6 +26335,9 @@
     },
     {
         "nickname": "e2bfe70cc1",
+        "exit_address": [
+            "185.186.76.110"
+        ],
         "asn": "AS136258"
     },
     {
@@ -35546,6 +35564,10 @@
         "asn": "AS214677"
     },
     {
+        "nickname": "MyExitNode3769",
+        "asn": "AS219506"
+    },
+    {
         "nickname": "AcadiTorRelay",
         "asn": "AS7018"
     },
@@ -38315,7 +38337,7 @@
     },
     {
         "nickname": "Kukers86PL",
-        "asn": "AS12741"
+        "asn": "AS8374"
     },
     {
         "nickname": "PrivateRelay",
@@ -41299,6 +41321,10 @@
     {
         "nickname": "defconrelay14",
         "asn": "AS7922"
+    },
+    {
+        "nickname": "ClimbHigher",
+        "asn": "AS2856"
     },
     {
         "nickname": "artikel10ber78",
@@ -46032,10 +46058,6 @@
     {
         "nickname": "InVinoVeritas6",
         "asn": "AS211507"
-    },
-    {
-        "nickname": "art1kel",
-        "asn": "AS400596"
     },
     {
         "nickname": "seadog007",
