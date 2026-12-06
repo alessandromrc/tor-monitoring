@@ -15834,6 +15834,10 @@
         "asn": "AS8560"
     },
     {
+        "nickname": "HacklabMondovi003",
+        "asn": "AS13113"
+    },
+    {
         "nickname": "fuchs2",
         "asn": "AS24940"
     },
@@ -19508,6 +19512,9 @@
     },
     {
         "nickname": "Char1zard",
+        "exit_address": [
+            "154.38.167.28"
+        ],
         "asn": "AS40021"
     },
     {
@@ -24021,6 +24028,10 @@
     {
         "nickname": "MyExperimentalExit",
         "asn": "AS63949"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS7922"
     },
     {
         "nickname": "Quintex39",
@@ -43280,10 +43291,6 @@
             "192.42.116.100"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "PingPongInAndOut",
-        "asn": "AS56478"
     },
     {
         "nickname": "Edric",
