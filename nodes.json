@@ -30725,10 +30725,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "Kalanthia",
-        "asn": "AS5650"
-    },
-    {
         "nickname": "FromSwedenWithLove",
         "asn": "AS42708"
     },
@@ -32901,9 +32897,6 @@
     },
     {
         "nickname": "freeforall",
-        "exit_address": [
-            "137.220.120.168"
-        ],
         "asn": "AS56478"
     },
     {
@@ -35569,6 +35562,9 @@
     },
     {
         "nickname": "MyExitNode3769",
+        "exit_address": [
+            "94.183.167.67"
+        ],
         "asn": "AS219506"
     },
     {
