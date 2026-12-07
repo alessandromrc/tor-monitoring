@@ -661,6 +661,10 @@
         "asn": "AS13030"
     },
     {
+        "nickname": "3300Warriorculture",
+        "asn": "AS44925"
+    },
+    {
         "nickname": "kykeon",
         "asn": "AS9009"
     },
@@ -4386,6 +4390,10 @@
     {
         "nickname": "paxtonvps01c",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "MeinProxmoxRelay",
+        "asn": "AS3320"
     },
     {
         "nickname": "ziorufus",
@@ -13487,6 +13495,10 @@
     {
         "nickname": "MyMiddleRelay",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "limitededition",
+        "asn": "AS44925"
     },
     {
         "nickname": "skyzoobrooklyn",
@@ -25275,6 +25287,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.213",
             "198.167.206.238"
         ],
         "asn": "AS39287"
@@ -35115,10 +35128,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "astarseran",
-        "asn": "AS51167"
-    },
-    {
         "nickname": "relayon0171",
         "exit_address": [
             "185.220.101.171"
@@ -41629,6 +41638,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "tweakin",
+        "asn": "AS44925"
+    },
+    {
         "nickname": "sideshowbob",
         "asn": "AS46475"
     },
@@ -43751,6 +43764,10 @@
     {
         "nickname": "BSDrelay07",
         "asn": "AS8560"
+    },
+    {
+        "nickname": "SgRelayNL100",
+        "asn": "AS43180"
     },
     {
         "nickname": "as215248tor1d",
@@ -46859,6 +46876,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "cpanneeda",
+        "asn": "AS41075"
+    },
+    {
         "nickname": "zgato",
         "asn": "AS12479"
     },
@@ -47691,10 +47712,6 @@
             "192.42.116.145"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "DarkOrchard",
-        "asn": "AS398777"
     },
     {
         "nickname": "theTorDoor",
@@ -50335,10 +50352,6 @@
     {
         "nickname": "lunoxia",
         "asn": "AS48314"
-    },
-    {
-        "nickname": "prlvrelay7315",
-        "asn": "AS16276"
     },
     {
         "nickname": "surfeasy",
