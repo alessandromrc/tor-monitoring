@@ -27059,6 +27059,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "MorpheusRN2",
+        "asn": "AS47583"
+    },
+    {
         "nickname": "NTH66R2",
         "exit_address": [
             "192.42.116.66"
@@ -35944,6 +35948,9 @@
     },
     {
         "nickname": "Zoom",
+        "exit_address": [
+            "93.127.143.163"
+        ],
         "asn": "AS401479"
     },
     {
@@ -36445,10 +36452,6 @@
     {
         "nickname": "NTH84R1",
         "asn": "AS215125"
-    },
-    {
-        "nickname": "torud2",
-        "asn": "AS8560"
     },
     {
         "nickname": "XMRoneLove",
@@ -37041,9 +37044,6 @@
     },
     {
         "nickname": "Bacon8ter",
-        "exit_address": [
-            "217.156.49.33"
-        ],
         "asn": "AS9009"
     },
     {
@@ -42124,10 +42124,6 @@
     {
         "nickname": "theTorDoor",
         "asn": "AS11878"
-    },
-    {
-        "nickname": "TannhauserGate",
-        "asn": "AS202422"
     },
     {
         "nickname": "eo192",
