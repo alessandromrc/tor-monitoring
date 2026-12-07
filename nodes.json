@@ -4597,6 +4597,9 @@
     },
     {
         "nickname": "DFRI56",
+        "exit_address": [
+            "171.25.193.36"
+        ],
         "asn": "AS198093"
     },
     {
@@ -13016,6 +13019,10 @@
         "asn": "AS34224"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS138754"
+    },
+    {
         "nickname": "NTH58R5",
         "exit_address": [
             "192.42.116.58"
@@ -14077,6 +14084,9 @@
     },
     {
         "nickname": "runesandrelics",
+        "exit_address": [
+            "54.36.108.162"
+        ],
         "asn": "AS16276"
     },
     {
@@ -14811,10 +14821,6 @@
     {
         "nickname": "TorRelayjtvwmacd",
         "asn": "AS14061"
-    },
-    {
-        "nickname": "Kukers86PL",
-        "asn": "AS8374"
     },
     {
         "nickname": "Quintex468",
@@ -23578,6 +23584,10 @@
         "asn": "AS29580"
     },
     {
+        "nickname": "DolfijneTorRelay01",
+        "asn": "AS15435"
+    },
+    {
         "nickname": "hnlexit2",
         "exit_address": [
             "141.239.158.222"
@@ -27453,9 +27463,6 @@
     },
     {
         "nickname": "glide",
-        "exit_address": [
-            "179.43.178.83"
-        ],
         "asn": "AS51852"
     },
     {
@@ -28485,9 +28492,6 @@
     },
     {
         "nickname": "eden",
-        "exit_address": [
-            "194.55.167.14"
-        ],
         "asn": "AS197648"
     },
     {
@@ -30370,6 +30374,9 @@
     },
     {
         "nickname": "Quintex248",
+        "exit_address": [
+            "204.8.96.71"
+        ],
         "asn": "AS62744"
     },
     {
@@ -32716,9 +32723,6 @@
     },
     {
         "nickname": "cloudwaddieExit",
-        "exit_address": [
-            "94.249.178.227"
-        ],
         "asn": "AS215365"
     },
     {
@@ -33361,6 +33365,9 @@
     },
     {
         "nickname": "Quintex269",
+        "exit_address": [
+            "204.8.96.158"
+        ],
         "asn": "AS62744"
     },
     {
@@ -35532,10 +35539,6 @@
             "94.183.167.67"
         ],
         "asn": "AS219506"
-    },
-    {
-        "nickname": "AcadiTorRelay",
-        "asn": "AS7018"
     },
     {
         "nickname": "FacadeAliceBob",
@@ -47460,6 +47463,9 @@
     },
     {
         "nickname": "okade",
+        "exit_address": [
+            "152.53.210.165"
+        ],
         "asn": "AS214996"
     },
     {
