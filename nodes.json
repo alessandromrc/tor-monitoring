@@ -7214,6 +7214,10 @@
         "asn": "AS200651"
     },
     {
+        "nickname": "lancelot",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "OblongOrangutan",
         "asn": "AS7922"
     },
@@ -38279,7 +38283,7 @@
     },
     {
         "nickname": "Kukers86PL",
-        "asn": "AS8374"
+        "asn": "AS12741"
     },
     {
         "nickname": "PrivateRelay",
@@ -47456,9 +47460,6 @@
     },
     {
         "nickname": "okade",
-        "exit_address": [
-            "152.53.210.165"
-        ],
         "asn": "AS214996"
     },
     {
@@ -50090,6 +50091,9 @@
     },
     {
         "nickname": "hootu",
+        "exit_address": [
+            "194.180.188.149"
+        ],
         "asn": "AS57043"
     },
     {
