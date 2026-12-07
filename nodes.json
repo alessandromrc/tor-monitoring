@@ -14116,10 +14116,6 @@
         "asn": "AS9443"
     },
     {
-        "nickname": "default",
-        "asn": "AS9378"
-    },
-    {
         "nickname": "skyzoo",
         "asn": "AS36849"
     },
@@ -23096,6 +23092,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS5410"
+    },
+    {
         "nickname": "NTH118R7",
         "exit_address": [
             "192.42.116.118"
@@ -29996,6 +29996,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "SgRelayNL100",
+        "asn": "AS24940"
+    },
+    {
         "nickname": "simonrex",
         "asn": "AS36849"
     },
@@ -31352,6 +31356,10 @@
     {
         "nickname": "philotes2",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "BeattheHeat",
+        "asn": "AS41075"
     },
     {
         "nickname": "phobos",
@@ -33434,10 +33442,6 @@
             "23.191.200.60"
         ],
         "asn": "AS401401"
-    },
-    {
-        "nickname": "technologic",
-        "asn": "AS6128"
     },
     {
         "nickname": "TransRights",
@@ -38939,6 +38943,10 @@
     {
         "nickname": "NTH15R1",
         "asn": "AS215125"
+    },
+    {
+        "nickname": "dresdenitsoeppoert",
+        "asn": "AS3320"
     },
     {
         "nickname": "SyncCoreNode4",
