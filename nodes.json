@@ -2646,6 +2646,10 @@
         "asn": "AS3209"
     },
     {
+        "nickname": "mgvx",
+        "asn": "AS8708"
+    },
+    {
         "nickname": "jorcali",
         "asn": "AS36352"
     },
@@ -8943,10 +8947,6 @@
     {
         "nickname": "Entry9324",
         "asn": "AS27747"
-    },
-    {
-        "nickname": "raylund",
-        "asn": "AS34878"
     },
     {
         "nickname": "theTorDoor",
@@ -19752,6 +19752,9 @@
     },
     {
         "nickname": "TheBlur",
+        "exit_address": [
+            "5.255.123.164"
+        ],
         "asn": "AS60404"
     },
     {
@@ -31112,10 +31115,6 @@
     {
         "nickname": "breadcan",
         "asn": "AS8881"
-    },
-    {
-        "nickname": "firstor2",
-        "asn": "AS197922"
     },
     {
         "nickname": "INSRelay14at8443",
