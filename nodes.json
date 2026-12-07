@@ -3371,6 +3371,9 @@
     },
     {
         "nickname": "oldInJoke",
+        "exit_address": [
+            "81.90.116.150"
+        ],
         "asn": "AS2586"
     },
     {
@@ -15757,6 +15760,9 @@
     },
     {
         "nickname": "d2d4",
+        "exit_address": [
+            "185.129.61.129"
+        ],
         "asn": "AS210731"
     },
     {
@@ -18206,6 +18212,10 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "KallimaRelay",
+        "asn": "AS577"
     },
     {
         "nickname": "Viking2007",
@@ -38280,7 +38290,7 @@
     },
     {
         "nickname": "Kukers86PL",
-        "asn": "AS12741"
+        "asn": "AS8374"
     },
     {
         "nickname": "PrivateRelay",
