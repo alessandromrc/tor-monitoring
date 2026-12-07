@@ -4496,6 +4496,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Torchier",
+        "asn": "AS53667"
+    },
+    {
         "nickname": "Quetzalcoatl",
         "exit_address": [
             "107.175.92.69"
@@ -5243,10 +5247,6 @@
     {
         "nickname": "punchtde",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "mangtor",
-        "asn": "AS22030"
     },
     {
         "nickname": "Shallot",
@@ -12023,6 +12023,10 @@
     {
         "nickname": "rodwave",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "KinreadRelay",
+        "asn": "AS24940"
     },
     {
         "nickname": "QuintexAirVPN30",
@@ -26330,7 +26334,7 @@
     },
     {
         "nickname": "TwiddlyBits",
-        "asn": "AS7018"
+        "asn": "AS8560"
     },
     {
         "nickname": "Quintex438",
@@ -32678,10 +32682,6 @@
     {
         "nickname": "rockyrelaytor",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "TehRelayV3",
-        "asn": "AS5617"
     },
     {
         "nickname": "Sidewinder",
