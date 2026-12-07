@@ -21029,6 +21029,9 @@
     },
     {
         "nickname": "lsnnt",
+        "exit_address": [
+            "152.53.55.140"
+        ],
         "asn": "AS214996"
     },
     {
@@ -38286,7 +38289,7 @@
     },
     {
         "nickname": "Kukers86PL",
-        "asn": "AS12741"
+        "asn": "AS8374"
     },
     {
         "nickname": "PrivateRelay",
@@ -49760,6 +49763,10 @@
         "asn": "AS30823"
     },
     {
+        "nickname": "commufa",
+        "asn": "AS18126"
+    },
+    {
         "nickname": "DonTheMessenger",
         "asn": "AS7922"
     },
@@ -50350,6 +50357,9 @@
     },
     {
         "nickname": "prost",
+        "exit_address": [
+            "77.48.28.237"
+        ],
         "asn": "AS16019"
     },
     {
