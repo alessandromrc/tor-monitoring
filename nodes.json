@@ -4968,6 +4968,10 @@
         "asn": "AS29222"
     },
     {
+        "nickname": "antares",
+        "asn": "AS9044"
+    },
+    {
         "nickname": "SchulteTorRelay001",
         "asn": "AS16276"
     },
@@ -8236,6 +8240,9 @@
     },
     {
         "nickname": "artikel5ev10b",
+        "exit_address": [
+            "185.170.114.25"
+        ],
         "asn": "AS197540"
     },
     {
@@ -14259,6 +14266,10 @@
             "80.67.172.162"
         ],
         "asn": "AS20766"
+    },
+    {
+        "nickname": "MIR",
+        "asn": "AS16276"
     },
     {
         "nickname": "RCM21367",
@@ -28498,6 +28509,9 @@
     },
     {
         "nickname": "eden",
+        "exit_address": [
+            "194.55.167.14"
+        ],
         "asn": "AS197648"
     },
     {
@@ -34829,6 +34843,9 @@
     },
     {
         "nickname": "artikel5ev10",
+        "exit_address": [
+            "185.170.114.25"
+        ],
         "asn": "AS197540"
     },
     {
