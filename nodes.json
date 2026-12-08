@@ -662,6 +662,9 @@
     },
     {
         "nickname": "3300Warriorculture",
+        "exit_address": [
+            "89.127.232.224"
+        ],
         "asn": "AS44925"
     },
     {
@@ -13494,6 +13497,9 @@
     },
     {
         "nickname": "limitededition",
+        "exit_address": [
+            "89.147.111.87"
+        ],
         "asn": "AS44925"
     },
     {
@@ -26339,6 +26345,9 @@
     },
     {
         "nickname": "e2bfe70cc1",
+        "exit_address": [
+            "185.186.76.110"
+        ],
         "asn": "AS136258"
     },
     {
@@ -29734,6 +29743,10 @@
         "asn": "AS61272"
     },
     {
+        "nickname": "cebolla",
+        "asn": "AS20836"
+    },
+    {
         "nickname": "ashburnghoul",
         "asn": "AS31898"
     },
@@ -31352,6 +31365,9 @@
     },
     {
         "nickname": "BeattheHeat",
+        "exit_address": [
+            "185.225.69.187"
+        ],
         "asn": "AS41075"
     },
     {
@@ -33164,10 +33180,6 @@
     {
         "nickname": "olabobamanmu",
         "asn": "AS12876"
-    },
-    {
-        "nickname": "midrelay",
-        "asn": "AS214382"
     },
     {
         "nickname": "DunblaneScotland",
@@ -35971,9 +35983,6 @@
     },
     {
         "nickname": "Zoom",
-        "exit_address": [
-            "93.127.143.163"
-        ],
         "asn": "AS401479"
     },
     {
@@ -36888,7 +36897,7 @@
     },
     {
         "nickname": "FrizzyTOR",
-        "asn": "AS24608"
+        "asn": "AS1267"
     },
     {
         "nickname": "kaynewest",
@@ -40926,6 +40935,10 @@
         "asn": "AS34702"
     },
     {
+        "nickname": "ididnteditheconfig",
+        "asn": "AS3320"
+    },
+    {
         "nickname": "woody",
         "asn": "AS214036"
     },
@@ -41612,10 +41625,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS2033"
-    },
-    {
         "nickname": "r3l4y69",
         "asn": "AS200019"
     },
@@ -41640,6 +41649,9 @@
     },
     {
         "nickname": "tweakin",
+        "exit_address": [
+            "89.147.110.82"
+        ],
         "asn": "AS44925"
     },
     {
@@ -46878,6 +46890,9 @@
     },
     {
         "nickname": "cpanneeda",
+        "exit_address": [
+            "185.225.69.222"
+        ],
         "asn": "AS41075"
     },
     {
