@@ -4190,9 +4190,6 @@
     },
     {
         "nickname": "DFRI77",
-        "exit_address": [
-            "171.25.193.39"
-        ],
         "asn": "AS198093"
     },
     {
@@ -21097,6 +21094,10 @@
         "asn": "AS50266"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS45102"
+    },
+    {
         "nickname": "kadare",
         "asn": "AS213683"
     },
@@ -26267,6 +26268,10 @@
     {
         "nickname": "tee2",
         "asn": "AS43289"
+    },
+    {
+        "nickname": "relay",
+        "asn": "AS58507"
     },
     {
         "nickname": "fatpat",
@@ -33161,9 +33166,6 @@
     },
     {
         "nickname": "UnredactedPonting",
-        "exit_address": [
-            "23.191.200.90"
-        ],
         "asn": "AS401401"
     },
     {
@@ -33273,6 +33275,10 @@
     {
         "nickname": "booth",
         "asn": "AS208323"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS45102"
     },
     {
         "nickname": "24hrs",
@@ -35976,6 +35982,9 @@
     },
     {
         "nickname": "Zoom",
+        "exit_address": [
+            "93.127.143.163"
+        ],
         "asn": "AS401479"
     },
     {
@@ -46016,6 +46025,10 @@
     {
         "nickname": "InVinoVeritas6",
         "asn": "AS211507"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS45102"
     },
     {
         "nickname": "seadog007",
