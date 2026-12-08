@@ -6587,6 +6587,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "SomeTorinAS200462",
+        "asn": "AS200462"
+    },
+    {
         "nickname": "Quintex270",
         "exit_address": [
             "204.8.96.159"
@@ -9613,9 +9617,6 @@
     },
     {
         "nickname": "wippvannwinkle",
-        "exit_address": [
-            "194.53.137.102"
-        ],
         "asn": "AS9009"
     },
     {
@@ -20133,6 +20134,9 @@
     },
     {
         "nickname": "Quintex68",
+        "exit_address": [
+            "204.8.96.157"
+        ],
         "asn": "AS62744"
     },
     {
@@ -22213,6 +22217,10 @@
     {
         "nickname": "FukOnlineSafetyAct",
         "asn": "AS14061"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS45102"
     },
     {
         "nickname": "NTH18R6",
@@ -29022,10 +29030,6 @@
     {
         "nickname": "mpan11",
         "asn": "AS5617"
-    },
-    {
-        "nickname": "Darckis",
-        "asn": "AS9009"
     },
     {
         "nickname": "gottahavemyp0ps",
@@ -37243,6 +37247,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.21"
+        ],
         "asn": "AS27284"
     },
     {
@@ -42960,7 +42967,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
@@ -44138,6 +44145,9 @@
     },
     {
         "nickname": "relayongorellik",
+        "exit_address": [
+            "185.220.100.251"
+        ],
         "asn": "AS205100"
     },
     {
