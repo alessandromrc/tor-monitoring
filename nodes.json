@@ -6815,7 +6815,7 @@
     },
     {
         "nickname": "ClaireNO2",
-        "asn": "AS56655"
+        "asn": "AS57043"
     },
     {
         "nickname": "hopeforabetterworld",
@@ -18987,6 +18987,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "AnonymousRelay",
+        "asn": "AS48753"
+    },
+    {
         "nickname": "TORkedOff",
         "asn": "AS8560"
     },
@@ -25322,6 +25326,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.176",
             "198.167.206.213"
         ],
         "asn": "AS39287"
