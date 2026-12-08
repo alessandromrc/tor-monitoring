@@ -5882,10 +5882,6 @@
         "asn": "AS1257"
     },
     {
-        "nickname": "prlvrelay7315",
-        "asn": "AS16276"
-    },
-    {
         "nickname": "allen",
         "asn": "AS208323"
     },
@@ -6634,6 +6630,10 @@
     {
         "nickname": "mimihc09",
         "asn": "AS39618"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS45102"
     },
     {
         "nickname": "NTH68R6",
@@ -8117,6 +8117,10 @@
     {
         "nickname": "moeph",
         "asn": "AS399646"
+    },
+    {
+        "nickname": "juneexit",
+        "asn": "AS135377"
     },
     {
         "nickname": "StormyCloud",
@@ -20119,9 +20123,6 @@
     },
     {
         "nickname": "Quintex68",
-        "exit_address": [
-            "204.8.96.157"
-        ],
         "asn": "AS62744"
     },
     {
@@ -22746,9 +22747,6 @@
     },
     {
         "nickname": "Quintex358",
-        "exit_address": [
-            "204.8.96.147"
-        ],
         "asn": "AS62744"
     },
     {
@@ -28972,6 +28970,9 @@
     },
     {
         "nickname": "0xdeadbeef",
+        "exit_address": [
+            "46.105.20.238"
+        ],
         "asn": "AS16276"
     },
     {
@@ -37228,9 +37229,6 @@
     },
     {
         "nickname": "prsv",
-        "exit_address": [
-            "147.90.235.21"
-        ],
         "asn": "AS27284"
     },
     {
