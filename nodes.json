@@ -4190,6 +4190,9 @@
     },
     {
         "nickname": "DFRI77",
+        "exit_address": [
+            "171.25.193.39"
+        ],
         "asn": "AS198093"
     },
     {
@@ -8120,6 +8123,9 @@
     },
     {
         "nickname": "juneexit",
+        "exit_address": [
+            "103.234.62.220"
+        ],
         "asn": "AS135377"
     },
     {
@@ -8539,6 +8545,10 @@
             "192.42.116.43"
         ],
         "asn": "AS215125"
+    },
+    {
+        "nickname": "clarkquay",
+        "asn": "AS41075"
     },
     {
         "nickname": "estrade",
@@ -9249,6 +9259,10 @@
     {
         "nickname": "MyPrivateExit",
         "asn": "AS215311"
+    },
+    {
+        "nickname": "GhostBeeRelay",
+        "asn": "AS39287"
     },
     {
         "nickname": "zro",
@@ -17980,10 +17994,6 @@
         "asn": "AS218428"
     },
     {
-        "nickname": "NoPeace",
-        "asn": "AS201670"
-    },
-    {
         "nickname": "FloTheDev",
         "asn": "AS24940"
     },
@@ -22747,6 +22757,9 @@
     },
     {
         "nickname": "Quintex358",
+        "exit_address": [
+            "204.8.96.147"
+        ],
         "asn": "AS62744"
     },
     {
@@ -24637,6 +24650,10 @@
             "171.25.193.45"
         ],
         "asn": "AS198093"
+    },
+    {
+        "nickname": "Faustino50",
+        "asn": "AS36352"
     },
     {
         "nickname": "relayon0176",
@@ -41261,6 +41278,10 @@
         "asn": "AS58087"
     },
     {
+        "nickname": "ywaifir",
+        "asn": "AS28753"
+    },
+    {
         "nickname": "CYPNODE1R2",
         "asn": "AS16276"
     },
@@ -44117,9 +44138,6 @@
     },
     {
         "nickname": "relayongorellik",
-        "exit_address": [
-            "185.220.100.251"
-        ],
         "asn": "AS205100"
     },
     {
@@ -44572,6 +44590,9 @@
     },
     {
         "nickname": "Quintex461",
+        "exit_address": [
+            "204.8.96.150"
+        ],
         "asn": "AS62744"
     },
     {
