@@ -9359,6 +9359,10 @@
         "asn": "AS198093"
     },
     {
+        "nickname": "UhdenVPS2",
+        "asn": "AS62005"
+    },
+    {
         "nickname": "myLittleRelay",
         "asn": "AS3320"
     },
@@ -14024,6 +14028,10 @@
     {
         "nickname": "ididnteditheconfig",
         "asn": "AS204957"
+    },
+    {
+        "nickname": "UhdenVPS3",
+        "asn": "AS202053"
     },
     {
         "nickname": "toritounam",
@@ -25325,8 +25333,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.213",
-            "198.167.206.238"
+            "198.167.206.213"
         ],
         "asn": "AS39287"
     },
@@ -34877,9 +34884,6 @@
     },
     {
         "nickname": "artikel5ev10",
-        "exit_address": [
-            "185.170.114.25"
-        ],
         "asn": "AS197540"
     },
     {
