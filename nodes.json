@@ -14118,10 +14118,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Relay",
-        "asn": "AS9443"
-    },
-    {
         "nickname": "skyzoo",
         "asn": "AS36849"
     },
@@ -20794,10 +20790,6 @@
         "asn": "AS1136"
     },
     {
-        "nickname": "SniffNode",
-        "asn": "AS9009"
-    },
-    {
         "nickname": "DOOM",
         "asn": "AS3209"
     },
@@ -26214,10 +26206,6 @@
             "147.90.235.226"
         ],
         "asn": "AS27284"
-    },
-    {
-        "nickname": "AU02Charity",
-        "asn": "AS16509"
     },
     {
         "nickname": "gangstaboo",
@@ -32493,10 +32481,6 @@
         "asn": "AS399122"
     },
     {
-        "nickname": "meowdy",
-        "asn": "AS11878"
-    },
-    {
         "nickname": "arbitraryTessa0",
         "asn": "AS24940"
     },
@@ -37142,6 +37126,9 @@
     },
     {
         "nickname": "japan",
+        "exit_address": [
+            "141.11.139.101"
+        ],
         "asn": "AS212336"
     },
     {
