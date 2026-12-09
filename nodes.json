@@ -9676,6 +9676,9 @@
     },
     {
         "nickname": "wippvannwinkle",
+        "exit_address": [
+            "194.53.137.102"
+        ],
         "asn": "AS9009"
     },
     {
@@ -16760,9 +16763,6 @@
     },
     {
         "nickname": "ForPrivacyNET",
-        "exit_address": [
-            "185.220.101.37"
-        ],
         "asn": "AS60729"
     },
     {
@@ -39989,6 +39989,10 @@
     {
         "nickname": "slukrelay01",
         "asn": "AS398101"
+    },
+    {
+        "nickname": "Emily",
+        "asn": "AS208226"
     },
     {
         "nickname": "artikel10buc04",
