@@ -9784,6 +9784,9 @@
     },
     {
         "nickname": "basalt",
+        "exit_address": [
+            "5.135.253.48"
+        ],
         "asn": "AS16276"
     },
     {
@@ -15236,6 +15239,10 @@
         "asn": "AS133398"
     },
     {
+        "nickname": "MoneroXMR",
+        "asn": "AS215659"
+    },
+    {
         "nickname": "bauruine",
         "asn": "AS51395"
     },
@@ -17802,10 +17809,6 @@
         "asn": "AS41075"
     },
     {
-        "nickname": "OneMoreTorRelay",
-        "asn": "AS395748"
-    },
-    {
         "nickname": "Quintex467",
         "exit_address": [
             "204.8.96.156"
@@ -19138,10 +19141,6 @@
     {
         "nickname": "CowGL",
         "asn": "AS31898"
-    },
-    {
-        "nickname": "oldInJoke",
-        "asn": "AS2586"
     },
     {
         "nickname": "NTH303R7",
@@ -21162,6 +21161,9 @@
     },
     {
         "nickname": "heron",
+        "exit_address": [
+            "5.196.129.56"
+        ],
         "asn": "AS16276"
     },
     {
