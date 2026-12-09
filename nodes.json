@@ -1118,10 +1118,6 @@
         "asn": "AS29222"
     },
     {
-        "nickname": "gergernet2",
-        "asn": "AS43150"
-    },
-    {
         "nickname": "as214958tor8",
         "asn": "AS8283"
     },
@@ -22600,10 +22596,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "obsidianrelay",
-        "asn": "AS215659"
-    },
-    {
         "nickname": "asapnast",
         "asn": "AS36849"
     },
@@ -35933,6 +35925,9 @@
     },
     {
         "nickname": "theseekingchild",
+        "exit_address": [
+            "180.150.226.99"
+        ],
         "asn": "AS45382"
     },
     {
@@ -43223,7 +43218,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
