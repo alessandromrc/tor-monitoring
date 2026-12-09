@@ -2459,6 +2459,10 @@
         "asn": "AS51167"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS2516"
+    },
+    {
         "nickname": "masstornyc",
         "asn": "AS36352"
     },
@@ -18076,6 +18080,10 @@
         "asn": "AS206236"
     },
     {
+        "nickname": "LauchRelay",
+        "asn": "AS24940"
+    },
+    {
         "nickname": "fabledview",
         "exit_address": [
             "212.73.134.204"
@@ -21151,6 +21159,10 @@
     {
         "nickname": "BensVPSRelayDE",
         "asn": "AS8560"
+    },
+    {
+        "nickname": "heron",
+        "asn": "AS16276"
     },
     {
         "nickname": "Quintex362",
@@ -24478,6 +24490,10 @@
     {
         "nickname": "CiiiTor",
         "asn": "AS31898"
+    },
+    {
+        "nickname": "CocoAreias2",
+        "asn": "AS19318"
     },
     {
         "nickname": "0000000000000000002",
@@ -27830,9 +27846,6 @@
     },
     {
         "nickname": "Quetzalcoatl",
-        "exit_address": [
-            "198.144.178.155"
-        ],
         "asn": "AS36352"
     },
     {
@@ -50041,6 +50054,10 @@
     {
         "nickname": "birchbark",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "GhostNetKennel",
+        "asn": "AS13037"
     },
     {
         "nickname": "prsv",
