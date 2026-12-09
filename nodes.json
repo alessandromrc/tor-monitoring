@@ -9486,6 +9486,10 @@
         "asn": "AS6192"
     },
     {
+        "nickname": "fabischwtorrelayHK",
+        "asn": "AS211507"
+    },
+    {
         "nickname": "prsv",
         "asn": "AS16276"
     },
@@ -17904,9 +17908,6 @@
     },
     {
         "nickname": "flokinet1n14",
-        "exit_address": [
-            "185.100.87.42"
-        ],
         "asn": "AS200651"
     },
     {
@@ -25472,7 +25473,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.176"
+            "198.167.206.176",
+            "198.167.206.247"
         ],
         "asn": "AS39287"
     },
@@ -31264,6 +31266,10 @@
             "204.8.96.184"
         ],
         "asn": "AS62744"
+    },
+    {
+        "nickname": "Trimblelink",
+        "asn": "AS42708"
     },
     {
         "nickname": "clan",
@@ -38425,6 +38431,10 @@
             "204.8.96.82"
         ],
         "asn": "AS62744"
+    },
+    {
+        "nickname": "ki5qhc",
+        "asn": "AS16276"
     },
     {
         "nickname": "NTH145R4",
@@ -48990,9 +49000,6 @@
     },
     {
         "nickname": "flokinet1n2",
-        "exit_address": [
-            "185.100.87.174"
-        ],
         "asn": "AS200651"
     },
     {
