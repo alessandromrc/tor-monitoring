@@ -33178,6 +33178,10 @@
         "asn": "AS215365"
     },
     {
+        "nickname": "OPIRelay02",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "NTH114R8",
         "exit_address": [
             "192.42.116.114"
@@ -48962,10 +48966,6 @@
             "147.90.234.115"
         ],
         "asn": "AS27284"
-    },
-    {
-        "nickname": "MyRelay",
-        "asn": "AS16276"
     },
     {
         "nickname": "theprivacyhaven",
