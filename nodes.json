@@ -25162,6 +25162,10 @@
         "asn": "AS15704"
     },
     {
+        "nickname": "DaleRelay",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "TinCan",
         "asn": "AS42885"
     },
@@ -26402,6 +26406,9 @@
     },
     {
         "nickname": "e2bfe70cc1",
+        "exit_address": [
+            "185.186.76.110"
+        ],
         "asn": "AS136258"
     },
     {
@@ -44112,10 +44119,6 @@
         "asn": "AS200088"
     },
     {
-        "nickname": "UnshakledPilot1",
-        "asn": "AS16276"
-    },
-    {
         "nickname": "artikel10buc10",
         "exit_address": [
             "185.100.85.25"
@@ -47747,10 +47750,6 @@
     {
         "nickname": "bumbum",
         "asn": "AS3209"
-    },
-    {
-        "nickname": "justifyDemocracy",
-        "asn": "AS51202"
     },
     {
         "nickname": "pilamurcha",
