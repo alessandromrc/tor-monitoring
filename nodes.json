@@ -3921,6 +3921,10 @@
         "asn": "AS57043"
     },
     {
+        "nickname": "NukeRelay1",
+        "asn": "AS812"
+    },
+    {
         "nickname": "opencommunity",
         "asn": "AS36352"
     },
@@ -6381,9 +6385,6 @@
     },
     {
         "nickname": "exit02",
-        "exit_address": [
-            "78.17.72.53"
-        ],
         "asn": "AS211019"
     },
     {
@@ -39730,10 +39731,6 @@
     {
         "nickname": "017700000001",
         "asn": "AS8708"
-    },
-    {
-        "nickname": "SlowServerForTor",
-        "asn": "AS47447"
     },
     {
         "nickname": "masstorams",
