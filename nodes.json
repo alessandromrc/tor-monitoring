@@ -8200,10 +8200,6 @@
         "asn": "AS200019"
     },
     {
-        "nickname": "metalcore",
-        "asn": "AS218219"
-    },
-    {
         "nickname": "seaofgreen",
         "asn": "AS9009"
     },
@@ -8673,9 +8669,6 @@
     },
     {
         "nickname": "BigLoop",
-        "exit_address": [
-            "23.137.254.244"
-        ],
         "asn": "AS40663"
     },
     {
@@ -10362,6 +10355,9 @@
     },
     {
         "nickname": "Quintex146",
+        "exit_address": [
+            "204.8.96.69"
+        ],
         "asn": "AS62744"
     },
     {
@@ -21064,6 +21060,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS7018"
+    },
+    {
         "nickname": "g0mez42",
         "asn": "AS149440"
     },
@@ -22136,7 +22136,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor4",
+        "nickname": "as214958tor5",
         "asn": "AS8283"
     },
     {
@@ -25625,6 +25625,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "sh97US105R",
+        "asn": "AS32181"
+    },
+    {
         "nickname": "prsv",
         "exit_address": [
             "147.90.234.34"
@@ -25841,6 +25845,9 @@
     },
     {
         "nickname": "Digitalcourage4ip4b",
+        "exit_address": [
+            "185.220.101.107"
+        ],
         "asn": "AS60729"
     },
     {
@@ -29925,6 +29932,10 @@
         "asn": "AS55720"
     },
     {
+        "nickname": "sh97NL103R",
+        "asn": "AS214677"
+    },
+    {
         "nickname": "digitalsquid3",
         "asn": "AS49981"
     },
@@ -31279,10 +31290,6 @@
             "204.8.96.184"
         ],
         "asn": "AS62744"
-    },
-    {
-        "nickname": "Trimblelink",
-        "asn": "AS42708"
     },
     {
         "nickname": "clan",
@@ -35034,6 +35041,10 @@
         "asn": "AS88"
     },
     {
+        "nickname": "sh97SG101R",
+        "asn": "AS209642"
+    },
+    {
         "nickname": "soma",
         "asn": "AS215659"
     },
@@ -35912,6 +35923,10 @@
     {
         "nickname": "evequefou7",
         "asn": "AS6181"
+    },
+    {
+        "nickname": "theseekingchild",
+        "asn": "AS45382"
     },
     {
         "nickname": "StarDreamQUN",
@@ -39060,6 +39075,10 @@
     {
         "nickname": "sorgerecht",
         "asn": "AS202448"
+    },
+    {
+        "nickname": "OPIRelay01",
+        "asn": "AS36352"
     },
     {
         "nickname": "monty",
