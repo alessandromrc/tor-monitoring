@@ -23769,6 +23769,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "wxthnetrly",
+        "asn": "AS2856"
+    },
+    {
         "nickname": "DFRI130",
         "exit_address": [
             "171.25.193.131"
@@ -32829,6 +32833,9 @@
     },
     {
         "nickname": "cloudwaddieExit",
+        "exit_address": [
+            "94.249.178.227"
+        ],
         "asn": "AS215365"
     },
     {
@@ -34659,10 +34666,6 @@
     {
         "nickname": "muchovisoy",
         "asn": "AS263812"
-    },
-    {
-        "nickname": "CyrrrtRelay",
-        "asn": "AS47692"
     },
     {
         "nickname": "eo221",
