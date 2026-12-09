@@ -22136,7 +22136,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor5",
+        "nickname": "as214958tor4",
         "asn": "AS8283"
     },
     {
@@ -25495,8 +25495,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.176",
-            "198.167.206.213"
+            "198.167.206.176"
         ],
         "asn": "AS39287"
     },
@@ -28983,6 +28982,10 @@
     {
         "nickname": "nauzome",
         "asn": "AS136258"
+    },
+    {
+        "nickname": "pikachu",
+        "asn": "AS2518"
     },
     {
         "nickname": "RayMondDrakonRelay",
