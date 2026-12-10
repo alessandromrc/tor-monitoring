@@ -16688,6 +16688,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "tornode1",
+        "asn": "AS58087"
+    },
+    {
         "nickname": "NTH143R5",
         "exit_address": [
             "192.42.116.143"
@@ -25133,10 +25137,6 @@
         "asn": "AS9009"
     },
     {
-        "nickname": "ataturkdevrimleri",
-        "asn": "AS59729"
-    },
-    {
         "nickname": "captain",
         "asn": "AS54290"
     },
@@ -25484,7 +25484,6 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.176",
             "198.167.206.247"
         ],
         "asn": "AS39287"
@@ -31182,6 +31181,10 @@
             "178.17.174.164"
         ],
         "asn": "AS43289"
+    },
+    {
+        "nickname": "ARKRelay",
+        "asn": "AS7018"
     },
     {
         "nickname": "FlashCamel",
@@ -43389,6 +43392,10 @@
         "asn": "AS41075"
     },
     {
+        "nickname": "idefix",
+        "asn": "AS8560"
+    },
+    {
         "nickname": "NTH51R4",
         "exit_address": [
             "192.42.116.51"
@@ -44848,6 +44855,9 @@
     },
     {
         "nickname": "finger67tor",
+        "exit_address": [
+            "155.94.150.208"
+        ],
         "asn": "AS27176"
     },
     {
