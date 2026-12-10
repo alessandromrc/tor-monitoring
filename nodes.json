@@ -24170,6 +24170,10 @@
         "asn": "AS9009"
     },
     {
+        "nickname": "DollopCladWand",
+        "asn": "AS31898"
+    },
+    {
         "nickname": "StormyCloud",
         "exit_address": [
             "23.128.248.161"
@@ -25500,6 +25504,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.191",
             "198.167.206.247"
         ],
         "asn": "AS39287"
@@ -46050,6 +46055,10 @@
         "asn": "AS680"
     },
     {
+        "nickname": "Dodo",
+        "asn": "AS60404"
+    },
+    {
         "nickname": "NTH16R4",
         "exit_address": [
             "192.42.116.16"
@@ -46239,6 +46248,10 @@
     {
         "nickname": "NyxeRelay",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "FoJezuri",
+        "asn": "AS19318"
     },
     {
         "nickname": "tomskeemask",
@@ -47536,7 +47549,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
