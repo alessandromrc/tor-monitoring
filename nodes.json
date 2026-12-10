@@ -14178,6 +14178,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "107.175.123.194"
+        ],
         "asn": "AS36352"
     },
     {
@@ -18714,6 +18717,10 @@
         "asn": "AS2856"
     },
     {
+        "nickname": "Sadako",
+        "asn": "AS197540"
+    },
+    {
         "nickname": "TheMadHackerNodeV3",
         "asn": "AS8560"
     },
@@ -19099,10 +19106,6 @@
     {
         "nickname": "Unnamed",
         "asn": "AS36352"
-    },
-    {
-        "nickname": "northglass",
-        "asn": "AS7018"
     },
     {
         "nickname": "ShinobiHishoken",
@@ -21795,10 +21798,6 @@
     {
         "nickname": "ShiftLoveX",
         "asn": "AS20473"
-    },
-    {
-        "nickname": "masterchief",
-        "asn": "AS55720"
     },
     {
         "nickname": "SaltyFox",
@@ -26203,9 +26202,6 @@
     },
     {
         "nickname": "ChicagoExit",
-        "exit_address": [
-            "66.55.67.190"
-        ],
         "asn": "AS36007"
     },
     {
@@ -32884,6 +32880,10 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "1016",
+        "asn": "AS6805"
     },
     {
         "nickname": "ForPrivacyNET",
