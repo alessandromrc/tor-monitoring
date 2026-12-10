@@ -26060,6 +26060,9 @@
     },
     {
         "nickname": "chimuelo",
+        "exit_address": [
+            "37.48.70.156"
+        ],
         "asn": "AS60781"
     },
     {
@@ -26545,9 +26548,6 @@
     },
     {
         "nickname": "e2bfe70cc1",
-        "exit_address": [
-            "185.186.76.110"
-        ],
         "asn": "AS136258"
     },
     {
@@ -40649,6 +40649,10 @@
             "171.25.193.81"
         ],
         "asn": "AS198093"
+    },
+    {
+        "nickname": "stacyreid",
+        "asn": "AS9009"
     },
     {
         "nickname": "EasytoUsed",
