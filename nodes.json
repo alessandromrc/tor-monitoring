@@ -7359,6 +7359,10 @@
         "asn": "AS36352"
     },
     {
+        "nickname": "Eunode01",
+        "asn": "AS6206"
+    },
+    {
         "nickname": "soP49mzpYUFEwVdiFN3",
         "asn": "AS33705"
     },
@@ -21816,6 +21820,10 @@
         "asn": "AS20473"
     },
     {
+        "nickname": "wonmoxMiddle",
+        "asn": "AS212238"
+    },
+    {
         "nickname": "SaltyFox",
         "asn": "AS16276"
     },
@@ -27249,7 +27257,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "FreeRange",
+        "nickname": "Kadare",
         "asn": "AS213683"
     },
     {
@@ -27985,6 +27993,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "198.144.178.155"
+        ],
         "asn": "AS36352"
     },
     {
@@ -34339,6 +34350,10 @@
         "asn": "AS27284"
     },
     {
+        "nickname": "fastcreaterelay",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "hollywoodyc",
         "asn": "AS36849"
     },
@@ -34568,10 +34583,6 @@
     {
         "nickname": "exit01",
         "asn": "AS210558"
-    },
-    {
-        "nickname": "vDbafiffbyoypb",
-        "asn": "AS135377"
     },
     {
         "nickname": "kiloali",
@@ -41161,9 +41172,6 @@
     },
     {
         "nickname": "LocalenbyITExit",
-        "exit_address": [
-            "172.232.209.254"
-        ],
         "asn": "AS63949"
     },
     {
@@ -41816,9 +41824,6 @@
     },
     {
         "nickname": "LocalenbyCAExit",
-        "exit_address": [
-            "172.105.20.12"
-        ],
         "asn": "AS63949"
     },
     {
@@ -45778,10 +45783,6 @@
     {
         "nickname": "Wakako",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "MyExitNode5252",
-        "asn": "AS219147"
     },
     {
         "nickname": "TorNotFBI12",
