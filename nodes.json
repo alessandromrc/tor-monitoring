@@ -1530,9 +1530,6 @@
     },
     {
         "nickname": "DFRI161",
-        "exit_address": [
-            "171.25.193.25"
-        ],
         "asn": "AS198093"
     },
     {
@@ -14187,6 +14184,10 @@
         "asn": "AS200233"
     },
     {
+        "nickname": "Quetzalcoatl",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "burtchintusnet",
         "asn": "AS5645"
     },
@@ -16818,10 +16819,6 @@
     {
         "nickname": "Unnamed",
         "asn": "AS51852"
-    },
-    {
-        "nickname": "OnionSisterSofiia",
-        "asn": "AS50867"
     },
     {
         "nickname": "forest43",
@@ -20665,10 +20662,6 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "SwedenNewNew",
-        "asn": "AS207295"
     },
     {
         "nickname": "TORfuExit02",
@@ -40652,6 +40645,9 @@
     },
     {
         "nickname": "stacyreid",
+        "exit_address": [
+            "193.226.78.79"
+        ],
         "asn": "AS9009"
     },
     {
@@ -43661,10 +43657,6 @@
     {
         "nickname": "nuttyLake",
         "asn": "AS200651"
-    },
-    {
-        "nickname": "Noddy",
-        "asn": "AS12353"
     },
     {
         "nickname": "menhera100G3d",
