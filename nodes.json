@@ -349,6 +349,9 @@
     },
     {
         "nickname": "Quintex159",
+        "exit_address": [
+            "204.8.96.148"
+        ],
         "asn": "AS62744"
     },
     {
@@ -7980,9 +7983,6 @@
     },
     {
         "nickname": "alpha191",
-        "exit_address": [
-            "102.130.127.117"
-        ],
         "asn": "AS328364"
     },
     {
@@ -8027,6 +8027,9 @@
     },
     {
         "nickname": "xks",
+        "exit_address": [
+            "176.65.149.96"
+        ],
         "asn": "AS51396"
     },
     {
@@ -12934,6 +12937,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "AuthVA",
+        "asn": "AS14618"
+    },
+    {
         "nickname": "fatamorgana",
         "asn": "AS8881"
     },
@@ -15048,6 +15055,10 @@
             "185.233.100.23"
         ],
         "asn": "AS198985"
+    },
+    {
+        "nickname": "DockurMiddleRelay",
+        "asn": "AS5378"
     },
     {
         "nickname": "yyzz2",
@@ -20275,6 +20286,9 @@
     },
     {
         "nickname": "Quintex495",
+        "exit_address": [
+            "204.8.96.184"
+        ],
         "asn": "AS62744"
     },
     {
@@ -20795,9 +20809,6 @@
     },
     {
         "nickname": "badday2babeer",
-        "exit_address": [
-            "103.20.241.102"
-        ],
         "asn": "AS55720"
     },
     {
@@ -22796,10 +22807,6 @@
     {
         "nickname": "TheMoonIsCheese",
         "asn": "AS214481"
-    },
-    {
-        "nickname": "TheRealGhostbusters",
-        "asn": "AS200912"
     },
     {
         "nickname": "Unnamed",
@@ -26137,6 +26144,10 @@
         "asn": "AS62005"
     },
     {
+        "nickname": "AuthIE",
+        "asn": "AS16509"
+    },
+    {
         "nickname": "eclipse27",
         "asn": "AS201670"
     },
@@ -27823,6 +27834,9 @@
     },
     {
         "nickname": "eo196",
+        "exit_address": [
+            "23.129.64.196"
+        ],
         "asn": "AS396507"
     },
     {
@@ -28143,6 +28157,9 @@
     },
     {
         "nickname": "Quintex489",
+        "exit_address": [
+            "204.8.96.178"
+        ],
         "asn": "AS62744"
     },
     {
@@ -30053,6 +30070,9 @@
     },
     {
         "nickname": "ritalinHEad",
+        "exit_address": [
+            "212.86.121.141"
+        ],
         "asn": "AS43641"
     },
     {
@@ -41638,9 +41658,6 @@
     },
     {
         "nickname": "ZackMorris",
-        "exit_address": [
-            "178.218.144.96"
-        ],
         "asn": "AS212508"
     },
     {
@@ -42801,6 +42818,9 @@
     },
     {
         "nickname": "dwork",
+        "exit_address": [
+            "23.129.64.160"
+        ],
         "asn": "AS396507"
     },
     {
@@ -43034,6 +43054,9 @@
     },
     {
         "nickname": "nobuzumi",
+        "exit_address": [
+            "91.208.75.239"
+        ],
         "asn": "AS6718"
     },
     {
@@ -44602,6 +44625,10 @@
     {
         "nickname": "yungeenace",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "AuthDE",
+        "asn": "AS16509"
     },
     {
         "nickname": "doggpound",
