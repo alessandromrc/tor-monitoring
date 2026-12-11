@@ -32269,6 +32269,9 @@
     },
     {
         "nickname": "sccOnion",
+        "exit_address": [
+            "96.27.198.133"
+        ],
         "asn": "AS12083"
     },
     {
@@ -47910,6 +47913,10 @@
     {
         "nickname": "UFOAlien1",
         "asn": "AS62005"
+    },
+    {
+        "nickname": "CyberPanda",
+        "asn": "AS1267"
     },
     {
         "nickname": "8147717755456384",
