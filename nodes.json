@@ -2010,6 +2010,10 @@
         "asn": "AS36352"
     },
     {
+        "nickname": "Mindcrash",
+        "asn": "AS403102"
+    },
+    {
         "nickname": "waffle",
         "asn": "AS46375"
     },
@@ -22123,7 +22127,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor4",
+        "nickname": "as214958tor5",
         "asn": "AS8283"
     },
     {
@@ -25476,6 +25480,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.144",
             "198.167.206.191"
         ],
         "asn": "AS39287"
@@ -46183,6 +46188,10 @@
     {
         "nickname": "NyxeRelay",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "Vezobihu",
+        "asn": "AS24971"
     },
     {
         "nickname": "FoJezuri",
