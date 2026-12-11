@@ -6635,6 +6635,9 @@
     },
     {
         "nickname": "book",
+        "exit_address": [
+            "81.17.28.95"
+        ],
         "asn": "AS51852"
     },
     {
@@ -8995,10 +8998,6 @@
             "109.70.100.14"
         ],
         "asn": "AS208323"
-    },
-    {
-        "nickname": "anemia",
-        "asn": "AS215659"
     },
     {
         "nickname": "Entry9324",
@@ -16584,6 +16583,10 @@
         "asn": "AS197540"
     },
     {
+        "nickname": "narp",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "Killix",
         "asn": "AS35179"
     },
@@ -18980,10 +18983,6 @@
     {
         "nickname": "BienwaldKA06",
         "asn": "AS197540"
-    },
-    {
-        "nickname": "trey",
-        "asn": "AS329184"
     },
     {
         "nickname": "torbogen52",
@@ -32670,6 +32669,10 @@
         "asn": "AS136258"
     },
     {
+        "nickname": "psomip08",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "Quintex94",
         "exit_address": [
             "204.8.96.183"
@@ -34142,10 +34145,6 @@
         "asn": "AS214209"
     },
     {
-        "nickname": "CuntsATrumpTwatcom",
-        "asn": "AS701"
-    },
-    {
         "nickname": "zorroRanch",
         "asn": "AS24940"
     },
@@ -34775,6 +34774,10 @@
             "185.220.101.35"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "homik5",
+        "asn": "AS16276"
     },
     {
         "nickname": "W1ldF0xX",
@@ -35741,10 +35744,6 @@
         "asn": "AS208323"
     },
     {
-        "nickname": "TorRelay247",
-        "asn": "AS8764"
-    },
-    {
         "nickname": "asprinCannon",
         "asn": "AS40676"
     },
@@ -36161,9 +36160,6 @@
     },
     {
         "nickname": "PLUH",
-        "exit_address": [
-            "45.141.119.233"
-        ],
         "asn": "AS211507"
     },
     {
@@ -37115,6 +37111,10 @@
             "185.220.101.30"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "frenchconnect",
+        "asn": "AS399629"
     },
     {
         "nickname": "Digitalcourage4ip2b",
@@ -39044,9 +39044,6 @@
     },
     {
         "nickname": "equwal",
-        "exit_address": [
-            "172.245.84.5"
-        ],
         "asn": "AS394738"
     },
     {
