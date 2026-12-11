@@ -6619,10 +6619,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "ZhiliTORNode",
-        "asn": "AS62005"
-    },
-    {
         "nickname": "DingBerry",
         "exit_address": [
             "198.98.61.60"
@@ -18086,10 +18082,6 @@
         "asn": "AS1205"
     },
     {
-        "nickname": "Aardwolf16",
-        "asn": "AS218428"
-    },
-    {
         "nickname": "FloTheDev",
         "asn": "AS24940"
     },
@@ -23622,6 +23614,10 @@
         "asn": "AS1653"
     },
     {
+        "nickname": "homik6",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "zgato",
         "asn": "AS12479"
     },
@@ -28400,6 +28396,10 @@
     {
         "nickname": "htowndonkee",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "homik7",
+        "asn": "AS16276"
     },
     {
         "nickname": "NTH54R3",
@@ -36207,6 +36207,9 @@
     },
     {
         "nickname": "Zoom",
+        "exit_address": [
+            "93.127.143.163"
+        ],
         "asn": "AS401479"
     },
     {
