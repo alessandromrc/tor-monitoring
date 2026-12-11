@@ -10606,9 +10606,6 @@
     },
     {
         "nickname": "AirportWifi",
-        "exit_address": [
-            "222.167.220.51"
-        ],
         "asn": "AS57043"
     },
     {
@@ -10836,6 +10833,10 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "bAbOoN",
+        "asn": "AS16125"
     },
     {
         "nickname": "Patator",
@@ -28864,10 +28865,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "tortellini",
-        "asn": "AS12271"
-    },
-    {
         "nickname": "FreddieTORcury",
         "asn": "AS577"
     },
@@ -38002,10 +37999,6 @@
     {
         "nickname": "LupusreginaBeta",
         "asn": "AS8434"
-    },
-    {
-        "nickname": "jmlsteele",
-        "asn": "AS14061"
     },
     {
         "nickname": "gesdm",
