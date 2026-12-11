@@ -349,9 +349,6 @@
     },
     {
         "nickname": "Quintex159",
-        "exit_address": [
-            "204.8.96.148"
-        ],
         "asn": "AS62744"
     },
     {
@@ -1942,9 +1939,6 @@
     },
     {
         "nickname": "Quintex581",
-        "exit_address": [
-            "204.8.96.170"
-        ],
         "asn": "AS62744"
     },
     {
@@ -13570,6 +13564,10 @@
         "asn": "AS29222"
     },
     {
+        "nickname": "default",
+        "asn": "AS12874"
+    },
+    {
         "nickname": "FreeBeer",
         "asn": "AS7018"
     },
@@ -14214,6 +14212,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "default",
+        "asn": "AS9378"
+    },
+    {
         "nickname": "skyzoo",
         "asn": "AS36849"
     },
@@ -14514,10 +14516,6 @@
             "192.42.116.144"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "B4maderdGeschoss",
-        "asn": "AS3209"
     },
     {
         "nickname": "TheShadowRoute02",
@@ -19631,6 +19629,10 @@
         "asn": "AS40021"
     },
     {
+        "nickname": "DollopCladWand",
+        "asn": "AS212810"
+    },
+    {
         "nickname": "LukeCage",
         "asn": "AS61138"
     },
@@ -20323,9 +20325,6 @@
     },
     {
         "nickname": "ChicagoExit5725",
-        "exit_address": [
-            "66.252.54.34"
-        ],
         "asn": "AS11847"
     },
     {
@@ -20845,9 +20844,6 @@
     },
     {
         "nickname": "Michal212",
-        "exit_address": [
-            "45.133.73.28"
-        ],
         "asn": "AS211507"
     },
     {
@@ -28147,9 +28143,6 @@
     },
     {
         "nickname": "Quintex489",
-        "exit_address": [
-            "204.8.96.178"
-        ],
         "asn": "AS62744"
     },
     {
@@ -41516,9 +41509,6 @@
     },
     {
         "nickname": "bauruine",
-        "exit_address": [
-            "185.243.218.233"
-        ],
         "asn": "AS56655"
     },
     {
