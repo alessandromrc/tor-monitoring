@@ -1106,10 +1106,6 @@
         "asn": "AS8283"
     },
     {
-        "nickname": "2mplas3",
-        "asn": "AS53667"
-    },
-    {
         "nickname": "navyblue",
         "asn": "AS36849"
     },
@@ -15236,9 +15232,6 @@
     },
     {
         "nickname": "ctayexit",
-        "exit_address": [
-            "45.9.156.131"
-        ],
         "asn": "AS211619"
     },
     {
@@ -18714,6 +18707,9 @@
     },
     {
         "nickname": "Sadako",
+        "exit_address": [
+            "62.83.158.107"
+        ],
         "asn": "AS197540"
     },
     {
@@ -19564,10 +19560,6 @@
     {
         "nickname": "Datenschredder",
         "asn": "AS16097"
-    },
-    {
-        "nickname": "2mplas2",
-        "asn": "AS53667"
     },
     {
         "nickname": "UnshakledClaude",
@@ -42616,7 +42608,7 @@
     },
     {
         "nickname": "BienwaldKA04",
-        "asn": "AS8881"
+        "asn": "AS3320"
     },
     {
         "nickname": "NTH101R8",
@@ -47509,7 +47501,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
