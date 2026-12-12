@@ -23109,10 +23109,6 @@
         "asn": "AS30217"
     },
     {
-        "nickname": "bodgerbodger",
-        "asn": "AS5607"
-    },
-    {
         "nickname": "Quetzalcoatl",
         "exit_address": [
             "150.40.125.112"
@@ -43982,6 +43978,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "TorSuperNodeMiddle",
+        "asn": "AS7018"
+    },
+    {
         "nickname": "AlpheteTORRelay",
         "asn": "AS22927"
     },
@@ -48268,7 +48268,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
@@ -48738,6 +48738,10 @@
             "185.243.218.231"
         ],
         "asn": "AS56655"
+    },
+    {
+        "nickname": "torexitams05",
+        "asn": "AS61125"
     },
     {
         "nickname": "naughtybynature",
