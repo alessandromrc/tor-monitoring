@@ -1546,6 +1546,9 @@
     },
     {
         "nickname": "DFRI161",
+        "exit_address": [
+            "171.25.193.25"
+        ],
         "asn": "AS198093"
     },
     {
@@ -8764,6 +8767,9 @@
     },
     {
         "nickname": "BigLoop",
+        "exit_address": [
+            "23.137.254.244"
+        ],
         "asn": "AS40663"
     },
     {
@@ -21228,9 +21234,6 @@
     },
     {
         "nickname": "corewars",
-        "exit_address": [
-            "148.135.75.210"
-        ],
         "asn": "AS35916"
     },
     {
@@ -29617,9 +29620,6 @@
     },
     {
         "nickname": "0xdeadbeef",
-        "exit_address": [
-            "46.105.20.238"
-        ],
         "asn": "AS16276"
     },
     {
@@ -32014,10 +32014,6 @@
     {
         "nickname": "strawberryCake",
         "asn": "AS5617"
-    },
-    {
-        "nickname": "DeepStudioRelay",
-        "asn": "AS11556"
     },
     {
         "nickname": "willuhmjs",
@@ -50851,9 +50847,6 @@
     },
     {
         "nickname": "Scrooged",
-        "exit_address": [
-            "82.47.188.14"
-        ],
         "asn": "AS57043"
     },
     {
