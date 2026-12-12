@@ -691,6 +691,10 @@
         "asn": "AS63770"
     },
     {
+        "nickname": "14OJ",
+        "asn": "AS12322"
+    },
+    {
         "nickname": "Quintex526",
         "exit_address": [
             "204.8.96.79"
@@ -16706,6 +16710,10 @@
         "asn": "AS208323"
     },
     {
+        "nickname": "36CBC",
+        "asn": "AS12322"
+    },
+    {
         "nickname": "eo188",
         "exit_address": [
             "23.129.64.188"
@@ -25922,8 +25930,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.144",
-            "198.167.206.191"
+            "198.167.206.144"
         ],
         "asn": "AS39287"
     },
@@ -35508,6 +35515,10 @@
             "185.220.101.22"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "4OJ",
+        "asn": "AS12322"
     },
     {
         "nickname": "Aardwolf4",
