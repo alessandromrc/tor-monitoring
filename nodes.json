@@ -11643,9 +11643,6 @@
     },
     {
         "nickname": "UnredactedAlien",
-        "exit_address": [
-            "23.191.200.28"
-        ],
         "asn": "AS401401"
     },
     {
@@ -14325,6 +14322,10 @@
         "asn": "AS8560"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS11776"
+    },
+    {
         "nickname": "NTH12R8",
         "exit_address": [
             "192.42.116.12"
@@ -15947,6 +15948,9 @@
     },
     {
         "nickname": "Aardwolf3",
+        "exit_address": [
+            "81.172.149.212"
+        ],
         "asn": "AS15435"
     },
     {
@@ -39725,10 +39729,6 @@
     {
         "nickname": "CouchOnTheBluf",
         "asn": "AS30600"
-    },
-    {
-        "nickname": "rreellaayy",
-        "asn": "AS8560"
     },
     {
         "nickname": "aieternal07",
