@@ -800,10 +800,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "ZwiebelPrivacy",
-        "asn": "AS58212"
-    },
-    {
         "nickname": "prsv",
         "asn": "AS16276"
     },
@@ -25276,6 +25272,9 @@
     },
     {
         "nickname": "ninjaturtle",
+        "exit_address": [
+            "178.162.175.5"
+        ],
         "asn": "AS60781"
     },
     {
@@ -25922,7 +25921,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.144"
+            "198.167.206.144",
+            "198.167.206.253"
         ],
         "asn": "AS39287"
     },
@@ -26478,10 +26478,6 @@
     {
         "nickname": "noid",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "4PrivacyInTheEu",
-        "asn": "AS8881"
     },
     {
         "nickname": "GentooLibre",
@@ -31724,10 +31720,6 @@
     {
         "nickname": "OrrinRelayMaxko",
         "asn": "AS211619"
-    },
-    {
-        "nickname": "LTCSI02",
-        "asn": "AS5578"
     },
     {
         "nickname": "davidray",
