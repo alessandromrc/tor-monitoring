@@ -7379,10 +7379,6 @@
         "asn": "AS201838"
     },
     {
-        "nickname": "default",
-        "asn": "AS17511"
-    },
-    {
         "nickname": "ankhlejohn",
         "asn": "AS36849"
     },
@@ -24524,6 +24520,9 @@
     },
     {
         "nickname": "WYSWYG",
+        "exit_address": [
+            "109.228.160.190"
+        ],
         "asn": "AS8473"
     },
     {
@@ -38540,6 +38539,10 @@
         "asn": "AS197540"
     },
     {
+        "nickname": "EtiNetRelay1",
+        "asn": "AS49581"
+    },
+    {
         "nickname": "GuardYourAS2",
         "asn": "AS46375"
     },
@@ -41147,6 +41150,9 @@
     },
     {
         "nickname": "LocalenbyITExit",
+        "exit_address": [
+            "172.232.209.254"
+        ],
         "asn": "AS63949"
     },
     {
@@ -46757,6 +46763,10 @@
     {
         "nickname": "slickrick",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "EtiNetRelay2",
+        "asn": "AS49581"
     },
     {
         "nickname": "DFRI92",
