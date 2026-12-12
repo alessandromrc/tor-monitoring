@@ -12004,9 +12004,6 @@
     },
     {
         "nickname": "UnredactedMcCoy",
-        "exit_address": [
-            "23.191.200.111"
-        ],
         "asn": "AS401401"
     },
     {
@@ -24512,6 +24509,10 @@
         "asn": "AS39788"
     },
     {
+        "nickname": "TorRelay1337",
+        "asn": "AS3209"
+    },
+    {
         "nickname": "WYSWYG",
         "exit_address": [
             "109.228.160.190"
@@ -32643,6 +32644,10 @@
         "asn": "AS11878"
     },
     {
+        "nickname": "MaxRelay1",
+        "asn": "AS393577"
+    },
+    {
         "nickname": "pharcyde",
         "asn": "AS36849"
     },
@@ -39882,6 +39887,10 @@
         "asn": "AS4713"
     },
     {
+        "nickname": "RainRainRainRelay",
+        "asn": "AS133480"
+    },
+    {
         "nickname": "Tachugur",
         "exit_address": [
             "62.133.45.2"
@@ -42885,9 +42894,6 @@
     },
     {
         "nickname": "UnredactedWatkins",
-        "exit_address": [
-            "23.191.200.37"
-        ],
         "asn": "AS401401"
     },
     {
@@ -43926,9 +43932,6 @@
     },
     {
         "nickname": "UnredactedXMR",
-        "exit_address": [
-            "23.191.200.29"
-        ],
         "asn": "AS401401"
     },
     {
@@ -45174,9 +45177,6 @@
     },
     {
         "nickname": "UnredactedGun",
-        "exit_address": [
-            "23.191.200.44"
-        ],
         "asn": "AS401401"
     },
     {
