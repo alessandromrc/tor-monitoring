@@ -13746,6 +13746,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "Aardwolf17",
+        "asn": "AS218428"
+    },
+    {
         "nickname": "WarheadRelay",
         "asn": "AS14061"
     },
@@ -13959,6 +13963,10 @@
             "204.8.96.77"
         ],
         "asn": "AS62744"
+    },
+    {
+        "nickname": "Aardwolf18",
+        "asn": "AS218428"
     },
     {
         "nickname": "TheMadHackerVeilG",
@@ -14828,10 +14836,6 @@
     {
         "nickname": "fenix",
         "asn": "AS48314"
-    },
-    {
-        "nickname": "AstralGoatHerbie",
-        "asn": "AS401604"
     },
     {
         "nickname": "prsv",
@@ -32317,9 +32321,6 @@
     },
     {
         "nickname": "8824841879124734",
-        "exit_address": [
-            "45.9.168.114"
-        ],
         "asn": "AS211619"
     },
     {
@@ -42487,6 +42488,9 @@
     },
     {
         "nickname": "LocalenbyCAExit",
+        "exit_address": [
+            "172.105.20.12"
+        ],
         "asn": "AS63949"
     },
     {
@@ -50913,6 +50917,10 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "savec0in",
+        "asn": "AS216188"
     },
     {
         "nickname": "22gz",
