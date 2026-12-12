@@ -8332,10 +8332,6 @@
         "asn": "AS47610"
     },
     {
-        "nickname": "juaNputo",
-        "asn": "AS31898"
-    },
-    {
         "nickname": "akaisolo",
         "asn": "AS36849"
     },
@@ -18053,6 +18049,9 @@
     },
     {
         "nickname": "Quintex296",
+        "exit_address": [
+            "204.8.96.185"
+        ],
         "asn": "AS62744"
     },
     {
@@ -48281,7 +48280,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
