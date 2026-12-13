@@ -3686,6 +3686,10 @@
         "asn": "AS212238"
     },
     {
+        "nickname": "ZECESrelay01",
+        "asn": "AS206788"
+    },
+    {
         "nickname": "yams",
         "exit_address": [
             "109.70.100.8"
@@ -20229,10 +20233,6 @@
         "asn": "AS35916"
     },
     {
-        "nickname": "SCSRelay",
-        "asn": "AS398924"
-    },
-    {
         "nickname": "StormyCloud",
         "exit_address": [
             "23.128.248.165"
@@ -22432,10 +22432,6 @@
     {
         "nickname": "Unnamed",
         "asn": "AS136258"
-    },
-    {
-        "nickname": "fekarelay",
-        "asn": "AS20845"
     },
     {
         "nickname": "strtor02",
