@@ -2635,6 +2635,10 @@
         "asn": "AS22773"
     },
     {
+        "nickname": "StartOSRelay",
+        "asn": "AS11232"
+    },
+    {
         "nickname": "nfreal",
         "asn": "AS36849"
     },
@@ -19349,10 +19353,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "CamiSlavRelay02",
-        "asn": "AS20473"
-    },
-    {
         "nickname": "lunay",
         "asn": "AS36849"
     },
@@ -25934,6 +25934,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.164",
             "198.167.206.253"
         ],
         "asn": "AS39287"
@@ -27251,6 +27252,10 @@
     {
         "nickname": "methodman",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "MadridTor102",
+        "asn": "AS57269"
     },
     {
         "nickname": "clara",
@@ -30922,10 +30927,6 @@
             "45.66.35.20"
         ],
         "asn": "AS61125"
-    },
-    {
-        "nickname": "steevelandcleemers",
-        "asn": "AS59741"
     },
     {
         "nickname": "ClubPhantom",
@@ -40839,10 +40840,6 @@
     {
         "nickname": "Unnamed",
         "asn": "AS203466"
-    },
-    {
-        "nickname": "dedikrelay1",
-        "asn": "AS58215"
     },
     {
         "nickname": "mobbdeep",
