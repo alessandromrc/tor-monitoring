@@ -3606,6 +3606,10 @@
         "asn": "AS197540"
     },
     {
+        "nickname": "scorchedweb",
+        "asn": "AS701"
+    },
+    {
         "nickname": "SlugnetExitRelay02",
         "asn": "AS40663"
     },
@@ -19477,9 +19481,6 @@
     },
     {
         "nickname": "torexitams05",
-        "exit_address": [
-            "45.66.35.25"
-        ],
         "asn": "AS61125"
     },
     {
@@ -23302,6 +23303,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "marcusn07",
+        "asn": "AS206987"
+    },
+    {
         "nickname": "TXRWBuer",
         "asn": "AS852"
     },
@@ -24123,6 +24128,10 @@
     {
         "nickname": "theTorDoor",
         "asn": "AS11878"
+    },
+    {
+        "nickname": "eclipse",
+        "asn": "AS20473"
     },
     {
         "nickname": "lucki",
@@ -25479,6 +25488,10 @@
     {
         "nickname": "ShinobiHouou",
         "asn": "AS45731"
+    },
+    {
+        "nickname": "marcusn08",
+        "asn": "AS206987"
     },
     {
         "nickname": "DrevixExit02",
@@ -27868,6 +27881,10 @@
     {
         "nickname": "theqube",
         "asn": "AS209605"
+    },
+    {
+        "nickname": "marcusn09",
+        "asn": "AS206987"
     },
     {
         "nickname": "tor8388608",
@@ -30676,6 +30693,10 @@
             "104.223.85.48"
         ],
         "asn": "AS36352"
+    },
+    {
+        "nickname": "chlrelay",
+        "asn": "AS5650"
     },
     {
         "nickname": "Relay019D73F",
@@ -34636,6 +34657,10 @@
     {
         "nickname": "NTH303R2",
         "asn": "AS8283"
+    },
+    {
+        "nickname": "marcusn10",
+        "asn": "AS206987"
     },
     {
         "nickname": "common",
@@ -44354,6 +44379,9 @@
     },
     {
         "nickname": "hackster",
+        "exit_address": [
+            "5.255.115.66"
+        ],
         "asn": "AS60404"
     },
     {
@@ -44686,6 +44714,10 @@
     {
         "nickname": "KllxTest",
         "asn": "AS49808"
+    },
+    {
+        "nickname": "marcusn06",
+        "asn": "AS206987"
     },
     {
         "nickname": "BronkCroatia",
