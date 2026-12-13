@@ -2840,10 +2840,6 @@
         "asn": "AS215311"
     },
     {
-        "nickname": "Starlight",
-        "asn": "AS4764"
-    },
-    {
         "nickname": "DFRI13",
         "exit_address": [
             "171.25.193.20"
@@ -9341,6 +9337,9 @@
     },
     {
         "nickname": "UnredactedGalizia",
+        "exit_address": [
+            "23.191.200.97"
+        ],
         "asn": "AS401401"
     },
     {
@@ -34659,6 +34658,9 @@
     },
     {
         "nickname": "sartre2",
+        "exit_address": [
+            "185.246.191.53"
+        ],
         "asn": "AS200651"
     },
     {
@@ -37849,10 +37851,6 @@
     {
         "nickname": "clsmooth",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "Bacon8ter",
-        "asn": "AS9009"
     },
     {
         "nickname": "onionmatic",
