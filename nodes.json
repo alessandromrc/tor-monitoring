@@ -11781,6 +11781,9 @@
     },
     {
         "nickname": "UnredactedAlien",
+        "exit_address": [
+            "23.191.200.28"
+        ],
         "asn": "AS401401"
     },
     {
@@ -33885,6 +33888,9 @@
     },
     {
         "nickname": "UnredactedPonting",
+        "exit_address": [
+            "23.191.200.90"
+        ],
         "asn": "AS401401"
     },
     {
@@ -34162,6 +34168,10 @@
             "64.190.76.11"
         ],
         "asn": "AS214094"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS5483"
     },
     {
         "nickname": "UnredactedBirknfld",
@@ -51459,6 +51469,9 @@
     },
     {
         "nickname": "UnredactedFoster",
+        "exit_address": [
+            "23.191.200.73"
+        ],
         "asn": "AS401401"
     },
     {
