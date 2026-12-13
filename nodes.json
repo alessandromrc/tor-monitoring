@@ -2934,6 +2934,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "TriplebitExitMO1D",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "UnredactedAndreasen",
         "exit_address": [
             "23.191.200.96"
@@ -5831,6 +5835,10 @@
         "asn": "AS29691"
     },
     {
+        "nickname": "TriplebitExitPL1A",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "LittleFamily02",
         "asn": "AS214036"
     },
@@ -8708,6 +8716,10 @@
         "asn": "AS49592"
     },
     {
+        "nickname": "TriplebitMO1C",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "HomeRelay",
         "asn": "AS6128"
     },
@@ -9705,6 +9717,10 @@
             "23.191.200.92"
         ],
         "asn": "AS401401"
+    },
+    {
+        "nickname": "TriplebitExitMO1B",
+        "asn": "AS401332"
     },
     {
         "nickname": "hello",
@@ -12148,6 +12164,9 @@
     },
     {
         "nickname": "UnredactedMcCoy",
+        "exit_address": [
+            "23.191.200.111"
+        ],
         "asn": "AS401401"
     },
     {
@@ -13392,6 +13411,10 @@
     {
         "nickname": "ZXSpectrum",
         "asn": "AS35434"
+    },
+    {
+        "nickname": "TriplebitPL1A",
+        "asn": "AS401332"
     },
     {
         "nickname": "RCM21326",
@@ -15121,6 +15144,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "TriplebitExitMO1C",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "Quintex465",
         "exit_address": [
             "204.8.96.154"
@@ -16242,6 +16269,10 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "TriplebitExitPL1C",
+        "asn": "AS401332"
     },
     {
         "nickname": "TheSkeletalPlanes",
@@ -23029,6 +23060,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "TriplebitExitPL1D",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "Quintex215",
         "exit_address": [
             "204.8.96.105"
@@ -24202,6 +24237,10 @@
     {
         "nickname": "sunandfun02",
         "asn": "AS24768"
+    },
+    {
+        "nickname": "TriplebitPL1B",
+        "asn": "AS401332"
     },
     {
         "nickname": "md2026ava0112midl",
@@ -25641,6 +25680,10 @@
         "asn": "AS27284"
     },
     {
+        "nickname": "TriplebitExitPL1B",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "NTH101R3",
         "exit_address": [
             "192.42.116.101"
@@ -25728,6 +25771,10 @@
     {
         "nickname": "ClaireUA",
         "asn": "AS207656"
+    },
+    {
+        "nickname": "TriplebitMO1B",
+        "asn": "AS401332"
     },
     {
         "nickname": "UnshakledNakamoto",
@@ -26438,6 +26485,10 @@
     {
         "nickname": "chimuelo",
         "asn": "AS60781"
+    },
+    {
+        "nickname": "TriplebitMO1D",
+        "asn": "AS401332"
     },
     {
         "nickname": "ultramagnetic",
@@ -42515,6 +42566,10 @@
         "asn": "AS22296"
     },
     {
+        "nickname": "TriplebitPL1D",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "Quintex195",
         "exit_address": [
             "204.8.96.184"
@@ -44827,6 +44882,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "TriplebitMO1A",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "Mustang",
         "asn": "AS202585"
     },
@@ -45386,9 +45445,6 @@
     },
     {
         "nickname": "Loki",
-        "exit_address": [
-            "65.108.73.62"
-        ],
         "asn": "AS24940"
     },
     {
@@ -48400,6 +48456,10 @@
         "asn": "AS53667"
     },
     {
+        "nickname": "TriplebitPL1C",
+        "asn": "AS401332"
+    },
+    {
         "nickname": "ParadiseTorRelay4",
         "asn": "AS42675"
     },
@@ -50760,6 +50820,10 @@
     {
         "nickname": "BizarreWorkerKA08",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "TriplebitExitMO1A",
+        "asn": "AS401332"
     },
     {
         "nickname": "prsv",
