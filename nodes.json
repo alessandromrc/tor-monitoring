@@ -24455,10 +24455,6 @@
         "asn": "AS215703"
     },
     {
-        "nickname": "cryptosempai",
-        "asn": "AS6718"
-    },
-    {
         "nickname": "citygirls",
         "asn": "AS36849"
     },
@@ -28559,6 +28555,10 @@
         "asn": "AS855"
     },
     {
+        "nickname": "Sksobabo",
+        "asn": "AS24971"
+    },
+    {
         "nickname": "NTH103R1",
         "asn": "AS215125"
     },
@@ -31675,6 +31675,9 @@
     },
     {
         "nickname": "UnredactedAhmed",
+        "exit_address": [
+            "23.191.200.122"
+        ],
         "asn": "AS401401"
     },
     {
@@ -45841,6 +45844,9 @@
     },
     {
         "nickname": "UnredactedGun",
+        "exit_address": [
+            "23.191.200.44"
+        ],
         "asn": "AS401401"
     },
     {
@@ -48213,7 +48219,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
