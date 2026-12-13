@@ -1083,10 +1083,6 @@
         "asn": "AS200651"
     },
     {
-        "nickname": "SM1DT17",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "TorOnionsAreGreat",
         "asn": "AS28886"
     },
@@ -1287,10 +1283,6 @@
     {
         "nickname": "kipp",
         "asn": "AS24940"
-    },
-    {
-        "nickname": "SM1DT04",
-        "asn": "AS51396"
     },
     {
         "nickname": "frodo",
@@ -3721,6 +3713,9 @@
     },
     {
         "nickname": "sartre1",
+        "exit_address": [
+            "185.246.191.53"
+        ],
         "asn": "AS200651"
     },
     {
@@ -7475,6 +7470,9 @@
     },
     {
         "nickname": "ExploitWednesday",
+        "exit_address": [
+            "86.54.28.49"
+        ],
         "asn": "AS12989"
     },
     {
@@ -8423,10 +8421,6 @@
     {
         "nickname": "CtrlAltEscape",
         "asn": "AS24940"
-    },
-    {
-        "nickname": "SM1DT05",
-        "asn": "AS51396"
     },
     {
         "nickname": "NTH145R1",
@@ -10248,10 +10242,6 @@
         "asn": "AS24940"
     },
     {
-        "nickname": "DerEine",
-        "asn": "AS6724"
-    },
-    {
         "nickname": "h7f35A",
         "asn": "AS8560"
     },
@@ -10262,10 +10252,6 @@
     {
         "nickname": "relayon1138",
         "asn": "AS60729"
-    },
-    {
-        "nickname": "SM1DT11",
-        "asn": "AS51396"
     },
     {
         "nickname": "DockerTorRelay",
@@ -10424,10 +10410,6 @@
     {
         "nickname": "theTorDoor",
         "asn": "AS11878"
-    },
-    {
-        "nickname": "SM1DT07",
-        "asn": "AS51396"
     },
     {
         "nickname": "Kookaburra",
@@ -15442,10 +15424,6 @@
         "asn": "AS12338"
     },
     {
-        "nickname": "SM1DT19",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "tm88",
         "asn": "AS36849"
     },
@@ -20381,10 +20359,6 @@
         "asn": "AS31898"
     },
     {
-        "nickname": "SM1DT12",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "NTH16R2",
         "exit_address": [
             "192.42.116.16"
@@ -21675,10 +21649,6 @@
     {
         "nickname": "robertredford",
         "asn": "AS63949"
-    },
-    {
-        "nickname": "SM1DT16",
-        "asn": "AS51396"
     },
     {
         "nickname": "7thheaven",
@@ -31054,10 +31024,6 @@
         "asn": "AS20860"
     },
     {
-        "nickname": "SM1DT14",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "notarget",
         "asn": "AS136258"
     },
@@ -33528,10 +33494,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "SM1DT06",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "juelzsantana",
         "asn": "AS36849"
     },
@@ -34605,10 +34567,6 @@
         "asn": "AS24940"
     },
     {
-        "nickname": "SM1DT03",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "antglizzy",
         "asn": "AS36849"
     },
@@ -35620,10 +35578,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "SM1DT09",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "pimpc",
         "asn": "AS36849"
     },
@@ -35973,10 +35927,6 @@
             "23.128.248.173"
         ],
         "asn": "AS400226"
-    },
-    {
-        "nickname": "SM1DT08",
-        "asn": "AS51396"
     },
     {
         "nickname": "krueger01",
@@ -38450,10 +38400,6 @@
         "asn": "AS20473"
     },
     {
-        "nickname": "SM1DT18",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "DFRI29",
         "exit_address": [
             "171.25.193.77"
@@ -39273,10 +39219,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "SM1DT15",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "lilromeo",
         "asn": "AS36849"
     },
@@ -39415,10 +39357,6 @@
     {
         "nickname": "vpskilobug",
         "asn": "AS29222"
-    },
-    {
-        "nickname": "SM1DT02",
-        "asn": "AS51396"
     },
     {
         "nickname": "aldivino",
@@ -40848,10 +40786,6 @@
     {
         "nickname": "Regenwurm",
         "asn": "AS44133"
-    },
-    {
-        "nickname": "SM1DT10",
-        "asn": "AS51396"
     },
     {
         "nickname": "CarterParadox",
@@ -49487,10 +49421,6 @@
         "asn": "AS34222"
     },
     {
-        "nickname": "SM1DT20",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "Runaz",
         "asn": "AS24940"
     },
@@ -49745,10 +49675,6 @@
     {
         "nickname": "BussinesMiddleMan",
         "asn": "AS50266"
-    },
-    {
-        "nickname": "SM1DT13",
-        "asn": "AS51396"
     },
     {
         "nickname": "NTH152R1",
@@ -50203,10 +50129,6 @@
     {
         "nickname": "chuuwee",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "SM1DT01",
-        "asn": "AS51396"
     },
     {
         "nickname": "StGallen",
