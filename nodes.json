@@ -33400,6 +33400,10 @@
         "asn": "AS701"
     },
     {
+        "nickname": "SleepingDog",
+        "asn": "AS395904"
+    },
+    {
         "nickname": "rockyrelaytor",
         "asn": "AS16276"
     },
@@ -43500,6 +43504,9 @@
     },
     {
         "nickname": "UnredactedWatkins",
+        "exit_address": [
+            "23.191.200.37"
+        ],
         "asn": "AS401401"
     },
     {
@@ -49750,7 +49757,7 @@
     },
     {
         "nickname": "StickyRelay99",
-        "asn": "AS212238"
+        "asn": "AS215224"
     },
     {
         "nickname": "bigmoe",
