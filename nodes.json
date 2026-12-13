@@ -2935,6 +2935,9 @@
     },
     {
         "nickname": "TriplebitExitMO1D",
+        "exit_address": [
+            "103.17.154.192"
+        ],
         "asn": "AS401332"
     },
     {
@@ -5836,6 +5839,9 @@
     },
     {
         "nickname": "TriplebitExitPL1A",
+        "exit_address": [
+            "103.17.153.210"
+        ],
         "asn": "AS401332"
     },
     {
@@ -9720,6 +9726,9 @@
     },
     {
         "nickname": "TriplebitExitMO1B",
+        "exit_address": [
+            "103.17.154.192"
+        ],
         "asn": "AS401332"
     },
     {
@@ -15145,6 +15154,9 @@
     },
     {
         "nickname": "TriplebitExitMO1C",
+        "exit_address": [
+            "103.17.154.192"
+        ],
         "asn": "AS401332"
     },
     {
@@ -16272,6 +16284,9 @@
     },
     {
         "nickname": "TriplebitExitPL1C",
+        "exit_address": [
+            "103.17.153.210"
+        ],
         "asn": "AS401332"
     },
     {
@@ -22494,6 +22509,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "ohrly",
+        "asn": "AS8881"
+    },
+    {
         "nickname": "TorMiddleCJ",
         "asn": "AS9299"
     },
@@ -23061,6 +23080,9 @@
     },
     {
         "nickname": "TriplebitExitPL1D",
+        "exit_address": [
+            "103.17.153.210"
+        ],
         "asn": "AS401332"
     },
     {
@@ -25681,6 +25703,9 @@
     },
     {
         "nickname": "TriplebitExitPL1B",
+        "exit_address": [
+            "103.17.153.210"
+        ],
         "asn": "AS401332"
     },
     {
@@ -36275,6 +36300,10 @@
         "asn": "AS40676"
     },
     {
+        "nickname": "RoseOfJericho001",
+        "asn": "AS199654"
+    },
+    {
         "nickname": "theTorDoor",
         "asn": "AS11878"
     },
@@ -45481,10 +45510,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "Bartmoss",
-        "asn": "AS16276"
-    },
-    {
         "nickname": "theTorDoor",
         "asn": "AS11878"
     },
@@ -50823,6 +50848,9 @@
     },
     {
         "nickname": "TriplebitExitMO1A",
+        "exit_address": [
+            "103.17.154.192"
+        ],
         "asn": "AS401332"
     },
     {
