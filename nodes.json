@@ -1737,6 +1737,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS197540"
+    },
+    {
         "nickname": "TiemanniteHGL01",
         "asn": "AS20847"
     },
@@ -10654,6 +10658,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "VensA",
+        "asn": "AS211507"
+    },
+    {
         "nickname": "fluffypancakes003ca",
         "asn": "AS26832"
     },
@@ -14648,10 +14656,6 @@
             "107.175.123.194"
         ],
         "asn": "AS36352"
-    },
-    {
-        "nickname": "burtchintusnet",
-        "asn": "AS5645"
     },
     {
         "nickname": "prsv",
@@ -27499,7 +27503,7 @@
     },
     {
         "nickname": "TwiddlyBits",
-        "asn": "AS8560"
+        "asn": "AS7018"
     },
     {
         "nickname": "Quintex438",
@@ -32901,6 +32905,9 @@
     },
     {
         "nickname": "8824841879124734",
+        "exit_address": [
+            "45.9.168.114"
+        ],
         "asn": "AS211619"
     },
     {
@@ -37777,10 +37784,6 @@
     {
         "nickname": "TorSL",
         "asn": "AS12731"
-    },
-    {
-        "nickname": "GUBIFORTNITE",
-        "asn": "AS58087"
     },
     {
         "nickname": "DFRI124",
@@ -51031,6 +51034,10 @@
     {
         "nickname": "MintOptimum",
         "asn": "AS6128"
+    },
+    {
+        "nickname": "tor01",
+        "asn": "AS8422"
     },
     {
         "nickname": "Taurus",
