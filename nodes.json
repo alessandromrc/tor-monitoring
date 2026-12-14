@@ -19184,10 +19184,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "death",
-        "asn": "AS47890"
-    },
-    {
         "nickname": "Gabriel0GGR",
         "asn": "AS26599"
     },
@@ -34470,6 +34466,9 @@
     },
     {
         "nickname": "TriplebitExitMO21A",
+        "exit_address": [
+            "103.17.154.213"
+        ],
         "asn": "AS401332"
     },
     {
@@ -52141,9 +52140,6 @@
     },
     {
         "nickname": "hootu",
-        "exit_address": [
-            "194.180.188.149"
-        ],
         "asn": "AS57043"
     },
     {
