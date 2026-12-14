@@ -14938,10 +14938,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "MalcolmITM",
-        "asn": "AS210083"
-    },
-    {
         "nickname": "forest14",
         "asn": "AS399646"
     },
@@ -17995,10 +17991,6 @@
     {
         "nickname": "INSRelay28at8443",
         "asn": "AS1205"
-    },
-    {
-        "nickname": "gostor",
-        "asn": "AS1267"
     },
     {
         "nickname": "NTH110R3",
@@ -21812,6 +21804,9 @@
     },
     {
         "nickname": "level9000",
+        "exit_address": [
+            "194.53.137.156"
+        ],
         "asn": "AS9009"
     },
     {
@@ -26040,6 +26035,10 @@
         "asn": "AS8560"
     },
     {
+        "nickname": "gaydog",
+        "asn": "AS58224"
+    },
+    {
         "nickname": "Unnamed",
         "asn": "AS16019"
     },
@@ -27898,10 +27897,6 @@
     {
         "nickname": "nitrogen9001",
         "asn": "AS400771"
-    },
-    {
-        "nickname": "opencommunity",
-        "asn": "AS36352"
     },
     {
         "nickname": "Moonlight",
@@ -34539,6 +34534,10 @@
     {
         "nickname": "parlaed4l",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "BestmixerNL",
+        "asn": "AS200019"
     },
     {
         "nickname": "Quintex472",
