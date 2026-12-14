@@ -305,6 +305,9 @@
     },
     {
         "nickname": "TriplebitExitMO14C",
+        "exit_address": [
+            "103.17.154.205"
+        ],
         "asn": "AS401332"
     },
     {
@@ -772,6 +775,9 @@
     },
     {
         "nickname": "TriplebitExitMO23A",
+        "exit_address": [
+            "103.17.154.215"
+        ],
         "asn": "AS401332"
     },
     {
@@ -844,6 +850,9 @@
     },
     {
         "nickname": "TriplebitExitMO22D",
+        "exit_address": [
+            "103.17.154.214"
+        ],
         "asn": "AS401332"
     },
     {
@@ -1636,6 +1645,9 @@
     },
     {
         "nickname": "TriplebitExitMO17B",
+        "exit_address": [
+            "103.17.154.209"
+        ],
         "asn": "AS401332"
     },
     {
@@ -2750,6 +2762,9 @@
     },
     {
         "nickname": "TriplebitExitMO17D",
+        "exit_address": [
+            "103.17.154.209"
+        ],
         "asn": "AS401332"
     },
     {
@@ -3469,7 +3484,8 @@
     {
         "nickname": "TriplebitExitPL17A",
         "exit_address": [
-            "103.17.153.213"
+            "103.17.153.213",
+            "103.17.153.226"
         ],
         "asn": "AS401332"
     },
@@ -4491,6 +4507,9 @@
     },
     {
         "nickname": "TriplebitExitMO7D",
+        "exit_address": [
+            "103.17.154.198"
+        ],
         "asn": "AS401332"
     },
     {
@@ -4892,6 +4911,10 @@
         "asn": "AS62000"
     },
     {
+        "nickname": "GuilelNode3",
+        "asn": "AS30722"
+    },
+    {
         "nickname": "UnredactedLibra",
         "exit_address": [
             "23.191.200.24"
@@ -5121,6 +5144,9 @@
     },
     {
         "nickname": "TriplebitExitMO8B",
+        "exit_address": [
+            "103.17.154.199"
+        ],
         "asn": "AS401332"
     },
     {
@@ -5223,6 +5249,9 @@
     },
     {
         "nickname": "TriplebitExitMO11C",
+        "exit_address": [
+            "103.17.154.202"
+        ],
         "asn": "AS401332"
     },
     {
@@ -6092,6 +6121,10 @@
         "asn": "AS208323"
     },
     {
+        "nickname": "GuilelNode4",
+        "asn": "AS30722"
+    },
+    {
         "nickname": "TV1504",
         "asn": "AS7303"
     },
@@ -6295,6 +6328,9 @@
     },
     {
         "nickname": "TriplebitExitMO14D",
+        "exit_address": [
+            "103.17.154.205"
+        ],
         "asn": "AS401332"
     },
     {
@@ -8449,6 +8485,10 @@
         "asn": "AS63806"
     },
     {
+        "nickname": "pkgzoneRelay",
+        "asn": "AS20055"
+    },
+    {
         "nickname": "DXV7520",
         "exit_address": [
             "31.133.0.235"
@@ -8484,6 +8524,10 @@
     {
         "nickname": "fuckedopspain",
         "asn": "AS8560"
+    },
+    {
+        "nickname": "privacyMatters",
+        "asn": "AS200019"
     },
     {
         "nickname": "prsv",
@@ -9605,6 +9649,9 @@
     },
     {
         "nickname": "TriplebitExitMO17A",
+        "exit_address": [
+            "103.17.154.209"
+        ],
         "asn": "AS401332"
     },
     {
@@ -11787,6 +11834,9 @@
     },
     {
         "nickname": "TriplebitExitMO13D",
+        "exit_address": [
+            "103.17.154.204"
+        ],
         "asn": "AS401332"
     },
     {
@@ -11807,6 +11857,9 @@
     },
     {
         "nickname": "TriplebitExitMO24C",
+        "exit_address": [
+            "103.17.154.216"
+        ],
         "asn": "AS401332"
     },
     {
@@ -12208,6 +12261,9 @@
     },
     {
         "nickname": "TriplebitExitMO24B",
+        "exit_address": [
+            "103.17.154.216"
+        ],
         "asn": "AS401332"
     },
     {
@@ -12397,6 +12453,9 @@
     },
     {
         "nickname": "TriplebitExitMO13C",
+        "exit_address": [
+            "103.17.154.204"
+        ],
         "asn": "AS401332"
     },
     {
@@ -13817,6 +13876,10 @@
         "asn": "AS199524"
     },
     {
+        "nickname": "NonBioluminescent",
+        "asn": "AS200019"
+    },
+    {
         "nickname": "currensy",
         "asn": "AS36849"
     },
@@ -14299,6 +14362,9 @@
     },
     {
         "nickname": "TriplebitExitMO15A",
+        "exit_address": [
+            "103.17.154.206"
+        ],
         "asn": "AS401332"
     },
     {
@@ -14530,7 +14596,8 @@
     {
         "nickname": "TriplebitExitPL14A",
         "exit_address": [
-            "103.17.153.212"
+            "103.17.153.212",
+            "103.17.153.223"
         ],
         "asn": "AS401332"
     },
@@ -14783,6 +14850,9 @@
     },
     {
         "nickname": "TriplebitExitMO12A",
+        "exit_address": [
+            "103.17.154.203"
+        ],
         "asn": "AS401332"
     },
     {
@@ -15155,6 +15225,9 @@
     },
     {
         "nickname": "TriplebitExitMO8D",
+        "exit_address": [
+            "103.17.154.199"
+        ],
         "asn": "AS401332"
     },
     {
@@ -16165,6 +16238,9 @@
     },
     {
         "nickname": "TriplebitExitMO10B",
+        "exit_address": [
+            "103.17.154.201"
+        ],
         "asn": "AS401332"
     },
     {
@@ -16775,6 +16851,9 @@
     },
     {
         "nickname": "TriplebitExitMO17C",
+        "exit_address": [
+            "103.17.154.209"
+        ],
         "asn": "AS401332"
     },
     {
@@ -16915,6 +16994,9 @@
     },
     {
         "nickname": "TriplebitExitMO8A",
+        "exit_address": [
+            "103.17.154.199"
+        ],
         "asn": "AS401332"
     },
     {
@@ -17604,6 +17686,9 @@
     },
     {
         "nickname": "TriplebitExitMO23D",
+        "exit_address": [
+            "103.17.154.215"
+        ],
         "asn": "AS401332"
     },
     {
@@ -17813,6 +17898,9 @@
     },
     {
         "nickname": "TriplebitExitMO7B",
+        "exit_address": [
+            "103.17.154.198"
+        ],
         "asn": "AS401332"
     },
     {
@@ -19604,6 +19692,9 @@
     },
     {
         "nickname": "TriplebitExitMO19D",
+        "exit_address": [
+            "103.17.154.211"
+        ],
         "asn": "AS401332"
     },
     {
@@ -19929,6 +20020,9 @@
     },
     {
         "nickname": "TriplebitExitMO12D",
+        "exit_address": [
+            "103.17.154.203"
+        ],
         "asn": "AS401332"
     },
     {
@@ -20909,6 +21003,9 @@
     },
     {
         "nickname": "TriplebitExitMO13B",
+        "exit_address": [
+            "103.17.154.204"
+        ],
         "asn": "AS401332"
     },
     {
@@ -21477,7 +21574,8 @@
     {
         "nickname": "TriplebitExitPL18A",
         "exit_address": [
-            "103.17.153.213"
+            "103.17.153.213",
+            "103.17.153.227"
         ],
         "asn": "AS401332"
     },
@@ -21628,6 +21726,9 @@
     },
     {
         "nickname": "TriplebitExitPL22A",
+        "exit_address": [
+            "103.17.153.231"
+        ],
         "asn": "AS401332"
     },
     {
@@ -23372,7 +23473,8 @@
     {
         "nickname": "TriplebitExitPL9A",
         "exit_address": [
-            "103.17.153.210"
+            "103.17.153.210",
+            "103.17.153.218"
         ],
         "asn": "AS401332"
     },
@@ -24175,6 +24277,9 @@
     },
     {
         "nickname": "TriplebitExitMO20D",
+        "exit_address": [
+            "103.17.154.212"
+        ],
         "asn": "AS401332"
     },
     {
@@ -24861,6 +24966,9 @@
     },
     {
         "nickname": "TriplebitExitMO23C",
+        "exit_address": [
+            "103.17.154.215"
+        ],
         "asn": "AS401332"
     },
     {
@@ -25609,6 +25717,9 @@
     },
     {
         "nickname": "TriplebitExitMO12C",
+        "exit_address": [
+            "103.17.154.203"
+        ],
         "asn": "AS401332"
     },
     {
@@ -25789,6 +25900,9 @@
     },
     {
         "nickname": "TriplebitExitMO18C",
+        "exit_address": [
+            "103.17.154.210"
+        ],
         "asn": "AS401332"
     },
     {
@@ -26019,7 +26133,8 @@
     {
         "nickname": "TriplebitExitPL7A",
         "exit_address": [
-            "103.17.153.210"
+            "103.17.153.210",
+            "103.17.153.216"
         ],
         "asn": "AS401332"
     },
@@ -26772,6 +26887,9 @@
     },
     {
         "nickname": "TriplebitExitMO9D",
+        "exit_address": [
+            "103.17.154.200"
+        ],
         "asn": "AS401332"
     },
     {
@@ -26864,6 +26982,9 @@
     },
     {
         "nickname": "TriplebitExitMO20A",
+        "exit_address": [
+            "103.17.154.212"
+        ],
         "asn": "AS401332"
     },
     {
@@ -27271,6 +27392,9 @@
     },
     {
         "nickname": "TriplebitExitMO20C",
+        "exit_address": [
+            "103.17.154.212"
+        ],
         "asn": "AS401332"
     },
     {
@@ -27852,6 +27976,9 @@
     },
     {
         "nickname": "TriplebitExitMO9B",
+        "exit_address": [
+            "103.17.154.200"
+        ],
         "asn": "AS401332"
     },
     {
@@ -28758,6 +28885,9 @@
     },
     {
         "nickname": "TriplebitExitMO10D",
+        "exit_address": [
+            "103.17.154.201"
+        ],
         "asn": "AS401332"
     },
     {
@@ -28912,6 +29042,9 @@
     },
     {
         "nickname": "TriplebitExitMO14B",
+        "exit_address": [
+            "103.17.154.205"
+        ],
         "asn": "AS401332"
     },
     {
@@ -29141,6 +29274,9 @@
     },
     {
         "nickname": "TriplebitExitMO18B",
+        "exit_address": [
+            "103.17.154.210"
+        ],
         "asn": "AS401332"
     },
     {
@@ -29350,6 +29486,9 @@
     },
     {
         "nickname": "TriplebitExitMO24A",
+        "exit_address": [
+            "103.17.154.216"
+        ],
         "asn": "AS401332"
     },
     {
@@ -29857,6 +29996,9 @@
     },
     {
         "nickname": "TriplebitExitMO10A",
+        "exit_address": [
+            "103.17.154.201"
+        ],
         "asn": "AS401332"
     },
     {
@@ -29907,6 +30049,9 @@
     },
     {
         "nickname": "TriplebitExitMO7A",
+        "exit_address": [
+            "103.17.154.198"
+        ],
         "asn": "AS401332"
     },
     {
@@ -29980,6 +30125,9 @@
     },
     {
         "nickname": "TriplebitExitMO23B",
+        "exit_address": [
+            "103.17.154.215"
+        ],
         "asn": "AS401332"
     },
     {
@@ -31701,6 +31849,10 @@
         "asn": "AS9009"
     },
     {
+        "nickname": "ThisNodeDontGlow",
+        "asn": "AS200019"
+    },
+    {
         "nickname": "Poisson",
         "asn": "AS29802"
     },
@@ -31900,6 +32052,9 @@
     },
     {
         "nickname": "TriplebitExitMO19C",
+        "exit_address": [
+            "103.17.154.211"
+        ],
         "asn": "AS401332"
     },
     {
@@ -32548,6 +32703,9 @@
     },
     {
         "nickname": "TriplebitExitMO22A",
+        "exit_address": [
+            "103.17.154.214"
+        ],
         "asn": "AS401332"
     },
     {
@@ -32917,6 +33075,9 @@
     },
     {
         "nickname": "TriplebitExitMO9A",
+        "exit_address": [
+            "103.17.154.200"
+        ],
         "asn": "AS401332"
     },
     {
@@ -33143,6 +33304,9 @@
     },
     {
         "nickname": "TriplebitExitMO11B",
+        "exit_address": [
+            "103.17.154.202"
+        ],
         "asn": "AS401332"
     },
     {
@@ -33542,6 +33706,9 @@
     },
     {
         "nickname": "TriplebitExitMO15B",
+        "exit_address": [
+            "103.17.154.206"
+        ],
         "asn": "AS401332"
     },
     {
@@ -33597,6 +33764,9 @@
     },
     {
         "nickname": "TriplebitExitMO18D",
+        "exit_address": [
+            "103.17.154.210"
+        ],
         "asn": "AS401332"
     },
     {
@@ -33777,9 +33947,6 @@
     },
     {
         "nickname": "FivePoints",
-        "exit_address": [
-            "23.134.76.232"
-        ],
         "asn": "AS27284"
     },
     {
@@ -34519,6 +34686,9 @@
     },
     {
         "nickname": "TriplebitExitMO13A",
+        "exit_address": [
+            "103.17.154.204"
+        ],
         "asn": "AS401332"
     },
     {
@@ -35410,7 +35580,14 @@
     },
     {
         "nickname": "TriplebitExitMO8C",
+        "exit_address": [
+            "103.17.154.199"
+        ],
         "asn": "AS401332"
+    },
+    {
+        "nickname": "GuilelNode2",
+        "asn": "AS30722"
     },
     {
         "nickname": "KllxTest",
@@ -35581,6 +35758,9 @@
     },
     {
         "nickname": "TriplebitExitMO10C",
+        "exit_address": [
+            "103.17.154.201"
+        ],
         "asn": "AS401332"
     },
     {
@@ -36119,7 +36299,8 @@
     {
         "nickname": "TriplebitExitPL19A",
         "exit_address": [
-            "103.17.153.214"
+            "103.17.153.214",
+            "103.17.153.228"
         ],
         "asn": "AS401332"
     },
@@ -36987,7 +37168,8 @@
     {
         "nickname": "TriplebitExitPL16A",
         "exit_address": [
-            "103.17.153.213"
+            "103.17.153.213",
+            "103.17.153.225"
         ],
         "asn": "AS401332"
     },
@@ -37080,10 +37262,6 @@
     {
         "nickname": "tor107163200191",
         "asn": "AS18978"
-    },
-    {
-        "nickname": "a9scj8209pujnhr",
-        "asn": "AS64236"
     },
     {
         "nickname": "corruptedrangers",
@@ -37210,7 +37388,8 @@
     {
         "nickname": "TriplebitExitPL11A",
         "exit_address": [
-            "103.17.153.211"
+            "103.17.153.211",
+            "103.17.153.220"
         ],
         "asn": "AS401332"
     },
@@ -37267,6 +37446,9 @@
     },
     {
         "nickname": "TriplebitExitMO20B",
+        "exit_address": [
+            "103.17.154.212"
+        ],
         "asn": "AS401332"
     },
     {
@@ -37368,6 +37550,9 @@
     },
     {
         "nickname": "TriplebitExitMO16D",
+        "exit_address": [
+            "103.17.154.207"
+        ],
         "asn": "AS401332"
     },
     {
@@ -38126,6 +38311,9 @@
     },
     {
         "nickname": "TriplebitExitMO11D",
+        "exit_address": [
+            "103.17.154.202"
+        ],
         "asn": "AS401332"
     },
     {
@@ -38322,6 +38510,9 @@
     },
     {
         "nickname": "TriplebitExitMO12B",
+        "exit_address": [
+            "103.17.154.203"
+        ],
         "asn": "AS401332"
     },
     {
@@ -38883,6 +39074,9 @@
     },
     {
         "nickname": "TriplebitExitMO16A",
+        "exit_address": [
+            "103.17.154.207"
+        ],
         "asn": "AS401332"
     },
     {
@@ -39040,6 +39234,9 @@
     },
     {
         "nickname": "TriplebitExitMO9C",
+        "exit_address": [
+            "103.17.154.200"
+        ],
         "asn": "AS401332"
     },
     {
@@ -40194,6 +40391,9 @@
     },
     {
         "nickname": "TriplebitExitMO22C",
+        "exit_address": [
+            "103.17.154.214"
+        ],
         "asn": "AS401332"
     },
     {
@@ -43517,6 +43717,9 @@
     },
     {
         "nickname": "TriplebitExitMO18A",
+        "exit_address": [
+            "103.17.154.210"
+        ],
         "asn": "AS401332"
     },
     {
@@ -43562,6 +43765,9 @@
     },
     {
         "nickname": "TriplebitExitMO16B",
+        "exit_address": [
+            "103.17.154.207"
+        ],
         "asn": "AS401332"
     },
     {
@@ -44443,7 +44649,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
@@ -46659,6 +46865,9 @@
     },
     {
         "nickname": "TriplebitExitMO7C",
+        "exit_address": [
+            "103.17.154.198"
+        ],
         "asn": "AS401332"
     },
     {
@@ -46856,7 +47065,8 @@
     {
         "nickname": "TriplebitExitPL20A",
         "exit_address": [
-            "103.17.153.214"
+            "103.17.153.214",
+            "103.17.153.229"
         ],
         "asn": "AS401332"
     },
@@ -47191,6 +47401,9 @@
     },
     {
         "nickname": "TriplebitExitMO19A",
+        "exit_address": [
+            "103.17.154.211"
+        ],
         "asn": "AS401332"
     },
     {
@@ -47218,6 +47431,9 @@
     },
     {
         "nickname": "TriplebitExitMO14A",
+        "exit_address": [
+            "103.17.154.205"
+        ],
         "asn": "AS401332"
     },
     {
@@ -48923,7 +49139,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
@@ -49718,6 +49934,9 @@
     },
     {
         "nickname": "TriplebitExitMO15C",
+        "exit_address": [
+            "103.17.154.206"
+        ],
         "asn": "AS401332"
     },
     {
@@ -49756,6 +49975,9 @@
     },
     {
         "nickname": "TriplebitExitMO15D",
+        "exit_address": [
+            "103.17.154.206"
+        ],
         "asn": "AS401332"
     },
     {
@@ -50291,6 +50513,10 @@
         "asn": "AS25653"
     },
     {
+        "nickname": "GuilelNode",
+        "asn": "AS30722"
+    },
+    {
         "nickname": "flokinet2n1",
         "exit_address": [
             "185.246.188.74"
@@ -50503,6 +50729,9 @@
     },
     {
         "nickname": "TriplebitExitMO24D",
+        "exit_address": [
+            "103.17.154.216"
+        ],
         "asn": "AS401332"
     },
     {
