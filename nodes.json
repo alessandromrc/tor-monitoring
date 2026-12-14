@@ -7907,6 +7907,10 @@
         "asn": "AS44382"
     },
     {
+        "nickname": "auth2",
+        "asn": "AS62744"
+    },
+    {
         "nickname": "INSRelay16at5443",
         "asn": "AS1205"
     },
@@ -8781,6 +8785,10 @@
             "103.146.203.14"
         ],
         "asn": "AS136052"
+    },
+    {
+        "nickname": "torrelaymirror3",
+        "asn": "AS13030"
     },
     {
         "nickname": "littlenode",
@@ -21039,10 +21047,6 @@
         "asn": "AS197019"
     },
     {
-        "nickname": "torelay0204",
-        "asn": "AS812"
-    },
-    {
         "nickname": "Start101",
         "asn": "AS197540"
     },
@@ -24331,6 +24335,10 @@
         "asn": "AS200019"
     },
     {
+        "nickname": "auth3",
+        "asn": "AS62744"
+    },
+    {
         "nickname": "snailnode",
         "asn": "AS35179"
     },
@@ -25478,6 +25486,10 @@
         "asn": "AS20473"
     },
     {
+        "nickname": "ViktaTor",
+        "asn": "AS31898"
+    },
+    {
         "nickname": "CiiiTor",
         "asn": "AS31898"
     },
@@ -26393,7 +26405,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.164"
+            "198.167.206.164",
+            "198.167.206.236"
         ],
         "asn": "AS39287"
     },
@@ -28410,6 +28423,10 @@
     {
         "nickname": "nitrogen9001",
         "asn": "AS400771"
+    },
+    {
+        "nickname": "opencommunity",
+        "asn": "AS36352"
     },
     {
         "nickname": "Moonlight",
@@ -35775,6 +35792,10 @@
     {
         "nickname": "dotsrcRelay2",
         "asn": "AS1835"
+    },
+    {
+        "nickname": "opencommunity",
+        "asn": "AS36352"
     },
     {
         "nickname": "Quintex503",
