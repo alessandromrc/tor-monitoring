@@ -2161,6 +2161,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "toradmin",
+        "asn": "AS7922"
+    },
+    {
         "nickname": "Unnamed",
         "asn": "AS9318"
     },
@@ -8380,6 +8384,10 @@
     {
         "nickname": "prsv",
         "asn": "AS41075"
+    },
+    {
+        "nickname": "TriplebitExitMO6D",
+        "asn": "AS401332"
     },
     {
         "nickname": "Quintex287",
@@ -18451,10 +18459,6 @@
     {
         "nickname": "CanisFamiliaris",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "Kem0n0Neco",
-        "asn": "AS20055"
     },
     {
         "nickname": "Killix",
@@ -51053,9 +51057,6 @@
     },
     {
         "nickname": "savec0in",
-        "exit_address": [
-            "45.133.9.43"
-        ],
         "asn": "AS216188"
     },
     {
