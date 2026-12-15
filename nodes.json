@@ -24855,6 +24855,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "VensD",
+        "asn": "AS211507"
+    },
+    {
         "nickname": "hazardbrain",
         "exit_address": [
             "212.86.121.139"
@@ -27261,6 +27265,10 @@
         "asn": "AS24940"
     },
     {
+        "nickname": "auth2",
+        "asn": "AS62744"
+    },
+    {
         "nickname": "tigris",
         "asn": "AS19437"
     },
@@ -28168,6 +28176,10 @@
     {
         "nickname": "baguette",
         "asn": "AS21409"
+    },
+    {
+        "nickname": "auth2",
+        "asn": "AS62744"
     },
     {
         "nickname": "CZNonExit",
@@ -30060,6 +30072,10 @@
         "asn": "AS45899"
     },
     {
+        "nickname": "auth1",
+        "asn": "AS62744"
+    },
+    {
         "nickname": "BlueLighthouse",
         "asn": "AS3356"
     },
@@ -30353,6 +30369,10 @@
             "185.207.107.130"
         ],
         "asn": "AS197540"
+    },
+    {
+        "nickname": "VensC",
+        "asn": "AS211507"
     },
     {
         "nickname": "NTH21R2",
@@ -33090,6 +33110,10 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "auth1",
+        "asn": "AS62744"
     },
     {
         "nickname": "FreenasJailusezfs",
@@ -41558,6 +41582,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "auth3",
+        "asn": "AS62744"
+    },
+    {
         "nickname": "Casio",
         "asn": "AS33915"
     },
@@ -44968,6 +44996,10 @@
     {
         "nickname": "skimaskmiami",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "hozipi",
+        "asn": "AS8767"
     },
     {
         "nickname": "blackstar",
@@ -49236,7 +49268,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
@@ -50129,10 +50161,6 @@
     {
         "nickname": "lildouble0",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "kinetikinsektenkuhl",
-        "asn": "AS197540"
     },
     {
         "nickname": "kidink",
