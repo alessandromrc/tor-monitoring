@@ -3529,7 +3529,6 @@
     {
         "nickname": "TriplebitExitPL17A",
         "exit_address": [
-            "103.17.153.213",
             "103.17.153.226"
         ],
         "asn": "AS401332"
@@ -4333,7 +4332,6 @@
     {
         "nickname": "TriplebitExitPL21A",
         "exit_address": [
-            "103.17.153.214",
             "103.17.153.230"
         ],
         "asn": "AS401332"
@@ -13822,6 +13820,9 @@
     },
     {
         "nickname": "TriplebitExitMO32B",
+        "exit_address": [
+            "103.17.154.225"
+        ],
         "asn": "AS401332"
     },
     {
@@ -14760,7 +14761,6 @@
     {
         "nickname": "TriplebitExitPL14A",
         "exit_address": [
-            "103.17.153.212",
             "103.17.153.223"
         ],
         "asn": "AS401332"
@@ -16746,7 +16746,6 @@
     {
         "nickname": "TriplebitExitPL8A",
         "exit_address": [
-            "103.17.153.210",
             "103.17.153.217"
         ],
         "asn": "AS401332"
@@ -17430,6 +17429,10 @@
     {
         "nickname": "stamppot",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "Relay0",
+        "asn": "AS11492"
     },
     {
         "nickname": "VanGogh",
@@ -21582,6 +21585,9 @@
     },
     {
         "nickname": "TriplebitExitMO25B",
+        "exit_address": [
+            "103.17.154.218"
+        ],
         "asn": "AS401332"
     },
     {
@@ -21792,7 +21798,6 @@
     {
         "nickname": "TriplebitExitPL18A",
         "exit_address": [
-            "103.17.153.213",
             "103.17.153.227"
         ],
         "asn": "AS401332"
@@ -23710,7 +23715,6 @@
     {
         "nickname": "TriplebitExitPL9A",
         "exit_address": [
-            "103.17.153.210",
             "103.17.153.218"
         ],
         "asn": "AS401332"
@@ -26397,7 +26401,6 @@
     {
         "nickname": "TriplebitExitPL7A",
         "exit_address": [
-            "103.17.153.210",
             "103.17.153.216"
         ],
         "asn": "AS401332"
@@ -27750,7 +27753,7 @@
     },
     {
         "nickname": "TwiddlyBits",
-        "asn": "AS7018"
+        "asn": "AS8560"
     },
     {
         "nickname": "Quintex438",
@@ -30171,10 +30174,6 @@
         "asn": "AS577"
     },
     {
-        "nickname": "floob",
-        "asn": "AS197540"
-    },
-    {
         "nickname": "ForDemocracy12",
         "asn": "AS24940"
     },
@@ -32395,7 +32394,6 @@
     {
         "nickname": "TriplebitExitPL15A",
         "exit_address": [
-            "103.17.153.212",
             "103.17.153.224"
         ],
         "asn": "AS401332"
@@ -32871,10 +32869,6 @@
     {
         "nickname": "Yo9",
         "asn": "AS60602"
-    },
-    {
-        "nickname": "Hammer",
-        "asn": "AS197540"
     },
     {
         "nickname": "dkBorderRouter2",
@@ -37729,7 +37723,6 @@
     {
         "nickname": "TriplebitExitPL11A",
         "exit_address": [
-            "103.17.153.211",
             "103.17.153.220"
         ],
         "asn": "AS401332"
@@ -41139,6 +41132,9 @@
     },
     {
         "nickname": "TriplebitExitMO25A",
+        "exit_address": [
+            "103.17.154.218"
+        ],
         "asn": "AS401332"
     },
     {
@@ -42679,7 +42675,6 @@
     {
         "nickname": "TriplebitExitPL10A",
         "exit_address": [
-            "103.17.153.211",
             "103.17.153.219"
         ],
         "asn": "AS401332"
@@ -42778,6 +42773,10 @@
     {
         "nickname": "Hosaka",
         "asn": "AS208674"
+    },
+    {
+        "nickname": "Relay1",
+        "asn": "AS11492"
     },
     {
         "nickname": "percebimientos1",
@@ -47465,7 +47464,6 @@
     {
         "nickname": "TriplebitExitPL20A",
         "exit_address": [
-            "103.17.153.214",
             "103.17.153.229"
         ],
         "asn": "AS401332"
@@ -48208,7 +48206,6 @@
     {
         "nickname": "TriplebitExitPL13A",
         "exit_address": [
-            "103.17.153.212",
             "103.17.153.222"
         ],
         "asn": "AS401332"
@@ -50535,9 +50532,6 @@
     },
     {
         "nickname": "TheMadHackerPPTiny",
-        "exit_address": [
-            "216.9.225.157"
-        ],
         "asn": "AS44382"
     },
     {
@@ -50813,7 +50807,6 @@
     {
         "nickname": "TriplebitExitPL24A",
         "exit_address": [
-            "103.17.153.215",
             "103.17.153.233"
         ],
         "asn": "AS401332"
@@ -51590,7 +51583,6 @@
     {
         "nickname": "TriplebitExitPL23A",
         "exit_address": [
-            "103.17.153.215",
             "103.17.153.232"
         ],
         "asn": "AS401332"
