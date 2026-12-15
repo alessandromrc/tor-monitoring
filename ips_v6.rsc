@@ -705,6 +705,7 @@
 /ipv6 firewall address-list add list=tor_ipv6 address=2001:41d0:a:f308::1 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a0b:f4c2:4::110 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a09:54c6:c9::a comment="tor_ipv6/tor-monitoring"
+/ipv6 firewall address-list add list=tor_ipv6 address=2a0a:4cc0:1:d5f:b8c7:c2ff:fe63:4370 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2602:f6f6:2:2634::1 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2001:41d0:20a:900::7f comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a09:61c0::29 comment="tor_ipv6/tor-monitoring"
