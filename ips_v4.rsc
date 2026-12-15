@@ -5626,7 +5626,6 @@
 /ip firewall address-list add list=tor_ipv4 address=47.54.120.8 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=77.92.144.97 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=37.221.196.31 comment="tor_ipv4/tor-monitoring"
-/ip firewall address-list add list=tor_ipv4 address=192.227.141.148 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=23.137.251.75 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=209.141.54.168 comment="tor_ipv4/tor-monitoring"
 /ip firewall address-list add list=tor_ipv4 address=134.209.217.234 comment="tor_ipv4/tor-monitoring"
