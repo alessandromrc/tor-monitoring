@@ -12598,6 +12598,10 @@
         "asn": "AS53667"
     },
     {
+        "nickname": "HanseTor",
+        "asn": "AS3320"
+    },
+    {
         "nickname": "TriplebitExitMO13C",
         "exit_address": [
             "103.17.154.204"
@@ -13012,6 +13016,10 @@
     {
         "nickname": "Tuco1",
         "asn": "AS42675"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS20473"
     },
     {
         "nickname": "gnampf4i31",
@@ -18758,10 +18766,6 @@
         "asn": "AS395673"
     },
     {
-        "nickname": "flokinet1n14",
-        "asn": "AS200651"
-    },
-    {
         "nickname": "delet",
         "asn": "AS329184"
     },
@@ -19550,10 +19554,6 @@
         "asn": "AS3209"
     },
     {
-        "nickname": "flokinet1n5",
-        "asn": "AS200651"
-    },
-    {
         "nickname": "Chenjesu",
         "asn": "AS16276"
     },
@@ -20128,10 +20128,6 @@
     {
         "nickname": "alfavetix",
         "asn": "AS24940"
-    },
-    {
-        "nickname": "flokinet1n13",
-        "asn": "AS200651"
     },
     {
         "nickname": "fredostorrelay",
@@ -26659,6 +26655,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.193",
             "198.167.206.236"
         ],
         "asn": "AS39287"
@@ -29939,10 +29936,6 @@
     {
         "nickname": "shawtylod4l",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "MorpheusRN",
-        "asn": "AS19318"
     },
     {
         "nickname": "TriplebitMN2F",
@@ -33313,6 +33306,10 @@
     {
         "nickname": "svrhost2",
         "asn": "AS36352"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS20473"
     },
     {
         "nickname": "koopstaknicca",
@@ -38232,10 +38229,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "flokinet1n15",
-        "asn": "AS200651"
-    },
-    {
         "nickname": "ForPrivacyNET",
         "asn": "AS60729"
     },
@@ -40817,9 +40810,6 @@
     },
     {
         "nickname": "socket1717",
-        "exit_address": [
-            "112.145.239.76"
-        ],
         "asn": "AS17858"
     },
     {
@@ -43080,10 +43070,6 @@
         "asn": "AS198093"
     },
     {
-        "nickname": "flokinet1n9",
-        "asn": "AS200651"
-    },
-    {
         "nickname": "VPS3",
         "asn": "AS215365"
     },
@@ -43265,10 +43251,6 @@
     {
         "nickname": "TorRelaykcwrikpq",
         "asn": "AS14061"
-    },
-    {
-        "nickname": "flokinet1n3",
-        "asn": "AS200651"
     },
     {
         "nickname": "ForPrivacyNET",
@@ -44792,10 +44774,6 @@
     {
         "nickname": "olivia",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "flokinet1",
-        "asn": "AS200651"
     },
     {
         "nickname": "Precious2",
@@ -47376,10 +47354,6 @@
         "asn": "AS18978"
     },
     {
-        "nickname": "flokinet1n11",
-        "asn": "AS200651"
-    },
-    {
         "nickname": "CardinalGlick1",
         "asn": "AS24940"
     },
@@ -48442,6 +48416,10 @@
     {
         "nickname": "yfnkay",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS20473"
     },
     {
         "nickname": "as215248tor1c",
@@ -49596,7 +49574,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
@@ -51094,10 +51072,6 @@
     {
         "nickname": "berd8",
         "asn": "AS6724"
-    },
-    {
-        "nickname": "flokinet1n2",
-        "asn": "AS200651"
     },
     {
         "nickname": "BussinesMiddleMan",
