@@ -781,6 +781,10 @@
         "asn": "AS401332"
     },
     {
+        "nickname": "FastnerRelay3",
+        "asn": "AS58212"
+    },
+    {
         "nickname": "mumzie",
         "asn": "AS203020"
     },
@@ -6911,6 +6915,10 @@
     {
         "nickname": "BannanaJam",
         "asn": "AS213250"
+    },
+    {
+        "nickname": "FastnerRelay2",
+        "asn": "AS58212"
     },
     {
         "nickname": "NorthLondonRelay",
@@ -22437,6 +22445,10 @@
             "204.8.96.141"
         ],
         "asn": "AS62744"
+    },
+    {
+        "nickname": "yonk",
+        "asn": "AS136258"
     },
     {
         "nickname": "PommespanzerGB1",
@@ -39938,10 +39950,6 @@
         "asn": "AS18978"
     },
     {
-        "nickname": "fi2andersio",
-        "asn": "AS24940"
-    },
-    {
         "nickname": "secondtry",
         "asn": "AS215904"
     },
@@ -42128,6 +42136,9 @@
     },
     {
         "nickname": "Unnamed",
+        "exit_address": [
+            "185.181.60.204"
+        ],
         "asn": "AS56655"
     },
     {
@@ -43798,6 +43809,10 @@
         "asn": "AS8881"
     },
     {
+        "nickname": "opencommunity",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "ramirez",
         "asn": "AS36849"
     },
@@ -44383,10 +44398,6 @@
             "204.8.96.70"
         ],
         "asn": "AS62744"
-    },
-    {
-        "nickname": "fi1andersio",
-        "asn": "AS24940"
     },
     {
         "nickname": "Toraure",
@@ -49268,7 +49279,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
