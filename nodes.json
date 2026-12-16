@@ -8223,6 +8223,10 @@
         "asn": "AS24940"
     },
     {
+        "nickname": "BurnRubbah",
+        "asn": "AS49770"
+    },
+    {
         "nickname": "prsv",
         "asn": "AS16276"
     },
@@ -19034,10 +19038,6 @@
             "185.220.101.34"
         ],
         "asn": "AS60729"
-    },
-    {
-        "nickname": "JustAnotherRelay",
-        "asn": "AS31898"
     },
     {
         "nickname": "Quintex567",
@@ -30204,9 +30204,6 @@
     },
     {
         "nickname": "NeelTorExit7B",
-        "exit_address": [
-            "147.90.234.117"
-        ],
         "asn": "AS27284"
     },
     {
@@ -31299,10 +31296,6 @@
     {
         "nickname": "Assange015lt",
         "asn": "AS61272"
-    },
-    {
-        "nickname": "cebolla",
-        "asn": "AS20836"
     },
     {
         "nickname": "ashburnghoul",
@@ -40664,9 +40657,6 @@
     },
     {
         "nickname": "NeelTorExit8A",
-        "exit_address": [
-            "147.90.234.118"
-        ],
         "asn": "AS27284"
     },
     {
@@ -43283,6 +43273,10 @@
             "141.239.158.222"
         ],
         "asn": "AS36149"
+    },
+    {
+        "nickname": "tracerwall",
+        "asn": "AS3301"
     },
     {
         "nickname": "TORfuExit04",
