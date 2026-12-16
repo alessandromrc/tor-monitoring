@@ -10210,10 +10210,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "BogalusaRelay",
-        "asn": "AS7018"
-    },
-    {
         "nickname": "kofatra",
         "exit_address": [
             "23.129.64.171"
@@ -18063,6 +18059,9 @@
     },
     {
         "nickname": "struggleBus",
+        "exit_address": [
+            "37.77.56.238"
+        ],
         "asn": "AS206804"
     },
     {
@@ -41571,7 +41570,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Elder",
+        "nickname": "EpTicElder",
         "asn": "AS24940"
     },
     {
@@ -49480,7 +49479,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
@@ -49583,7 +49582,7 @@
         "asn": "AS396507"
     },
     {
-        "nickname": "shard",
+        "nickname": "EpTicShard",
         "asn": "AS31898"
     },
     {
@@ -52237,7 +52236,7 @@
         "asn": "AS24940"
     },
     {
-        "nickname": "delta",
+        "nickname": "EpTicDelta",
         "asn": "AS31898"
     },
     {
