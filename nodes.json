@@ -9362,10 +9362,6 @@
         "asn": "AS24940"
     },
     {
-        "nickname": "fluttershhy",
-        "asn": "AS51852"
-    },
-    {
         "nickname": "breitwegerich",
         "exit_address": [
             "109.70.100.14"
@@ -31326,6 +31322,9 @@
     },
     {
         "nickname": "ritalinHEad",
+        "exit_address": [
+            "212.86.121.141"
+        ],
         "asn": "AS43641"
     },
     {
@@ -37776,9 +37775,6 @@
     },
     {
         "nickname": "anonymityiscool2",
-        "exit_address": [
-            "205.185.121.164"
-        ],
         "asn": "AS53667"
     },
     {
@@ -39911,9 +39907,6 @@
     },
     {
         "nickname": "TorRelay7604161",
-        "exit_address": [
-            "50.233.233.250"
-        ],
         "asn": "AS7922"
     },
     {
@@ -40643,10 +40636,6 @@
     {
         "nickname": "Unnamed",
         "asn": "AS39622"
-    },
-    {
-        "nickname": "ozarks0",
-        "asn": "AS5617"
     },
     {
         "nickname": "sorgerecht",
