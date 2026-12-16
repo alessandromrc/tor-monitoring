@@ -28329,10 +28329,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "CZNonExit",
-        "asn": "AS47583"
-    },
-    {
         "nickname": "leonardo",
         "exit_address": [
             "193.218.118.89"
@@ -29185,6 +29181,10 @@
     {
         "nickname": "BaumiMiddleRelays",
         "asn": "AS3209"
+    },
+    {
+        "nickname": "PPMA1973",
+        "asn": "AS197540"
     },
     {
         "nickname": "Quintex470",
@@ -36075,10 +36075,6 @@
     {
         "nickname": "torVps",
         "asn": "AS36352"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS3462"
     },
     {
         "nickname": "laukur3000",
@@ -44923,7 +44919,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
@@ -51590,6 +51586,10 @@
             "89.58.41.156"
         ],
         "asn": "AS197540"
+    },
+    {
+        "nickname": "sanchez",
+        "asn": "AS29208"
     },
     {
         "nickname": "HYDRA19",
