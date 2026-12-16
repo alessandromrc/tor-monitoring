@@ -22589,6 +22589,9 @@
     },
     {
         "nickname": "Giga5",
+        "exit_address": [
+            "193.200.221.62"
+        ],
         "asn": "AS56655"
     },
     {
@@ -24995,6 +24998,9 @@
     },
     {
         "nickname": "hazardbrain",
+        "exit_address": [
+            "212.86.121.139"
+        ],
         "asn": "AS43641"
     },
     {
@@ -26560,6 +26566,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.178",
             "198.167.206.193"
         ],
         "asn": "AS39287"
@@ -33071,10 +33078,6 @@
     {
         "nickname": "DontTreadOnMe1",
         "asn": "AS29222"
-    },
-    {
-        "nickname": "myNiceRelay",
-        "asn": "AS24940"
     },
     {
         "nickname": "UnredactedWikiLeaks",
@@ -43273,6 +43276,10 @@
         "asn": "AS209605"
     },
     {
+        "nickname": "EpTicUltron",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "myRoRelay",
         "asn": "AS12302"
     },
@@ -46848,6 +46855,9 @@
     },
     {
         "nickname": "Giga5",
+        "exit_address": [
+            "193.200.221.62"
+        ],
         "asn": "AS56655"
     },
     {
