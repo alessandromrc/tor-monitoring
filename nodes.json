@@ -4141,9 +4141,6 @@
     },
     {
         "nickname": "NetExit01",
-        "exit_address": [
-            "156.229.120.10"
-        ],
         "asn": "AS21859"
     },
     {
@@ -21963,10 +21960,6 @@
         "asn": "AS36352"
     },
     {
-        "nickname": "2025b8n",
-        "asn": "AS12322"
-    },
-    {
         "nickname": "BOB123",
         "asn": "AS16509"
     },
@@ -28269,10 +28262,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "DETL0002",
-        "asn": "AS8881"
-    },
-    {
         "nickname": "SyncCoreNode1",
         "asn": "AS7018"
     },
@@ -30936,9 +30925,6 @@
     },
     {
         "nickname": "Mongolwarrior",
-        "exit_address": [
-            "37.221.209.150"
-        ],
         "asn": "AS41075"
     },
     {
@@ -35455,9 +35441,6 @@
     },
     {
         "nickname": "speakFreely",
-        "exit_address": [
-            "37.221.208.71"
-        ],
         "asn": "AS41075"
     },
     {
@@ -35645,10 +35628,6 @@
             "94.156.152.2"
         ],
         "asn": "AS214209"
-    },
-    {
-        "nickname": "zorroRanch",
-        "asn": "AS24940"
     },
     {
         "nickname": "HeadInTheClouds",
@@ -36542,6 +36521,10 @@
     },
     {
         "nickname": "MidwayStation",
+        "asn": "AS16276"
+    },
+    {
+        "nickname": "psomip14",
         "asn": "AS16276"
     },
     {
@@ -46387,10 +46370,6 @@
     {
         "nickname": "canihastor",
         "asn": "AS4922"
-    },
-    {
-        "nickname": "HanseSchilfgrasFFM",
-        "asn": "AS31898"
     },
     {
         "nickname": "Quintex418",
