@@ -21732,7 +21732,7 @@
         "exit_address": [
             "213.210.4.3"
         ],
-        "asn": "AS212336"
+        "asn": "AS401443"
     },
     {
         "nickname": "HALTor",
@@ -28915,6 +28915,10 @@
         "asn": "AS197540"
     },
     {
+        "nickname": "glide",
+        "asn": "AS51852"
+    },
+    {
         "nickname": "UnredactedGalatis",
         "exit_address": [
             "23.191.200.109"
@@ -34991,6 +34995,10 @@
     {
         "nickname": "ForPrivacyNET",
         "asn": "AS60729"
+    },
+    {
+        "nickname": "Weeblelikesanon",
+        "asn": "AS43289"
     },
     {
         "nickname": "mentoreth16",
