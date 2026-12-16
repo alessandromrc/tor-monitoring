@@ -688,9 +688,6 @@
     },
     {
         "nickname": "3300Warriorculture",
-        "exit_address": [
-            "89.127.232.224"
-        ],
         "asn": "AS44925"
     },
     {
@@ -26794,6 +26791,9 @@
     },
     {
         "nickname": "m24exit",
+        "exit_address": [
+            "91.107.247.114"
+        ],
         "asn": "AS24940"
     },
     {
@@ -30723,6 +30723,9 @@
     },
     {
         "nickname": "PremiumTorExit",
+        "exit_address": [
+            "185.100.87.136"
+        ],
         "asn": "AS200651"
     },
     {
@@ -31026,10 +31029,6 @@
     {
         "nickname": "as215248tor2c",
         "asn": "AS215248"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS53667"
     },
     {
         "nickname": "BostonUCompSci",
@@ -34769,10 +34768,6 @@
         "asn": "AS401332"
     },
     {
-        "nickname": "DETL0001",
-        "asn": "AS8881"
-    },
-    {
         "nickname": "jstone",
         "asn": "AS36849"
     },
@@ -38467,6 +38462,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS399629"
+    },
+    {
         "nickname": "timmyTOR",
         "asn": "AS9009"
     },
@@ -40499,6 +40498,10 @@
     {
         "nickname": "aldivino",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS399629"
     },
     {
         "nickname": "uraniumknight",
@@ -43479,10 +43482,6 @@
     {
         "nickname": "chococookie",
         "asn": "AS20473"
-    },
-    {
-        "nickname": "independence",
-        "asn": "AS36352"
     },
     {
         "nickname": "Quintex527",
@@ -46636,6 +46635,10 @@
         "asn": "AS197540"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS399629"
+    },
+    {
         "nickname": "roryfresco",
         "asn": "AS36849"
     },
@@ -46906,6 +46909,10 @@
     {
         "nickname": "obersee",
         "asn": "AS30083"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS399629"
     },
     {
         "nickname": "Quetzalcoatl",
@@ -51412,6 +51419,10 @@
     {
         "nickname": "tor01",
         "asn": "AS8422"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS399629"
     },
     {
         "nickname": "Taurus",
