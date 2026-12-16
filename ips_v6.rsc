@@ -2053,7 +2053,7 @@
 /ipv6 firewall address-list add list=tor_ipv6 address=2a05:4140:3::2ac7 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2001:6b0:30:1000::100 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2001:bc8:6010:201:ae1f:6bff:fe27:3004 comment="tor_ipv6/tor-monitoring"
-/ipv6 firewall address-list add list=tor_ipv6 address=2001:9e8:1a65:1e00:0:dead:beef:cafe comment="tor_ipv6/tor-monitoring"
+/ipv6 firewall address-list add list=tor_ipv6 address=2001:9e8:1a67:9e00:0:dead:beef:cafe comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a01:239:369:e200::1 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a09:be40:28ff:50:4c8d:fcff:fe52:e27d comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a02:2479:58:be00::1 comment="tor_ipv6/tor-monitoring"
