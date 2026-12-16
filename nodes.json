@@ -12562,10 +12562,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS200019"
-    },
-    {
         "nickname": "posner",
         "asn": "AS36849"
     },
@@ -19837,6 +19833,10 @@
             "103.17.154.218"
         ],
         "asn": "AS401332"
+    },
+    {
+        "nickname": "trey",
+        "asn": "AS329184"
     },
     {
         "nickname": "torbogen52",
@@ -27750,9 +27750,6 @@
     },
     {
         "nickname": "e2bfe70cc1",
-        "exit_address": [
-            "185.186.76.110"
-        ],
         "asn": "AS136258"
     },
     {
@@ -41659,6 +41656,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "Elder",
+        "asn": "AS24940"
+    },
+    {
         "nickname": "DemonsysEU",
         "asn": "AS16276"
     },
@@ -49658,6 +49659,10 @@
         "asn": "AS396507"
     },
     {
+        "nickname": "shard",
+        "asn": "AS31898"
+    },
+    {
         "nickname": "ElSalvaTOR",
         "asn": "AS207656"
     },
@@ -52300,6 +52305,10 @@
     {
         "nickname": "lancelot",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "delta",
+        "asn": "AS31898"
     },
     {
         "nickname": "youngthug",
