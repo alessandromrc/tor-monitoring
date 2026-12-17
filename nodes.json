@@ -15929,10 +15929,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "ctayexit",
-        "asn": "AS211619"
-    },
-    {
         "nickname": "seniorrelay",
         "asn": "AS16276"
     },
@@ -22825,6 +22821,9 @@
     },
     {
         "nickname": "StarDreamOTP",
+        "exit_address": [
+            "93.113.25.6"
+        ],
         "asn": "AS215659"
     },
     {
@@ -23574,6 +23573,10 @@
     {
         "nickname": "tor107163200194",
         "asn": "AS18978"
+    },
+    {
+        "nickname": "myFirstRelay",
+        "asn": "AS1403"
     },
     {
         "nickname": "auth2",
@@ -40310,6 +40313,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "xnodeteste",
+        "asn": "AS51852"
+    },
+    {
         "nickname": "rotatopotato",
         "asn": "AS16276"
     },
@@ -44988,7 +44995,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
