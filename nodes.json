@@ -2619,6 +2619,10 @@
         "asn": "AS54290"
     },
     {
+        "nickname": "Secondsight",
+        "asn": "AS403102"
+    },
+    {
         "nickname": "yungmal",
         "asn": "AS36849"
     },
@@ -8201,6 +8205,9 @@
     },
     {
         "nickname": "flokinet1n7",
+        "exit_address": [
+            "185.100.87.174"
+        ],
         "asn": "AS200651"
     },
     {
@@ -18726,6 +18733,9 @@
     },
     {
         "nickname": "flokinet1n14",
+        "exit_address": [
+            "185.100.87.42"
+        ],
         "asn": "AS200651"
     },
     {
@@ -29982,9 +29992,6 @@
     },
     {
         "nickname": "eden",
-        "exit_address": [
-            "194.55.167.14"
-        ],
         "asn": "AS197648"
     },
     {
@@ -31877,6 +31884,9 @@
     },
     {
         "nickname": "flokinet1n8",
+        "exit_address": [
+            "185.100.87.42"
+        ],
         "asn": "AS200651"
     },
     {
@@ -35966,6 +35976,9 @@
     },
     {
         "nickname": "flokinet1n6",
+        "exit_address": [
+            "185.100.87.174"
+        ],
         "asn": "AS200651"
     },
     {
@@ -40498,6 +40511,9 @@
     },
     {
         "nickname": "DediZone203a",
+        "exit_address": [
+            "167.17.32.203"
+        ],
         "asn": "AS211019"
     },
     {
@@ -40625,6 +40641,9 @@
     },
     {
         "nickname": "flokinet1n1",
+        "exit_address": [
+            "185.100.87.174"
+        ],
         "asn": "AS200651"
     },
     {
@@ -40722,6 +40741,10 @@
     {
         "nickname": "Unnamed",
         "asn": "AS39622"
+    },
+    {
+        "nickname": "ozarks0",
+        "asn": "AS5617"
     },
     {
         "nickname": "sorgerecht",
@@ -49599,7 +49622,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
@@ -51103,6 +51126,9 @@
     },
     {
         "nickname": "flokinet1n2",
+        "exit_address": [
+            "185.100.87.174"
+        ],
         "asn": "AS200651"
     },
     {
@@ -51910,6 +51936,9 @@
     },
     {
         "nickname": "MoksedurRahman",
+        "exit_address": [
+            "103.166.187.253"
+        ],
         "asn": "AS137967"
     },
     {
