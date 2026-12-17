@@ -11055,10 +11055,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "AirportWifi",
-        "asn": "AS57043"
-    },
-    {
         "nickname": "torpi",
         "asn": "AS7922"
     },
@@ -24803,6 +24799,9 @@
     },
     {
         "nickname": "staywokewokestay",
+        "exit_address": [
+            "149.202.79.101"
+        ],
         "asn": "AS16276"
     },
     {
@@ -30045,6 +30044,10 @@
     {
         "nickname": "eyeBrRrea7",
         "asn": "AS34779"
+    },
+    {
+        "nickname": "NebulaNode",
+        "asn": "AS7018"
     },
     {
         "nickname": "psomip04",
