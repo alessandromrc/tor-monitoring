@@ -1925,6 +1925,10 @@
         "asn": "AS24940"
     },
     {
+        "nickname": "FastnerRelay4",
+        "asn": "AS208744"
+    },
+    {
         "nickname": "2mpe",
         "exit_address": [
             "198.98.51.249"
@@ -6234,6 +6238,10 @@
         "asn": "AS15614"
     },
     {
+        "nickname": "quietbirch",
+        "asn": "AS399629"
+    },
+    {
         "nickname": "NTH302R3",
         "asn": "AS8283"
     },
@@ -7322,6 +7330,10 @@
     {
         "nickname": "firewind",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "quietelm",
+        "asn": "AS20473"
     },
     {
         "nickname": "yelawolf",
@@ -10901,6 +10913,10 @@
     {
         "nickname": "cosmincoco",
         "asn": "AS8708"
+    },
+    {
+        "nickname": "quietalder",
+        "asn": "AS399629"
     },
     {
         "nickname": "Quintex376",
@@ -22804,6 +22820,10 @@
         "asn": "AS12876"
     },
     {
+        "nickname": "StarDreamOTP",
+        "asn": "AS215659"
+    },
+    {
         "nickname": "Onyx",
         "asn": "AS1103"
     },
@@ -33065,6 +33085,9 @@
     },
     {
         "nickname": "forest20",
+        "exit_address": [
+            "151.242.30.113"
+        ],
         "asn": "AS214209"
     },
     {
@@ -41268,6 +41291,9 @@
     },
     {
         "nickname": "forest01",
+        "exit_address": [
+            "94.156.152.8"
+        ],
         "asn": "AS214209"
     },
     {
@@ -41404,6 +41430,10 @@
     {
         "nickname": "curlyj",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "quietlarch",
+        "asn": "AS399629"
     },
     {
         "nickname": "ElstonGunn",
@@ -46546,6 +46576,10 @@
         "asn": "AS12578"
     },
     {
+        "nickname": "quiethazel",
+        "asn": "AS20473"
+    },
+    {
         "nickname": "Quintex181",
         "exit_address": [
             "204.8.96.170"
@@ -48086,10 +48120,6 @@
     {
         "nickname": "prsv",
         "asn": "AS41075"
-    },
-    {
-        "nickname": "waveguide01",
-        "asn": "AS24940"
     },
     {
         "nickname": "MinchiTorNode",
