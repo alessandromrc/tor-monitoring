@@ -3235,6 +3235,10 @@
         "asn": "AS53667"
     },
     {
+        "nickname": "eclipse32",
+        "asn": "AS214481"
+    },
+    {
         "nickname": "RCM21346",
         "asn": "AS9009"
     },
@@ -25100,6 +25104,9 @@
     },
     {
         "nickname": "StarDreamMST2",
+        "exit_address": [
+            "150.40.117.153"
+        ],
         "asn": "AS215659"
     },
     {
@@ -40605,10 +40612,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "JohnFilch123",
-        "asn": "AS34689"
-    },
-    {
         "nickname": "theTorDoor",
         "asn": "AS11878"
     },
@@ -43519,6 +43522,9 @@
     },
     {
         "nickname": "StarDreamOTP",
+        "exit_address": [
+            "93.113.25.6"
+        ],
         "asn": "AS215659"
     },
     {
@@ -48646,9 +48652,6 @@
     },
     {
         "nickname": "Europa",
-        "exit_address": [
-            "2.56.119.122"
-        ],
         "asn": "AS203273"
     },
     {
