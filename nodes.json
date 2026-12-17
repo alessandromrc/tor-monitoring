@@ -3816,10 +3816,6 @@
         "asn": "AS206804"
     },
     {
-        "nickname": "tormetormetoryou",
-        "asn": "AS5089"
-    },
-    {
         "nickname": "UnredactedDrake",
         "exit_address": [
             "23.191.200.6"
@@ -6665,6 +6661,9 @@
     },
     {
         "nickname": "exit02",
+        "exit_address": [
+            "78.17.72.53"
+        ],
         "asn": "AS211019"
     },
     {
@@ -12202,6 +12201,10 @@
         "asn": "AS215248"
     },
     {
+        "nickname": "vodafone",
+        "asn": "AS30722"
+    },
+    {
         "nickname": "RCM21320",
         "asn": "AS9009"
     },
@@ -13013,6 +13016,10 @@
     {
         "nickname": "pharrellwilliams",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "arctor",
+        "asn": "AS63949"
     },
     {
         "nickname": "tor107163200115",
@@ -23579,6 +23586,10 @@
         "asn": "AS24940"
     },
     {
+        "nickname": "EpTicKura",
+        "asn": "AS43969"
+    },
+    {
         "nickname": "Killix",
         "asn": "AS20860"
     },
@@ -33239,10 +33250,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "BinoSrv6",
-        "asn": "AS214677"
-    },
-    {
         "nickname": "lunar8",
         "exit_address": [
             "203.55.81.1"
@@ -35985,6 +35992,9 @@
     },
     {
         "nickname": "exit01",
+        "exit_address": [
+            "193.26.115.229"
+        ],
         "asn": "AS210558"
     },
     {
@@ -39836,6 +39846,10 @@
         "asn": "AS924"
     },
     {
+        "nickname": "LVM",
+        "asn": "AS42532"
+    },
+    {
         "nickname": "awl7U34xB5qCz8",
         "asn": "AS49889"
     },
@@ -43392,6 +43406,10 @@
     {
         "nickname": "DemonsysSEA",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "vodafone2",
+        "asn": "AS30722"
     },
     {
         "nickname": "NTH56R6",
