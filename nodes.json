@@ -2013,10 +2013,6 @@
         "asn": "AS216416"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS3320"
-    },
-    {
         "nickname": "DFRI123",
         "exit_address": [
             "171.25.193.80"
@@ -25092,6 +25088,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "StarDreamMST2",
+        "asn": "AS215659"
+    },
+    {
         "nickname": "GTAViceCity",
         "exit_address": [
             "77.48.28.193"
@@ -43498,6 +43498,10 @@
     {
         "nickname": "fkomarek",
         "asn": "AS204666"
+    },
+    {
+        "nickname": "StarDreamOTP",
+        "asn": "AS215659"
     },
     {
         "nickname": "Peabody",
