@@ -30665,6 +30665,9 @@
     },
     {
         "nickname": "PremiumTorExit",
+        "exit_address": [
+            "185.100.87.136"
+        ],
         "asn": "AS200651"
     },
     {
@@ -36245,6 +36248,10 @@
     {
         "nickname": "movi2",
         "asn": "AS12479"
+    },
+    {
+        "nickname": "chippygabe",
+        "asn": "AS20845"
     },
     {
         "nickname": "wondagurl",
@@ -47591,6 +47598,9 @@
     },
     {
         "nickname": "Coke",
+        "exit_address": [
+            "185.100.86.140"
+        ],
         "asn": "AS200651"
     },
     {
@@ -51444,10 +51454,6 @@
             "192.42.116.93"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "LangesRelay",
-        "asn": "AS31898"
     },
     {
         "nickname": "SupportSeaWatch",
