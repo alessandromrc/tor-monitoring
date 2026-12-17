@@ -7834,7 +7834,7 @@
     },
     {
         "nickname": "BCN",
-        "asn": "AS40676"
+        "asn": "AS16276"
     },
     {
         "nickname": "Quetzalcoatl",
@@ -10301,7 +10301,7 @@
     },
     {
         "nickname": "BCN",
-        "asn": "AS40676"
+        "asn": "AS16276"
     },
     {
         "nickname": "stubbornoxenoracle",
@@ -12534,7 +12534,7 @@
     },
     {
         "nickname": "BCN",
-        "asn": "AS40676"
+        "asn": "AS16276"
     },
     {
         "nickname": "goldenagelegends",
@@ -17920,7 +17920,7 @@
     },
     {
         "nickname": "BCN",
-        "asn": "AS40676"
+        "asn": "AS16276"
     },
     {
         "nickname": "eo182",
@@ -21897,6 +21897,10 @@
     {
         "nickname": "AllenInfoSec",
         "asn": "AS9416"
+    },
+    {
+        "nickname": "ZECESrelay02",
+        "asn": "AS206788"
     },
     {
         "nickname": "octavsly",
@@ -29355,10 +29359,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "HappyToServeYou06",
-        "asn": "AS36352"
-    },
-    {
         "nickname": "torRelay271",
         "asn": "AS31898"
     },
@@ -35066,6 +35066,10 @@
         "asn": "AS214094"
     },
     {
+        "nickname": "Yggdrasil",
+        "asn": "AS12322"
+    },
+    {
         "nickname": "Unnamed",
         "asn": "AS5483"
     },
@@ -37366,6 +37370,9 @@
     },
     {
         "nickname": "mrsmith",
+        "exit_address": [
+            "102.68.99.63"
+        ],
         "asn": "AS329184"
     },
     {
@@ -49491,7 +49498,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
@@ -51327,10 +51334,6 @@
     {
         "nickname": "CONNECT",
         "asn": "AS215311"
-    },
-    {
-        "nickname": "MintOptimum",
-        "asn": "AS6128"
     },
     {
         "nickname": "tor01",
