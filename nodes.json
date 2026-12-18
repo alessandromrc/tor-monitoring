@@ -5857,10 +5857,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "HappyToServeYou03",
-        "asn": "AS36352"
-    },
-    {
         "nickname": "Mixmaster",
         "asn": "AS211619"
     },
@@ -13274,10 +13270,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "RCM21337",
-        "asn": "AS9009"
-    },
-    {
         "nickname": "wuwei",
         "asn": "AS13030"
     },
@@ -13880,6 +13872,10 @@
     {
         "nickname": "poussin",
         "asn": "AS197648"
+    },
+    {
+        "nickname": "omsk67",
+        "asn": "AS218938"
     },
     {
         "nickname": "Rotpo",
@@ -21610,6 +21606,10 @@
         "asn": "AS3320"
     },
     {
+        "nickname": "TorNodeBT",
+        "asn": "AS8339"
+    },
+    {
         "nickname": "mullbinde5",
         "asn": "AS24940"
     },
@@ -26651,6 +26651,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.135",
             "198.167.206.205"
         ],
         "asn": "AS39287"
