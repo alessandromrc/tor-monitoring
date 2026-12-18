@@ -7630,10 +7630,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "RCM21361",
-        "asn": "AS9009"
-    },
-    {
         "nickname": "Pizzahut",
         "asn": "AS3223"
     },
@@ -15070,6 +15066,10 @@
     {
         "nickname": "INDSTBeta",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS48574"
     },
     {
         "nickname": "jkimnot1",
@@ -34335,10 +34335,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "1016",
-        "asn": "AS6805"
-    },
-    {
         "nickname": "ForPrivacyNET",
         "exit_address": [
             "185.220.101.49"
@@ -44467,6 +44463,10 @@
     {
         "nickname": "as215248tor5d",
         "asn": "AS215248"
+    },
+    {
+        "nickname": "Quetzalcoatl",
+        "asn": "AS36352"
     },
     {
         "nickname": "MoreMiningXMR",
