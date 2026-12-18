@@ -2620,6 +2620,9 @@
     },
     {
         "nickname": "Secondsight",
+        "exit_address": [
+            "23.167.20.233"
+        ],
         "asn": "AS403102"
     },
     {
@@ -6569,10 +6572,6 @@
     {
         "nickname": "prsv",
         "asn": "AS207992"
-    },
-    {
-        "nickname": "tspxrc1",
-        "asn": "AS9009"
     },
     {
         "nickname": "Quetzalcoatl",
@@ -10663,6 +10662,9 @@
     },
     {
         "nickname": "flokinet1n10",
+        "exit_address": [
+            "185.100.87.42"
+        ],
         "asn": "AS200651"
     },
     {
@@ -13737,6 +13739,9 @@
     },
     {
         "nickname": "flokinet1n12",
+        "exit_address": [
+            "185.100.87.42"
+        ],
         "asn": "AS200651"
     },
     {
@@ -18933,6 +18938,10 @@
         "asn": "AS214366"
     },
     {
+        "nickname": "relayzt01",
+        "asn": "AS6871"
+    },
+    {
         "nickname": "CanisFamiliaris",
         "asn": "AS16276"
     },
@@ -19524,6 +19533,9 @@
     },
     {
         "nickname": "flokinet1n5",
+        "exit_address": [
+            "185.100.87.174"
+        ],
         "asn": "AS200651"
     },
     {
@@ -20088,6 +20100,9 @@
     },
     {
         "nickname": "flokinet1n13",
+        "exit_address": [
+            "185.100.87.42"
+        ],
         "asn": "AS200651"
     },
     {
@@ -26633,7 +26648,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.178"
+            "198.167.206.178",
+            "198.167.206.205"
         ],
         "asn": "AS39287"
     },
@@ -31344,6 +31360,9 @@
     },
     {
         "nickname": "flokinet1n4",
+        "exit_address": [
+            "185.100.87.174"
+        ],
         "asn": "AS200651"
     },
     {
@@ -32999,10 +33018,6 @@
     {
         "nickname": "bert",
         "asn": "AS1299"
-    },
-    {
-        "nickname": "keepingfaith",
-        "asn": "AS44925"
     },
     {
         "nickname": "Quetzalcoatl",
@@ -37784,10 +37799,6 @@
         "asn": "AS401332"
     },
     {
-        "nickname": "PLUH",
-        "asn": "AS211507"
-    },
-    {
         "nickname": "Quintex127",
         "exit_address": [
             "204.8.96.80"
@@ -38207,6 +38218,9 @@
     },
     {
         "nickname": "flokinet1n15",
+        "exit_address": [
+            "185.100.87.42"
+        ],
         "asn": "AS200651"
     },
     {
@@ -40771,10 +40785,6 @@
         "asn": "AS136258"
     },
     {
-        "nickname": "equwal",
-        "asn": "AS394738"
-    },
-    {
         "nickname": "treach",
         "asn": "AS36849"
     },
@@ -43084,6 +43094,9 @@
     },
     {
         "nickname": "flokinet1n9",
+        "exit_address": [
+            "185.100.87.42"
+        ],
         "asn": "AS200651"
     },
     {
@@ -44815,6 +44828,9 @@
     },
     {
         "nickname": "flokinet1",
+        "exit_address": [
+            "185.100.87.174"
+        ],
         "asn": "AS200651"
     },
     {
@@ -47426,6 +47442,9 @@
     },
     {
         "nickname": "flokinet1n11",
+        "exit_address": [
+            "185.100.87.42"
+        ],
         "asn": "AS200651"
     },
     {
