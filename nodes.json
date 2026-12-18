@@ -9620,6 +9620,9 @@
     },
     {
         "nickname": "DediZone",
+        "exit_address": [
+            "167.17.32.148"
+        ],
         "asn": "AS211019"
     },
     {
@@ -21022,6 +21025,10 @@
         "asn": "AS63949"
     },
     {
+        "nickname": "Computer0111",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "DFRI23",
         "exit_address": [
             "171.25.193.25"
@@ -21209,10 +21216,6 @@
     {
         "nickname": "goldsworthy",
         "asn": "AS328364"
-    },
-    {
-        "nickname": "ChicagoExit5725",
-        "asn": "AS11847"
     },
     {
         "nickname": "Quintex198",
@@ -43659,9 +43662,6 @@
     },
     {
         "nickname": "StarDreamOTP",
-        "exit_address": [
-            "93.113.25.6"
-        ],
         "asn": "AS215659"
     },
     {
@@ -45094,7 +45094,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
