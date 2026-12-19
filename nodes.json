@@ -546,6 +546,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "GuardRelayttASPZ",
+        "asn": "AS31898"
+    },
+    {
         "nickname": "NTH21R4",
         "exit_address": [
             "192.42.116.21"
@@ -12222,10 +12226,6 @@
         "asn": "AS30722"
     },
     {
-        "nickname": "RCM21320",
-        "asn": "AS9009"
-    },
-    {
         "nickname": "foolio",
         "asn": "AS36849"
     },
@@ -13364,10 +13364,6 @@
             "23.128.248.172"
         ],
         "asn": "AS400226"
-    },
-    {
-        "nickname": "RCM21371",
-        "asn": "AS9009"
     },
     {
         "nickname": "TriplebitExitMO26B",
@@ -16641,10 +16637,6 @@
     {
         "nickname": "WeejtwhUaehdj",
         "asn": "AS1136"
-    },
-    {
-        "nickname": "HacklabMondovi003",
-        "asn": "AS13113"
     },
     {
         "nickname": "fuchs2",
@@ -35899,6 +35891,10 @@
         "asn": "AS399804"
     },
     {
+        "nickname": "EmeraldParkCircuit",
+        "asn": "AS6830"
+    },
+    {
         "nickname": "wishbone",
         "asn": "AS36849"
     },
@@ -41482,6 +41478,10 @@
             "95.211.130.240"
         ],
         "asn": "AS60781"
+    },
+    {
+        "nickname": "forest19",
+        "asn": "AS26383"
     },
     {
         "nickname": "ChickenNuggets",
@@ -47680,10 +47680,6 @@
             "204.8.96.158"
         ],
         "asn": "AS62744"
-    },
-    {
-        "nickname": "RCM21347",
-        "asn": "AS9009"
     },
     {
         "nickname": "securethenet",
