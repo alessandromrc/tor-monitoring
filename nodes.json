@@ -9480,6 +9480,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "Computer0111",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "UnredactedGalizia",
         "exit_address": [
             "23.191.200.97"
@@ -26243,7 +26247,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.135"
+            "198.167.206.135",
+            "198.167.206.208"
         ],
         "asn": "AS39287"
     },
@@ -28391,6 +28396,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "labExit",
+        "asn": "AS53667"
+    },
+    {
         "nickname": "bauruine",
         "exit_address": [
             "185.243.218.232"
@@ -29788,6 +29797,9 @@
     },
     {
         "nickname": "NeelTorExit7B",
+        "exit_address": [
+            "147.90.234.117"
+        ],
         "asn": "AS27284"
     },
     {
@@ -36744,6 +36756,10 @@
         "asn": "AS63023"
     },
     {
+        "nickname": "labL2",
+        "asn": "AS53667"
+    },
+    {
         "nickname": "hollowhurricane",
         "asn": "AS44925"
     },
@@ -40162,6 +40178,9 @@
     },
     {
         "nickname": "NeelTorExit8A",
+        "exit_address": [
+            "147.90.234.118"
+        ],
         "asn": "AS27284"
     },
     {
