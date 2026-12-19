@@ -6775,6 +6775,10 @@
         "asn": "AS328364"
     },
     {
+        "nickname": "BigTuna",
+        "asn": "AS3842"
+    },
+    {
         "nickname": "Relay04MaskAD",
         "asn": "AS199950"
     },
@@ -27088,9 +27092,6 @@
     },
     {
         "nickname": "ARFExit2",
-        "exit_address": [
-            "76.191.162.104"
-        ],
         "asn": "AS46375"
     },
     {
@@ -49550,10 +49551,6 @@
             "192.42.116.106"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "LightSteelBlue",
-        "asn": "AS3320"
     },
     {
         "nickname": "tesseract01",
