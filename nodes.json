@@ -23629,6 +23629,10 @@
         "asn": "AS51852"
     },
     {
+        "nickname": "leaf3c8ebc5a",
+        "asn": "AS216063"
+    },
+    {
         "nickname": "NTH95R3",
         "exit_address": [
             "192.42.116.95"
@@ -26221,8 +26225,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.135",
-            "198.167.206.205"
+            "198.167.206.135"
         ],
         "asn": "AS39287"
     },
@@ -51213,10 +51216,6 @@
             "147.90.234.63"
         ],
         "asn": "AS27284"
-    },
-    {
-        "nickname": "RCM21359",
-        "asn": "AS9009"
     },
     {
         "nickname": "theTorDoor",
