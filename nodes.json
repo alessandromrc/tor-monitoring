@@ -18279,10 +18279,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Playstar01",
-        "asn": "AS199950"
-    },
-    {
         "nickname": "NOS",
         "asn": "AS34927"
     },
@@ -28932,6 +28928,10 @@
         "asn": "AS24971"
     },
     {
+        "nickname": "AlliumAdPortum",
+        "asn": "AS7922"
+    },
+    {
         "nickname": "NTH103R1",
         "asn": "AS215125"
     },
@@ -39410,10 +39410,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS212477"
-    },
-    {
         "nickname": "ryanlewis",
         "asn": "AS36849"
     },
@@ -43323,10 +43319,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "HappyToServeYou04",
-        "asn": "AS36352"
-    },
-    {
         "nickname": "bluecool6899",
         "asn": "AS215381"
     },
@@ -43612,9 +43604,6 @@
     },
     {
         "nickname": "ProjectPrivacyX1",
-        "exit_address": [
-            "67.219.109.141"
-        ],
         "asn": "AS20473"
     },
     {
@@ -44459,6 +44448,10 @@
     {
         "nickname": "CyrrrtRelay",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "GuardRelayVPS6383",
+        "asn": "AS16276"
     },
     {
         "nickname": "LastDragonRelay",
