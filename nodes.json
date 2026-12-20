@@ -13417,10 +13417,6 @@
         "asn": "AS34224"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS138754"
-    },
-    {
         "nickname": "NTH58R5",
         "exit_address": [
             "192.42.116.58"
@@ -18592,10 +18588,6 @@
         "asn": "AS24940"
     },
     {
-        "nickname": "depravedpacifier",
-        "asn": "AS3215"
-    },
-    {
         "nickname": "Unnamed",
         "asn": "AS51167"
     },
@@ -20156,10 +20148,6 @@
     {
         "nickname": "yungla",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "pbranenettorrelay",
-        "asn": "AS63949"
     },
     {
         "nickname": "NTH51R1",
@@ -22023,6 +22011,9 @@
     },
     {
         "nickname": "level9000",
+        "exit_address": [
+            "194.53.137.156"
+        ],
         "asn": "AS9009"
     },
     {
@@ -26200,7 +26191,6 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.135",
             "198.167.206.208"
         ],
         "asn": "AS39287"
@@ -42688,10 +42678,6 @@
         "asn": "AS136052"
     },
     {
-        "nickname": "JohnsonCityTN",
-        "asn": "AS22987"
-    },
-    {
         "nickname": "UnredactedMarkopls",
         "exit_address": [
             "23.191.200.70"
@@ -51815,10 +51801,6 @@
     {
         "nickname": "KeyInWater",
         "asn": "AS24940"
-    },
-    {
-        "nickname": "hootu",
-        "asn": "AS57043"
     },
     {
         "nickname": "Mikoshi3",
