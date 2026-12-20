@@ -1074,6 +1074,10 @@
         "asn": "AS206996"
     },
     {
+        "nickname": "PcServerServices",
+        "asn": "AS36947"
+    },
+    {
         "nickname": "torgwthem",
         "asn": "AS8412"
     },
@@ -9437,10 +9441,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "lodrich",
-        "asn": "AS13030"
-    },
-    {
         "nickname": "torexitams02a",
         "exit_address": [
             "45.66.35.22"
@@ -15096,6 +15096,10 @@
     {
         "nickname": "HellGuard",
         "asn": "AS3209"
+    },
+    {
+        "nickname": "FooBar",
+        "asn": "AS24940"
     },
     {
         "nickname": "eclipse",
@@ -22740,6 +22744,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "Kerberos",
+        "asn": "AS13030"
+    },
+    {
         "nickname": "Baobab",
         "asn": "AS200651"
     },
@@ -29430,10 +29438,6 @@
         "asn": "AS62005"
     },
     {
-        "nickname": "TotallyNotABTCMixer",
-        "asn": "AS174"
-    },
-    {
         "nickname": "prsv",
         "asn": "AS16276"
     },
@@ -35713,10 +35717,6 @@
     {
         "nickname": "jolt",
         "asn": "AS40676"
-    },
-    {
-        "nickname": "JohnsonCityTNUSA",
-        "asn": "AS22987"
     },
     {
         "nickname": "Barsik",
