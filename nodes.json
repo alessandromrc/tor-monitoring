@@ -5322,7 +5322,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Planet",
+        "nickname": "NealStephenson",
         "asn": "AS12876"
     },
     {
@@ -10725,6 +10725,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "raktorrelay",
+        "asn": "AS5384"
+    },
+    {
         "nickname": "mikrogravitation1",
         "asn": "AS206236"
     },
@@ -11311,7 +11315,7 @@
         "asn": "AS20860"
     },
     {
-        "nickname": "Planet",
+        "nickname": "WilliamGibson",
         "asn": "AS12876"
     },
     {
@@ -24107,6 +24111,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "energia",
+        "asn": "AS136258"
+    },
+    {
         "nickname": "prsv",
         "exit_address": [
             "147.90.234.214"
@@ -26192,6 +26200,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.157",
             "198.167.206.208"
         ],
         "asn": "AS39287"
@@ -47229,10 +47238,6 @@
             "147.90.235.17"
         ],
         "asn": "AS27284"
-    },
-    {
-        "nickname": "affinezeussv",
-        "asn": "AS6327"
     },
     {
         "nickname": "BeverlyHills",
