@@ -5111,10 +5111,6 @@
         "asn": "AS47610"
     },
     {
-        "nickname": "NevylRelay",
-        "asn": "AS8560"
-    },
-    {
         "nickname": "dalex",
         "asn": "AS36849"
     },
@@ -45670,6 +45666,9 @@
     },
     {
         "nickname": "TorExitRelay",
+        "exit_address": [
+            "216.203.20.50"
+        ],
         "asn": "AS399629"
     },
     {
@@ -48891,7 +48890,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
