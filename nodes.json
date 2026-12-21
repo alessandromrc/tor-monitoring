@@ -7684,7 +7684,7 @@
         "asn": "AS47583"
     },
     {
-        "nickname": "BCN",
+        "nickname": "MAD",
         "asn": "AS16276"
     },
     {
@@ -10158,7 +10158,7 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "BCN",
+        "nickname": "MAD",
         "asn": "AS16276"
     },
     {
@@ -12326,7 +12326,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "BCN",
+        "nickname": "MAD",
         "asn": "AS16276"
     },
     {
@@ -13003,6 +13003,10 @@
             "204.8.96.73"
         ],
         "asn": "AS62744"
+    },
+    {
+        "nickname": "CryRelay",
+        "asn": "AS62005"
     },
     {
         "nickname": "DFRI76",
@@ -17653,7 +17657,7 @@
         "asn": "AS24940"
     },
     {
-        "nickname": "BCN",
+        "nickname": "MAD",
         "asn": "AS16276"
     },
     {
@@ -22678,7 +22682,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor4",
+        "nickname": "as214958tor5",
         "asn": "AS8283"
     },
     {
@@ -26301,10 +26305,6 @@
     {
         "nickname": "Unnamed",
         "asn": "AS16019"
-    },
-    {
-        "nickname": "RCM21345",
-        "asn": "AS9009"
     },
     {
         "nickname": "marcusn03",
@@ -34591,6 +34591,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "CryRelay",
+        "asn": "AS215311"
+    },
+    {
         "nickname": "opencommunity",
         "asn": "AS36352"
     },
@@ -37266,6 +37270,10 @@
     {
         "nickname": "FreeUkraine",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "CryRelay",
+        "asn": "AS215311"
     },
     {
         "nickname": "SkyEarthWater38519",
@@ -40010,6 +40018,10 @@
     {
         "nickname": "fuckthefreeworld",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "CryRelay",
+        "asn": "AS62005"
     },
     {
         "nickname": "relayon1130",
