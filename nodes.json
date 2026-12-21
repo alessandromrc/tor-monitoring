@@ -965,10 +965,6 @@
         "asn": "AS20766"
     },
     {
-        "nickname": "RCM21375",
-        "asn": "AS9009"
-    },
-    {
         "nickname": "ecuasterces",
         "asn": "AS8560"
     },
@@ -9225,6 +9221,10 @@
     {
         "nickname": "theTorDoor",
         "asn": "AS11878"
+    },
+    {
+        "nickname": "MyRNRelay2026",
+        "asn": "AS36352"
     },
     {
         "nickname": "greatwhite4",
@@ -32683,6 +32683,10 @@
         "asn": "AS41075"
     },
     {
+        "nickname": "torSarlRelay",
+        "asn": "AS211507"
+    },
+    {
         "nickname": "eclipse04",
         "asn": "AS8560"
     },
@@ -34876,6 +34880,9 @@
     },
     {
         "nickname": "ReplyAll",
+        "exit_address": [
+            "185.246.188.140"
+        ],
         "asn": "AS200651"
     },
     {
@@ -36786,10 +36793,6 @@
     {
         "nickname": "asprinCannon",
         "asn": "AS40676"
-    },
-    {
-        "nickname": "RoseOfJericho001",
-        "asn": "AS199654"
     },
     {
         "nickname": "theTorDoor",
@@ -40297,6 +40300,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "hk02relay",
+        "asn": "AS135377"
+    },
+    {
         "nickname": "NTH15R1",
         "asn": "AS215125"
     },
@@ -42565,7 +42572,7 @@
         "asn": "AS45102"
     },
     {
-        "nickname": "vagh1ahy",
+        "nickname": "vagh1ahy1",
         "asn": "AS16652"
     },
     {
@@ -48883,7 +48890,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
