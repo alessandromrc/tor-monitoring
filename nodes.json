@@ -7127,6 +7127,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "RandomHelperRelay",
+        "asn": "AS33363"
+    },
+    {
         "nickname": "NTH15R3",
         "exit_address": [
             "192.42.116.15"
@@ -7804,10 +7808,6 @@
             "31.40.204.151"
         ],
         "asn": "AS44382"
-    },
-    {
-        "nickname": "auth2",
-        "asn": "AS62744"
     },
     {
         "nickname": "INSRelay16at5443",
@@ -24101,10 +24101,6 @@
         "asn": "AS200019"
     },
     {
-        "nickname": "auth3",
-        "asn": "AS62744"
-    },
-    {
         "nickname": "snailnode",
         "asn": "AS35179"
     },
@@ -26168,6 +26164,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.141",
             "198.167.206.157"
         ],
         "asn": "AS39287"
