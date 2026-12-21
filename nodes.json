@@ -9050,10 +9050,6 @@
         "asn": "AS40237"
     },
     {
-        "nickname": "JacmiRelay",
-        "asn": "AS5617"
-    },
-    {
         "nickname": "NTH51R7",
         "exit_address": [
             "192.42.116.51"
@@ -26176,8 +26172,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.157",
-            "198.167.206.208"
+            "198.167.206.157"
         ],
         "asn": "AS39287"
     },
