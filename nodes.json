@@ -146,10 +146,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "RCM21355",
-        "asn": "AS9009"
-    },
-    {
         "nickname": "4158mJungfrau",
         "asn": "AS29222"
     },
@@ -12212,10 +12208,6 @@
     {
         "nickname": "NTH136R1",
         "asn": "AS215125"
-    },
-    {
-        "nickname": "BounceRelay",
-        "asn": "AS4764"
     },
     {
         "nickname": "ForestIsland",
@@ -29527,9 +29519,6 @@
     },
     {
         "nickname": "eden",
-        "exit_address": [
-            "194.55.167.14"
-        ],
         "asn": "AS197648"
     },
     {
@@ -30012,6 +30001,10 @@
     {
         "nickname": "Monero",
         "asn": "AS52048"
+    },
+    {
+        "nickname": "NetSurvRelay",
+        "asn": "AS211507"
     },
     {
         "nickname": "torexitams16",
@@ -45670,6 +45663,10 @@
             "23.191.200.91"
         ],
         "asn": "AS401401"
+    },
+    {
+        "nickname": "TorExitRelay",
+        "asn": "AS399629"
     },
     {
         "nickname": "daemonized",
