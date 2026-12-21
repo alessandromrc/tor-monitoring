@@ -2089,10 +2089,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "Bogfish",
-        "asn": "AS63473"
-    },
-    {
         "nickname": "Relay444aaaf5",
         "asn": "AS24940"
     },
@@ -30914,9 +30910,6 @@
     },
     {
         "nickname": "FreewanderExit01",
-        "exit_address": [
-            "140.233.190.47"
-        ],
         "asn": "AS214209"
     },
     {
@@ -37099,6 +37092,10 @@
         "asn": "AS1835"
     },
     {
+        "nickname": "torreon",
+        "asn": "AS20473"
+    },
+    {
         "nickname": "relayon0165",
         "exit_address": [
             "185.220.101.165"
@@ -38429,6 +38426,9 @@
     },
     {
         "nickname": "Bacon8ter",
+        "exit_address": [
+            "217.156.49.33"
+        ],
         "asn": "AS9009"
     },
     {
@@ -46351,10 +46351,6 @@
             "204.8.96.182"
         ],
         "asn": "AS62744"
-    },
-    {
-        "nickname": "MyTorGuardRelay",
-        "asn": "AS8280"
     },
     {
         "nickname": "terNOicebeer16",
