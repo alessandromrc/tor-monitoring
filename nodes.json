@@ -4240,10 +4240,6 @@
         "asn": "AS7018"
     },
     {
-        "nickname": "RCM21333",
-        "asn": "AS9009"
-    },
-    {
         "nickname": "tyga",
         "asn": "AS36849"
     },
@@ -15556,6 +15552,10 @@
         "asn": "AS197540"
     },
     {
+        "nickname": "110",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "blackmoon",
         "asn": "AS36849"
     },
@@ -23361,6 +23361,9 @@
     },
     {
         "nickname": "baronCV3",
+        "exit_address": [
+            "212.38.189.186"
+        ],
         "asn": "AS20860"
     },
     {
@@ -31843,10 +31846,6 @@
     {
         "nickname": "atomcats1",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "forester",
-        "asn": "AS205090"
     },
     {
         "nickname": "theTorDoor",
