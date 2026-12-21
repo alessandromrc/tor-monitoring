@@ -29499,6 +29499,9 @@
     },
     {
         "nickname": "eden",
+        "exit_address": [
+            "194.55.167.14"
+        ],
         "asn": "AS197648"
     },
     {
@@ -32786,10 +32789,6 @@
     {
         "nickname": "auth1",
         "asn": "AS62744"
-    },
-    {
-        "nickname": "FreenasJailusezfs",
-        "asn": "AS215703"
     },
     {
         "nickname": "DFRI88",
@@ -44467,6 +44466,9 @@
     },
     {
         "nickname": "GuardRelayVPS6383",
+        "exit_address": [
+            "167.114.144.76"
+        ],
         "asn": "AS16276"
     },
     {
@@ -46320,10 +46322,6 @@
         "asn": "AS52048"
     },
     {
-        "nickname": "VaginaDick",
-        "asn": "AS56655"
-    },
-    {
         "nickname": "DFRI96",
         "exit_address": [
             "171.25.193.81"
@@ -46431,6 +46429,10 @@
             "91.208.75.156"
         ],
         "asn": "AS6718"
+    },
+    {
+        "nickname": "MyT",
+        "asn": "AS63949"
     },
     {
         "nickname": "Quintex281",
@@ -50984,9 +50986,6 @@
     },
     {
         "nickname": "ProbablyVPNcomE01",
-        "exit_address": [
-            "5.255.118.36"
-        ],
         "asn": "AS60404"
     },
     {
