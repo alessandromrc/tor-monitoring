@@ -12364,10 +12364,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "krommydas",
-        "asn": "AS5408"
-    },
-    {
         "nickname": "kowallah",
         "asn": "AS53667"
     },
@@ -20788,10 +20784,6 @@
         "asn": "AS214790"
     },
     {
-        "nickname": "ExwMiaTigriMesaMou",
-        "asn": "AS5408"
-    },
-    {
         "nickname": "TORnadoTime",
         "asn": "AS197540"
     },
@@ -23226,6 +23218,10 @@
             "212.38.189.186"
         ],
         "asn": "AS20860"
+    },
+    {
+        "nickname": "askaTORde02",
+        "asn": "AS212508"
     },
     {
         "nickname": "MIL",
@@ -27125,7 +27121,7 @@
     },
     {
         "nickname": "TwiddlyBits",
-        "asn": "AS8560"
+        "asn": "AS7018"
     },
     {
         "nickname": "Quintex438",
@@ -42405,10 +42401,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "StarDreamWAW",
-        "asn": "AS210558"
-    },
-    {
         "nickname": "kleatus",
         "asn": "AS215381"
     },
@@ -50739,6 +50731,9 @@
     },
     {
         "nickname": "MoksedurRahman",
+        "exit_address": [
+            "103.166.187.253"
+        ],
         "asn": "AS137967"
     },
     {
@@ -50823,6 +50818,10 @@
     {
         "nickname": "tor26",
         "asn": "AS5404"
+    },
+    {
+        "nickname": "Pekko",
+        "asn": "AS39699"
     },
     {
         "nickname": "Aardwolf12",
