@@ -22177,6 +22177,10 @@
         "asn": "AS1267"
     },
     {
+        "nickname": "gtyrhiro",
+        "asn": "AS34689"
+    },
+    {
         "nickname": "chubbrock",
         "asn": "AS36849"
     },
@@ -26786,6 +26790,9 @@
     },
     {
         "nickname": "chimuelo",
+        "exit_address": [
+            "163.172.108.242"
+        ],
         "asn": "AS12876"
     },
     {
@@ -37304,9 +37311,6 @@
     },
     {
         "nickname": "anonymityiscool2",
-        "exit_address": [
-            "205.185.121.164"
-        ],
         "asn": "AS53667"
     },
     {
@@ -38753,6 +38757,10 @@
     {
         "nickname": "idideditheconfig",
         "asn": "AS35244"
+    },
+    {
+        "nickname": "TOR01",
+        "asn": "AS3356"
     },
     {
         "nickname": "regar42",
@@ -44582,6 +44590,10 @@
     {
         "nickname": "flowjob00",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "KittyJetfire",
+        "asn": "AS215355"
     },
     {
         "nickname": "NTH45R3",
