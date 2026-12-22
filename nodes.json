@@ -15377,10 +15377,6 @@
         "asn": "AS1653"
     },
     {
-        "nickname": "CNIT176Relay",
-        "asn": "AS11878"
-    },
-    {
         "nickname": "tubealloys",
         "asn": "AS13030"
     },
@@ -20203,6 +20199,9 @@
     },
     {
         "nickname": "Relay000",
+        "exit_address": [
+            "62.83.54.211"
+        ],
         "asn": "AS197540"
     },
     {
@@ -26784,6 +26783,10 @@
             "109.70.100.6"
         ],
         "asn": "AS208323"
+    },
+    {
+        "nickname": "chimuelo",
+        "asn": "AS12876"
     },
     {
         "nickname": "TriplebitMO1D",
@@ -43396,6 +43399,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "plutoniumknight",
+        "asn": "AS8560"
+    },
+    {
         "nickname": "ididntedithecofnig",
         "asn": "AS24940"
     },
@@ -50577,6 +50584,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "204.44.125.35"
+        ],
         "asn": "AS36352"
     },
     {
@@ -52206,10 +52216,6 @@
     {
         "nickname": "AbsoluteCinema",
         "asn": "AS3215"
-    },
-    {
-        "nickname": "560003101a51",
-        "asn": "AS20473"
     },
     {
         "nickname": "ForPrivacyNET",
