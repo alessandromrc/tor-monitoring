@@ -10680,10 +10680,6 @@
         "asn": "AS8560"
     },
     {
-        "nickname": "sTORMUR3",
-        "asn": "AS44925"
-    },
-    {
         "nickname": "ozuna",
         "asn": "AS36849"
     },
@@ -21341,6 +21337,9 @@
     },
     {
         "nickname": "vanguardblackrock",
+        "exit_address": [
+            "82.47.1.157"
+        ],
         "asn": "AS50049"
     },
     {
@@ -26016,7 +26015,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.141"
+            "198.167.206.141",
+            "198.167.206.183"
         ],
         "asn": "AS39287"
     },
@@ -30180,10 +30180,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "Pve2TorRelay",
-        "asn": "AS9141"
-    },
-    {
         "nickname": "bigbrother23470",
         "asn": "AS12322"
     },
@@ -33450,6 +33446,10 @@
     {
         "nickname": "fuchs5",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "JohnsonAsay",
+        "asn": "AS33588"
     },
     {
         "nickname": "elhaeatlanta",
@@ -40952,9 +40952,6 @@
     },
     {
         "nickname": "fumo",
-        "exit_address": [
-            "203.202.232.160"
-        ],
         "asn": "AS44382"
     },
     {
@@ -48293,10 +48290,6 @@
     {
         "nickname": "Hunp1v",
         "asn": "AS33915"
-    },
-    {
-        "nickname": "guard01",
-        "asn": "AS14061"
     },
     {
         "nickname": "OnionSisterElif",
