@@ -18919,6 +18919,9 @@
     },
     {
         "nickname": "AnonExitAbd",
+        "exit_address": [
+            "135.125.101.129"
+        ],
         "asn": "AS16276"
     },
     {
@@ -29722,6 +29725,10 @@
     {
         "nickname": "0x3d02",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "AgnesTachyon",
+        "asn": "AS3269"
     },
     {
         "nickname": "fieldmob",
@@ -43656,10 +43663,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "TotallyNotABTCMixer",
-        "asn": "AS174"
-    },
-    {
         "nickname": "3hn92a",
         "asn": "AS41079"
     },
@@ -45515,9 +45518,6 @@
     },
     {
         "nickname": "peter24",
-        "exit_address": [
-            "43.132.169.64"
-        ],
         "asn": "AS132203"
     },
     {
@@ -46993,6 +46993,10 @@
             "185.100.86.140"
         ],
         "asn": "AS200651"
+    },
+    {
+        "nickname": "AtlLoadRelay",
+        "asn": "AS215590"
     },
     {
         "nickname": "NTH20R8",
