@@ -6837,10 +6837,6 @@
         "asn": "AS13030"
     },
     {
-        "nickname": "Karin4713",
-        "asn": "AS3301"
-    },
-    {
         "nickname": "UnredactedDeKort",
         "exit_address": [
             "23.191.200.117"
@@ -10292,10 +10288,6 @@
         "asn": "AS8560"
     },
     {
-        "nickname": "Kalleponken4713",
-        "asn": "AS3301"
-    },
-    {
         "nickname": "relayon1138",
         "asn": "AS60729"
     },
@@ -10678,6 +10670,10 @@
     {
         "nickname": "muffintop",
         "asn": "AS8560"
+    },
+    {
+        "nickname": "sTORMUR3",
+        "asn": "AS44925"
     },
     {
         "nickname": "ozuna",
@@ -12242,10 +12238,6 @@
             "104.244.75.140"
         ],
         "asn": "AS53667"
-    },
-    {
-        "nickname": "HanseTor",
-        "asn": "AS3320"
     },
     {
         "nickname": "TriplebitExitMO13C",
@@ -31073,10 +31065,6 @@
         "asn": "AS45731"
     },
     {
-        "nickname": "Markus",
-        "asn": "AS3301"
-    },
-    {
         "nickname": "coconutty",
         "asn": "AS204957"
     },
@@ -31129,6 +31117,10 @@
     {
         "nickname": "wilton",
         "asn": "AS7922"
+    },
+    {
+        "nickname": "JohnsonAsay",
+        "asn": "AS33588"
     },
     {
         "nickname": "F3Netze",
@@ -41205,6 +41197,9 @@
     },
     {
         "nickname": "poppers",
+        "exit_address": [
+            "113.20.28.236"
+        ],
         "asn": "AS45731"
     },
     {
