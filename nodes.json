@@ -4039,10 +4039,6 @@
         "asn": "AS812"
     },
     {
-        "nickname": "opencommunity",
-        "asn": "AS36352"
-    },
-    {
         "nickname": "bauruine",
         "asn": "AS213438"
     },
@@ -20203,6 +20199,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "Relay000",
+        "asn": "AS197540"
+    },
+    {
         "nickname": "NTH97R6",
         "exit_address": [
             "192.42.116.97"
@@ -22219,6 +22219,9 @@
     },
     {
         "nickname": "forest63",
+        "exit_address": [
+            "178.83.122.52"
+        ],
         "asn": "AS207847"
     },
     {
@@ -27029,10 +27032,6 @@
         "asn": "AS24940"
     },
     {
-        "nickname": "auth2",
-        "asn": "AS62744"
-    },
-    {
         "nickname": "tigris",
         "asn": "AS19437"
     },
@@ -27299,7 +27298,7 @@
     },
     {
         "nickname": "TwiddlyBits",
-        "asn": "AS7018"
+        "asn": "AS8560"
     },
     {
         "nickname": "Quintex438",
@@ -27916,10 +27915,6 @@
     {
         "nickname": "baguette",
         "asn": "AS21409"
-    },
-    {
-        "nickname": "auth2",
-        "asn": "AS62744"
     },
     {
         "nickname": "leonardo",
@@ -29782,10 +29777,6 @@
     {
         "nickname": "JohnFilch123",
         "asn": "AS45899"
-    },
-    {
-        "nickname": "auth1",
-        "asn": "AS62744"
     },
     {
         "nickname": "BlueLighthouse",
@@ -32777,10 +32768,6 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "auth1",
-        "asn": "AS62744"
     },
     {
         "nickname": "DFRI88",
@@ -41234,10 +41221,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "auth3",
-        "asn": "AS62744"
-    },
-    {
         "nickname": "Casio",
         "asn": "AS33915"
     },
@@ -42995,7 +42978,7 @@
         "asn": "AS215659"
     },
     {
-        "nickname": "4D484D48",
+        "nickname": "YourFuckery0",
         "asn": "AS13030"
     },
     {
@@ -50587,6 +50570,10 @@
     {
         "nickname": "DarkAngelR1",
         "asn": "AS58915"
+    },
+    {
+        "nickname": "Quetzalcoatl",
+        "asn": "AS36352"
     },
     {
         "nickname": "optimumNo1",
