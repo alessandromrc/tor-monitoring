@@ -453,10 +453,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS15557"
-    },
-    {
         "nickname": "forest37",
         "asn": "AS36352"
     },
@@ -9577,10 +9573,6 @@
             "185.220.101.32"
         ],
         "asn": "AS60729"
-    },
-    {
-        "nickname": "iRelay",
-        "asn": "AS50613"
     },
     {
         "nickname": "ieditedtheconfig",
@@ -32611,6 +32603,9 @@
     },
     {
         "nickname": "blitswinterrod",
+        "exit_address": [
+            "180.149.45.204"
+        ],
         "asn": "AS202422"
     },
     {
@@ -49730,6 +49725,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "217.216.113.161"
+        ],
         "asn": "AS141995"
     },
     {
