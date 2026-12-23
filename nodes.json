@@ -7882,6 +7882,10 @@
         "asn": "AS31898"
     },
     {
+        "nickname": "EbpfLabRelay",
+        "asn": "AS43700"
+    },
+    {
         "nickname": "ioooi",
         "asn": "AS20473"
     },
@@ -13394,9 +13398,6 @@
     },
     {
         "nickname": "RunningOnFumes2",
-        "exit_address": [
-            "193.238.152.133"
-        ],
         "asn": "AS21100"
     },
     {
@@ -17439,6 +17440,10 @@
         "asn": "AS29974"
     },
     {
+        "nickname": "SilentSpruce",
+        "asn": "AS3320"
+    },
+    {
         "nickname": "0xdeadbeef",
         "asn": "AS8560"
     },
@@ -20839,9 +20844,6 @@
     },
     {
         "nickname": "KenRelay1",
-        "exit_address": [
-            "85.137.56.182"
-        ],
         "asn": "AS43641"
     },
     {
@@ -45983,9 +45985,6 @@
     },
     {
         "nickname": "Unnamed",
-        "exit_address": [
-            "168.100.8.253"
-        ],
         "asn": "AS399629"
     },
     {
