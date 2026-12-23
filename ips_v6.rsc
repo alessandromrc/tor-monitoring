@@ -1823,7 +1823,6 @@
 /ipv6 firewall address-list add list=tor_ipv6 address=2600:4040:207a:6e02:21b:21ff:fe36:fd2f comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a0e:97c0:3e3:460:1337:b01b:1337:2 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a0b:f4c2:2::48 comment="tor_ipv6/tor-monitoring"
-/ipv6 firewall address-list add list=tor_ipv6 address=2a03:b0c0:2:f0:0:2:37c7:b001 comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2607:5300:201:3100::5b0d comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a0c:16c0:510:dc2::4cab comment="tor_ipv6/tor-monitoring"
 /ipv6 firewall address-list add list=tor_ipv6 address=2a03:4000:a:4e9::1 comment="tor_ipv6/tor-monitoring"
