@@ -11889,6 +11889,10 @@
         "asn": "AS34222"
     },
     {
+        "nickname": "CarterNode",
+        "asn": "AS16276"
+    },
+    {
         "nickname": "hellohoney",
         "asn": "AS212238"
     },
@@ -29086,6 +29090,10 @@
         "asn": "AS2027"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS15435"
+    },
+    {
         "nickname": "DFRI126",
         "exit_address": [
             "171.25.193.131"
@@ -35053,10 +35061,6 @@
         "asn": "AS6730"
     },
     {
-        "nickname": "antisocialdracula",
-        "asn": "AS35348"
-    },
-    {
         "nickname": "babybash",
         "asn": "AS36849"
     },
@@ -37660,9 +37664,6 @@
     },
     {
         "nickname": "Unnamed",
-        "exit_address": [
-            "65.38.121.148"
-        ],
         "asn": "AS399629"
     },
     {
@@ -47723,6 +47724,9 @@
     },
     {
         "nickname": "Europa",
+        "exit_address": [
+            "2.56.119.122"
+        ],
         "asn": "AS203273"
     },
     {
