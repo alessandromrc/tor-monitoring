@@ -3985,10 +3985,6 @@
         "asn": "AS63949"
     },
     {
-        "nickname": "TotallyNotABTCMixer",
-        "asn": "AS174"
-    },
-    {
         "nickname": "NURVrelay",
         "asn": "AS7922"
     },
@@ -13386,6 +13382,10 @@
         "asn": "AS29802"
     },
     {
+        "nickname": "DockurRelay3",
+        "asn": "AS5378"
+    },
+    {
         "nickname": "flokinet1n12",
         "exit_address": [
             "185.100.87.42"
@@ -15331,7 +15331,7 @@
         "asn": "AS198985"
     },
     {
-        "nickname": "DockurMiddleRelay",
+        "nickname": "DockurRelay",
         "asn": "AS5378"
     },
     {
@@ -26031,7 +26031,6 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.141",
             "198.167.206.183"
         ],
         "asn": "AS39287"
@@ -37814,10 +37813,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "AS217795xmatei69",
-        "asn": "AS204464"
-    },
-    {
         "nickname": "samarati",
         "exit_address": [
             "23.129.64.164"
@@ -43473,10 +43468,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "TotallyNotABTCMixer",
-        "asn": "AS174"
-    },
-    {
         "nickname": "Osiris",
         "asn": "AS16276"
     },
@@ -49110,6 +49101,10 @@
     {
         "nickname": "4206mAlphubel",
         "asn": "AS29222"
+    },
+    {
+        "nickname": "DockurRelay2",
+        "asn": "AS5378"
     },
     {
         "nickname": "Quetzalcoatl",
