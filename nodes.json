@@ -13402,6 +13402,9 @@
     },
     {
         "nickname": "RunningOnFumes2",
+        "exit_address": [
+            "193.238.152.133"
+        ],
         "asn": "AS21100"
     },
     {
@@ -21871,6 +21874,9 @@
     },
     {
         "nickname": "level9000",
+        "exit_address": [
+            "194.53.137.156"
+        ],
         "asn": "AS9009"
     },
     {
@@ -36670,9 +36676,6 @@
     },
     {
         "nickname": "mrsmith",
-        "exit_address": [
-            "102.68.99.63"
-        ],
         "asn": "AS329184"
     },
     {
