@@ -18740,10 +18740,6 @@
         "asn": "AS202422"
     },
     {
-        "nickname": "xnodete",
-        "asn": "AS51852"
-    },
-    {
         "nickname": "RCM21342",
         "asn": "AS9009"
     },
@@ -22028,10 +22024,6 @@
             "192.42.116.96"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "Xn0d311",
-        "asn": "AS51852"
     },
     {
         "nickname": "ggoboogie",
@@ -26037,7 +26029,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.183"
+            "198.167.206.183",
+            "198.167.206.212"
         ],
         "asn": "AS39287"
     },
@@ -27166,7 +27159,7 @@
     },
     {
         "nickname": "TwiddlyBits",
-        "asn": "AS8560"
+        "asn": "AS7018"
     },
     {
         "nickname": "Quintex438",
