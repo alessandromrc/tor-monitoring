@@ -3690,10 +3690,6 @@
         "asn": "AS26832"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS399629"
-    },
-    {
         "nickname": "Quintex162",
         "exit_address": [
             "204.8.96.151"
@@ -8710,10 +8706,6 @@
             "192.42.116.43"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "clarkquay",
-        "asn": "AS41075"
     },
     {
         "nickname": "estrade",
@@ -21876,9 +21868,6 @@
     },
     {
         "nickname": "level9000",
-        "exit_address": [
-            "194.53.137.156"
-        ],
         "asn": "AS9009"
     },
     {
@@ -33814,6 +33803,10 @@
             "109.70.100.9"
         ],
         "asn": "AS208323"
+    },
+    {
+        "nickname": "torrocks",
+        "asn": "AS197540"
     },
     {
         "nickname": "theTorDoor",
@@ -48542,7 +48535,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
