@@ -2805,7 +2805,7 @@
     },
     {
         "nickname": "BahnhufPowah4",
-        "asn": "AS8473"
+        "asn": "AS3399"
     },
     {
         "nickname": "Unnamed",
@@ -9088,9 +9088,6 @@
     },
     {
         "nickname": "0001",
-        "exit_address": [
-            "91.92.109.43"
-        ],
         "asn": "AS34224"
     },
     {
@@ -10561,7 +10558,7 @@
     },
     {
         "nickname": "BahnhufPowah",
-        "asn": "AS8473"
+        "asn": "AS3399"
     },
     {
         "nickname": "mevolz2",
@@ -24718,7 +24715,7 @@
     },
     {
         "nickname": "BahnhufPowah2",
-        "asn": "AS8473"
+        "asn": "AS3399"
     },
     {
         "nickname": "MyExperimentalExit",
@@ -31968,7 +31965,7 @@
     },
     {
         "nickname": "BahnhufPowah3",
-        "asn": "AS8473"
+        "asn": "AS3399"
     },
     {
         "nickname": "Valhalla",
@@ -39091,6 +39088,10 @@
         "asn": "AS60729"
     },
     {
+        "nickname": "OakCottage",
+        "asn": "AS3301"
+    },
+    {
         "nickname": "CandleInTheDark",
         "asn": "AS197540"
     },
@@ -43653,6 +43654,10 @@
             "109.70.100.11"
         ],
         "asn": "AS208323"
+    },
+    {
+        "nickname": "NuclearShack",
+        "asn": "AS16276"
     },
     {
         "nickname": "Quetzalcoatl",
