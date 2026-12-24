@@ -14549,10 +14549,6 @@
         "asn": "AS8560"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS11776"
-    },
-    {
         "nickname": "NTH12R8",
         "exit_address": [
             "192.42.116.12"
@@ -19332,6 +19328,9 @@
     },
     {
         "nickname": "trey",
+        "exit_address": [
+            "169.239.183.249"
+        ],
         "asn": "AS329184"
     },
     {
@@ -23067,10 +23066,6 @@
     {
         "nickname": "Turik",
         "asn": "AS24940"
-    },
-    {
-        "nickname": "EpTicKura",
-        "asn": "AS43969"
     },
     {
         "nickname": "Killix",
@@ -39991,7 +39986,7 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "torsarlx9k2",
+        "nickname": "R5LqCK4dZzUDvFLR",
         "asn": "AS211507"
     },
     {
