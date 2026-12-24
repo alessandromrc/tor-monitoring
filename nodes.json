@@ -22275,10 +22275,6 @@
         "asn": "AS33915"
     },
     {
-        "nickname": "1Relay",
-        "asn": "AS210298"
-    },
-    {
         "nickname": "NTH106R8",
         "exit_address": [
             "192.42.116.106"
@@ -22551,7 +22547,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor4",
+        "nickname": "as214958tor5",
         "asn": "AS8283"
     },
     {
@@ -27152,7 +27148,7 @@
     },
     {
         "nickname": "TwiddlyBits",
-        "asn": "AS7018"
+        "asn": "AS8560"
     },
     {
         "nickname": "Quintex438",
@@ -29808,6 +29804,10 @@
             "185.207.107.216"
         ],
         "asn": "AS197540"
+    },
+    {
+        "nickname": "SgRelay1",
+        "asn": "AS20473"
     },
     {
         "nickname": "Monero",
@@ -39989,6 +39989,10 @@
             "185.220.101.52"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "torsarlx9k2",
+        "asn": "AS211507"
     },
     {
         "nickname": "myNiceRelay",
