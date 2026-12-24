@@ -9982,10 +9982,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "tor1",
-        "asn": "AS8560"
-    },
-    {
         "nickname": "theTorDoor",
         "asn": "AS11878"
     },
@@ -30361,6 +30357,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "nuipirelay",
+        "asn": "AS17676"
+    },
+    {
         "nickname": "StopGazaGenocide",
         "asn": "AS1136"
     },
@@ -35551,10 +35551,6 @@
         "asn": "AS12479"
     },
     {
-        "nickname": "chippygabe",
-        "asn": "AS20845"
-    },
-    {
         "nickname": "wondagurl",
         "asn": "AS36849"
     },
@@ -39987,6 +39983,9 @@
     },
     {
         "nickname": "R5LqCK4dZzUDvFLR",
+        "exit_address": [
+            "45.137.69.107"
+        ],
         "asn": "AS211507"
     },
     {
