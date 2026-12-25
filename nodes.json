@@ -6485,10 +6485,6 @@
         "asn": "AS3462"
     },
     {
-        "nickname": "0x255dotdev",
-        "asn": "AS5378"
-    },
-    {
         "nickname": "3655277477490805",
         "exit_address": [
             "185.132.53.46"
@@ -6542,6 +6538,10 @@
     {
         "nickname": "fluffypancakes006nl",
         "asn": "AS199654"
+    },
+    {
+        "nickname": "CryptoNerd",
+        "asn": "AS7018"
     },
     {
         "nickname": "Unnamed",
@@ -22922,6 +22922,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "Quetzalcoatl",
+        "asn": "AS36352"
+    },
+    {
         "nickname": "torexitams20a",
         "exit_address": [
             "45.66.35.40"
@@ -35084,10 +35088,6 @@
             "204.8.96.68"
         ],
         "asn": "AS62744"
-    },
-    {
-        "nickname": "masstordub",
-        "asn": "AS36352"
     },
     {
         "nickname": "iwakura",
@@ -48671,6 +48671,10 @@
     {
         "nickname": "CryptoCactus",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "UnlistedVpsRelay",
+        "asn": "AS59729"
     },
     {
         "nickname": "NeelTorExit5B",
