@@ -1740,6 +1740,10 @@
         "asn": "AS7018"
     },
     {
+        "nickname": "KarsLovesJudaism",
+        "asn": "AS3236"
+    },
+    {
         "nickname": "herbo",
         "asn": "AS36849"
     },
@@ -13568,10 +13572,6 @@
         "asn": "AS206236"
     },
     {
-        "nickname": "die",
-        "asn": "AS42500"
-    },
-    {
         "nickname": "OnionSisterSophia",
         "asn": "AS16276"
     },
@@ -20191,6 +20191,10 @@
         "asn": "AS553"
     },
     {
+        "nickname": "RelayToTheOpenWeb",
+        "asn": "AS58087"
+    },
+    {
         "nickname": "arlisRelay",
         "asn": "AS8560"
     },
@@ -22229,7 +22233,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "as214958tor5",
+        "nickname": "as214958tor4",
         "asn": "AS8283"
     },
     {
@@ -22421,10 +22425,6 @@
     {
         "nickname": "Agorist",
         "asn": "AS52048"
-    },
-    {
-        "nickname": "strait",
-        "asn": "AS16276"
     },
     {
         "nickname": "ForPrivacyNET",
@@ -35396,10 +35396,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "SSDNodesATL",
-        "asn": "AS29802"
-    },
-    {
         "nickname": "Quintex419",
         "exit_address": [
             "204.8.96.109"
@@ -39973,6 +39969,9 @@
     },
     {
         "nickname": "utopia",
+        "exit_address": [
+            "185.112.144.11"
+        ],
         "asn": "AS44925"
     },
     {
@@ -43452,7 +43451,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
