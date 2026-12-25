@@ -4305,10 +4305,6 @@
         "asn": "AS398101"
     },
     {
-        "nickname": "MiPo",
-        "asn": "AS214481"
-    },
-    {
         "nickname": "systm32relay",
         "asn": "AS16276"
     },
@@ -9671,6 +9667,9 @@
     },
     {
         "nickname": "LocoKing",
+        "exit_address": [
+            "176.65.132.212"
+        ],
         "asn": "AS197170"
     },
     {
@@ -10840,6 +10839,10 @@
         "asn": "AS3462"
     },
     {
+        "nickname": "second",
+        "asn": "AS42422"
+    },
+    {
         "nickname": "TriplebitMN7E",
         "asn": "AS401332"
     },
@@ -11591,10 +11594,6 @@
             "185.100.85.24"
         ],
         "asn": "AS200651"
-    },
-    {
-        "nickname": "MiPoTo",
-        "asn": "AS214481"
     },
     {
         "nickname": "65panhead",
@@ -23637,6 +23636,10 @@
         "asn": "AS208323"
     },
     {
+        "nickname": "iamtor",
+        "asn": "AS60404"
+    },
+    {
         "nickname": "Quintex45",
         "exit_address": [
             "204.8.96.68"
@@ -27352,6 +27355,10 @@
     {
         "nickname": "baguette",
         "asn": "AS21409"
+    },
+    {
+        "nickname": "third",
+        "asn": "AS47583"
     },
     {
         "nickname": "leonardo",
@@ -47755,7 +47762,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
