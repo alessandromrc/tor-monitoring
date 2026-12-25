@@ -8612,6 +8612,10 @@
         "asn": "AS5089"
     },
     {
+        "nickname": "KomputeryNaTory",
+        "asn": "AS29314"
+    },
+    {
         "nickname": "DefendRojava",
         "asn": "AS8560"
     },
@@ -17525,10 +17529,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "LatinAIRelay",
-        "asn": "AS24940"
-    },
-    {
         "nickname": "theTorDoor",
         "asn": "AS11878"
     },
@@ -22923,6 +22923,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "107.175.3.57"
+        ],
         "asn": "AS36352"
     },
     {
@@ -25636,6 +25639,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.150",
             "198.167.206.168"
         ],
         "asn": "AS39287"
@@ -37516,9 +37520,6 @@
     },
     {
         "nickname": "Bacon8ter",
-        "exit_address": [
-            "217.156.49.33"
-        ],
         "asn": "AS9009"
     },
     {
@@ -41908,10 +41909,6 @@
         "asn": "AS206788"
     },
     {
-        "nickname": "freedomnode1776",
-        "asn": "AS10796"
-    },
-    {
         "nickname": "OROGOM",
         "asn": "AS8560"
     },
@@ -43443,7 +43440,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
@@ -44247,10 +44244,6 @@
             "192.42.116.67"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "Assange014nl",
-        "asn": "AS62068"
     },
     {
         "nickname": "badc7ded",
