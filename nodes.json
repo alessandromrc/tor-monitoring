@@ -663,7 +663,6 @@
     {
         "nickname": "prsv",
         "exit_address": [
-            "147.90.235.21",
             "23.134.76.164"
         ],
         "asn": "AS27284"
@@ -27263,10 +27262,6 @@
         "asn": "AS60729"
     },
     {
-        "nickname": "sexytiem",
-        "asn": "AS24940"
-    },
-    {
         "nickname": "toradol",
         "asn": "AS11426"
     },
@@ -29939,6 +29934,10 @@
     {
         "nickname": "as215248tor2c",
         "asn": "AS215248"
+    },
+    {
+        "nickname": "default",
+        "asn": "AS58224"
     },
     {
         "nickname": "BostonUCompSci",
@@ -37690,7 +37689,6 @@
     {
         "nickname": "prsv",
         "exit_address": [
-            "147.90.235.21",
             "23.134.76.164"
         ],
         "asn": "AS27284"
@@ -42150,10 +42148,6 @@
             "89.147.110.82"
         ],
         "asn": "AS44925"
-    },
-    {
-        "nickname": "hotpuppiesnearme",
-        "asn": "AS44486"
     },
     {
         "nickname": "sideshowbob",
