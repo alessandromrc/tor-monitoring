@@ -21594,6 +21594,10 @@
         "asn": "AS29222"
     },
     {
+        "nickname": "smrelay",
+        "asn": "AS31898"
+    },
+    {
         "nickname": "payitforward1",
         "asn": "AS24940"
     },
@@ -27607,10 +27611,6 @@
         "asn": "AS400304"
     },
     {
-        "nickname": "rofltor02",
-        "asn": "AS53667"
-    },
-    {
         "nickname": "Quetzalcoatl",
         "exit_address": [
             "69.12.72.56"
@@ -30230,6 +30230,10 @@
     {
         "nickname": "upsuperRelay2",
         "asn": "AS212531"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS15557"
     },
     {
         "nickname": "psomip01",
