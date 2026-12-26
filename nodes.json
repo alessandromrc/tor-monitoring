@@ -1932,6 +1932,9 @@
     },
     {
         "nickname": "Giga5",
+        "exit_address": [
+            "95.133.156.12"
+        ],
         "asn": "AS56655"
     },
     {
@@ -11500,6 +11503,9 @@
     },
     {
         "nickname": "Giga5",
+        "exit_address": [
+            "95.133.156.11"
+        ],
         "asn": "AS56655"
     },
     {
@@ -24071,6 +24077,9 @@
     },
     {
         "nickname": "Giga5",
+        "exit_address": [
+            "193.200.221.96"
+        ],
         "asn": "AS56655"
     },
     {
@@ -42359,6 +42368,9 @@
     },
     {
         "nickname": "Giga5",
+        "exit_address": [
+            "193.200.221.94"
+        ],
         "asn": "AS56655"
     },
     {
@@ -42702,10 +42714,6 @@
     {
         "nickname": "jamestown",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "ProjectPrivacyX1",
-        "asn": "AS20473"
     },
     {
         "nickname": "insula",
@@ -43505,7 +43513,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
@@ -45101,6 +45109,9 @@
     },
     {
         "nickname": "Giga5",
+        "exit_address": [
+            "193.200.221.98"
+        ],
         "asn": "AS56655"
     },
     {
@@ -47836,7 +47847,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
