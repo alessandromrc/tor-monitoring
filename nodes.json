@@ -663,7 +663,8 @@
     {
         "nickname": "prsv",
         "exit_address": [
-            "147.90.235.21"
+            "147.90.235.21",
+            "23.134.76.164"
         ],
         "asn": "AS27284"
     },
@@ -5681,6 +5682,10 @@
             "193.36.132.21"
         ],
         "asn": "AS206075"
+    },
+    {
+        "nickname": "duende",
+        "asn": "AS20473"
     },
     {
         "nickname": "blingdingding",
@@ -18587,7 +18592,8 @@
     {
         "nickname": "prsv",
         "exit_address": [
-            "147.90.235.21"
+            "147.90.235.21",
+            "23.134.76.164"
         ],
         "asn": "AS27284"
     },
@@ -25456,7 +25462,8 @@
     {
         "nickname": "prsv",
         "exit_address": [
-            "147.90.235.21"
+            "147.90.235.21",
+            "23.134.76.164"
         ],
         "asn": "AS27284"
     },
@@ -37528,6 +37535,10 @@
         "asn": "AS13030"
     },
     {
+        "nickname": "cedar",
+        "asn": "AS20473"
+    },
+    {
         "nickname": "c037b3dc2eeb",
         "asn": "AS16276"
     },
@@ -37708,7 +37719,8 @@
     {
         "nickname": "prsv",
         "exit_address": [
-            "147.90.235.21"
+            "147.90.235.21",
+            "23.134.76.164"
         ],
         "asn": "AS27284"
     },
@@ -43909,6 +43921,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "lykke",
+        "asn": "AS20473"
+    },
+    {
         "nickname": "prsv",
         "exit_address": [
             "147.90.235.17"
@@ -47804,7 +47820,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
