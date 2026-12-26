@@ -20226,10 +20226,6 @@
         "asn": "AS63949"
     },
     {
-        "nickname": "Computer0111",
-        "asn": "AS16276"
-    },
-    {
         "nickname": "DFRI23",
         "exit_address": [
             "171.25.193.25"
@@ -25686,6 +25682,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.142",
             "198.167.206.150"
         ],
         "asn": "AS39287"
@@ -45421,6 +45418,10 @@
         "asn": "AS14061"
     },
     {
+        "nickname": "BlueGene",
+        "asn": "AS3292"
+    },
+    {
         "nickname": "Servum",
         "asn": "AS210226"
     },
@@ -48384,6 +48385,9 @@
     },
     {
         "nickname": "Pia",
+        "exit_address": [
+            "5.255.111.52"
+        ],
         "asn": "AS60404"
     },
     {
