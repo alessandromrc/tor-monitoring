@@ -5656,10 +5656,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "mpuqafUtlpgj95",
-        "asn": "AS31898"
-    },
-    {
         "nickname": "peaksshrelay",
         "asn": "AS5617"
     },
@@ -7390,6 +7386,10 @@
     {
         "nickname": "Testing",
         "asn": "AS201838"
+    },
+    {
+        "nickname": "default",
+        "asn": "AS17511"
     },
     {
         "nickname": "ankhlejohn",
@@ -9495,6 +9495,10 @@
     {
         "nickname": "afrikabambaataa",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "PyratekRelay2",
+        "asn": "AS197540"
     },
     {
         "nickname": "notafurry",
@@ -23869,6 +23873,10 @@
             "192.42.116.143"
         ],
         "asn": "AS215125"
+    },
+    {
+        "nickname": "FlyingVaultRelay",
+        "asn": "AS812"
     },
     {
         "nickname": "theTorDoor",
@@ -39678,10 +39686,6 @@
         "asn": "AS63949"
     },
     {
-        "nickname": "systemdtimesync",
-        "asn": "AS402554"
-    },
-    {
         "nickname": "EhrenRelay",
         "asn": "AS47172"
     },
@@ -47800,7 +47804,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
