@@ -1969,6 +1969,10 @@
         "asn": "AS216416"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS3320"
+    },
+    {
         "nickname": "DFRI123",
         "exit_address": [
             "171.25.193.80"
@@ -9291,9 +9295,6 @@
     },
     {
         "nickname": "DediZone",
-        "exit_address": [
-            "167.17.32.148"
-        ],
         "asn": "AS211019"
     },
     {
@@ -9366,10 +9367,6 @@
     {
         "nickname": "MyPrivateExit",
         "asn": "AS215311"
-    },
-    {
-        "nickname": "GhostBeeRelay",
-        "asn": "AS39287"
     },
     {
         "nickname": "TimbuRelay",
