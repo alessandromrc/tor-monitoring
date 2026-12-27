@@ -28914,9 +28914,6 @@
     },
     {
         "nickname": "eden",
-        "exit_address": [
-            "194.55.167.14"
-        ],
         "asn": "AS197648"
     },
     {
@@ -35485,6 +35482,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Kaioken",
+        "asn": "AS8560"
+    },
+    {
         "nickname": "eo201",
         "exit_address": [
             "23.129.64.201"
@@ -35918,10 +35919,6 @@
             "146.19.198.230"
         ],
         "asn": "AS3236"
-    },
-    {
-        "nickname": "mmacedo",
-        "asn": "AS53072"
     },
     {
         "nickname": "AppenzellAusserrhod",
@@ -43424,7 +43421,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
