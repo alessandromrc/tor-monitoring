@@ -10697,6 +10697,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "iWontSay",
+        "asn": "AS138754"
+    },
+    {
         "nickname": "SycamoFairvale",
         "asn": "AS213373"
     },
@@ -17914,6 +17918,10 @@
     {
         "nickname": "BlueGene",
         "asn": "AS3292"
+    },
+    {
+        "nickname": "NETWORKXXVIII",
+        "asn": "AS44382"
     },
     {
         "nickname": "NTH56R2",
@@ -25663,8 +25671,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.142",
-            "198.167.206.150"
+            "198.167.206.142"
         ],
         "asn": "AS39287"
     },
@@ -30592,9 +30599,6 @@
     },
     {
         "nickname": "nonameRelay",
-        "exit_address": [
-            "82.153.138.184"
-        ],
         "asn": "AS215659"
     },
     {
@@ -49981,6 +49985,9 @@
     },
     {
         "nickname": "MoksedurRahman",
+        "exit_address": [
+            "103.166.187.253"
+        ],
         "asn": "AS137967"
     },
     {
@@ -50201,6 +50208,7 @@
     {
         "nickname": "PROXIMA778",
         "exit_address": [
+            "103.245.228.245",
             "162.208.127.115"
         ],
         "asn": "AS211619"
