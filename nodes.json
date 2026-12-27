@@ -23805,6 +23805,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS32613"
+    },
+    {
         "nickname": "princepaul",
         "asn": "AS36849"
     },
@@ -25671,7 +25675,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.142"
+            "198.167.206.142",
+            "198.167.206.209"
         ],
         "asn": "AS39287"
     },
@@ -40542,6 +40547,10 @@
         "asn": "AS63023"
     },
     {
+        "nickname": "AS64777",
+        "asn": "AS3215"
+    },
+    {
         "nickname": "TriplebitMN4B",
         "asn": "AS401332"
     },
@@ -49390,10 +49399,6 @@
             "185.132.53.37"
         ],
         "asn": "AS211507"
-    },
-    {
-        "nickname": "DingensBummens",
-        "asn": "AS3320"
     },
     {
         "nickname": "RCM21368",
