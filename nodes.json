@@ -542,6 +542,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "NETWORKXXVII",
+        "asn": "AS26832"
+    },
+    {
         "nickname": "NotAHoneyPot1",
         "asn": "AS36352"
     },
@@ -21545,9 +21549,6 @@
     },
     {
         "nickname": "level9000",
-        "exit_address": [
-            "194.53.137.156"
-        ],
         "asn": "AS9009"
     },
     {
@@ -30298,10 +30299,6 @@
         "asn": "AS43641"
     },
     {
-        "nickname": "FreewanderExit01",
-        "asn": "AS214209"
-    },
-    {
         "nickname": "vol2",
         "exit_address": [
             "136.244.111.163"
@@ -39015,9 +39012,6 @@
     },
     {
         "nickname": "DediZone",
-        "exit_address": [
-            "167.17.32.203"
-        ],
         "asn": "AS211019"
     },
     {
