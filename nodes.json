@@ -9138,6 +9138,10 @@
         "asn": "AS43317"
     },
     {
+        "nickname": "torstejaude",
+        "asn": "AS24940"
+    },
+    {
         "nickname": "stefanbentenrelay01",
         "asn": "AS24940"
     },
@@ -50286,8 +50290,7 @@
     {
         "nickname": "PROXIMA778",
         "exit_address": [
-            "103.245.228.245",
-            "162.208.127.115"
+            "103.245.228.245"
         ],
         "asn": "AS211619"
     },
