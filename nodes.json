@@ -2209,6 +2209,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "jiggy",
+        "asn": "AS136258"
+    },
+    {
         "nickname": "eo222",
         "exit_address": [
             "23.129.64.222"
@@ -8425,9 +8429,6 @@
     },
     {
         "nickname": "Quetzalcoatl",
-        "exit_address": [
-            "107.172.76.168"
-        ],
         "asn": "AS36352"
     },
     {
@@ -14880,10 +14881,6 @@
     {
         "nickname": "DediZone",
         "asn": "AS49581"
-    },
-    {
-        "nickname": "AviPi",
-        "asn": "AS12271"
     },
     {
         "nickname": "4160mBreithornVS",
