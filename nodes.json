@@ -4480,10 +4480,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "anonymityiscool3",
-        "asn": "AS53667"
-    },
-    {
         "nickname": "Oracle",
         "asn": "AS52048"
     },
@@ -13361,6 +13357,10 @@
         "asn": "AS401401"
     },
     {
+        "nickname": "DecptBRExit",
+        "asn": "AS14061"
+    },
+    {
         "nickname": "prsv",
         "exit_address": [
             "147.90.235.15"
@@ -20929,6 +20929,10 @@
     {
         "nickname": "zgato",
         "asn": "AS36352"
+    },
+    {
+        "nickname": "feyre",
+        "asn": "AS22295"
     },
     {
         "nickname": "f14480488695e0c7b27",
@@ -36507,10 +36511,6 @@
     {
         "nickname": "ForPrivacyNET",
         "asn": "AS60729"
-    },
-    {
-        "nickname": "anonymityiscool2",
-        "asn": "AS53667"
     },
     {
         "nickname": "TriplebitExitMO16D",
