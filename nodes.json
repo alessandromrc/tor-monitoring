@@ -344,6 +344,9 @@
     },
     {
         "nickname": "motauri",
+        "exit_address": [
+            "95.143.193.125"
+        ],
         "asn": "AS49770"
     },
     {
@@ -5114,10 +5117,6 @@
             "109.70.100.8"
         ],
         "asn": "AS208323"
-    },
-    {
-        "nickname": "404Error",
-        "asn": "AS15943"
     },
     {
         "nickname": "TriplebitExitMO11C",
@@ -10917,10 +10916,6 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "bAbOoN",
-        "asn": "AS16125"
     },
     {
         "nickname": "Patator",
@@ -18410,6 +18405,10 @@
             "23.191.200.7"
         ],
         "asn": "AS401401"
+    },
+    {
+        "nickname": "turnt",
+        "asn": "AS50613"
     },
     {
         "nickname": "youngma",
@@ -27953,6 +27952,9 @@
     },
     {
         "nickname": "glide",
+        "exit_address": [
+            "179.43.178.83"
+        ],
         "asn": "AS51852"
     },
     {
@@ -41599,9 +41601,6 @@
     },
     {
         "nickname": "sillykitty",
-        "exit_address": [
-            "31.22.91.124"
-        ],
         "asn": "AS30893"
     },
     {
@@ -42088,6 +42087,10 @@
     {
         "nickname": "richiesouf",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "RincesBSDRelay1",
+        "asn": "AS197540"
     },
     {
         "nickname": "LocalenbyCAExit",
