@@ -1714,6 +1714,10 @@
         "asn": "AS20847"
     },
     {
+        "nickname": "InTheName",
+        "asn": "AS4764"
+    },
+    {
         "nickname": "RCM21344",
         "asn": "AS9009"
     },
@@ -13518,6 +13522,9 @@
     },
     {
         "nickname": "pangea06",
+        "exit_address": [
+            "46.167.244.241"
+        ],
         "asn": "AS16019"
     },
     {
@@ -15253,10 +15260,6 @@
     {
         "nickname": "RelayUli",
         "asn": "AS197540"
-    },
-    {
-        "nickname": "110",
-        "asn": "AS36352"
     },
     {
         "nickname": "blackmoon",
@@ -17577,6 +17580,10 @@
             "185.220.101.12"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "as200490relay1",
+        "asn": "AS200490"
     },
     {
         "nickname": "ashanti",
@@ -22476,10 +22483,6 @@
     {
         "nickname": "biggeazy",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "BIP110",
-        "asn": "AS36352"
     },
     {
         "nickname": "Unnamed",
@@ -35709,6 +35712,10 @@
         "asn": "AS24961"
     },
     {
+        "nickname": "siperarecloud",
+        "asn": "AS9009"
+    },
+    {
         "nickname": "yetiready",
         "exit_address": [
             "91.203.144.194"
@@ -44892,6 +44899,10 @@
     {
         "nickname": "KherNl",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "BlueGene",
+        "asn": "AS3292"
     },
     {
         "nickname": "TheSpy",
