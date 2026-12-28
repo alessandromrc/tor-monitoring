@@ -10418,10 +10418,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "GCRelay",
-        "asn": "AS3269"
-    },
-    {
         "nickname": "cudast02",
         "asn": "AS60404"
     },
@@ -21000,7 +20996,6 @@
     {
         "nickname": "Thor",
         "exit_address": [
-            "150.40.125.113",
             "150.40.125.23"
         ],
         "asn": "AS211619"
@@ -25179,6 +25174,10 @@
             "109.70.100.4"
         ],
         "asn": "AS208323"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS55286"
     },
     {
         "nickname": "Quintex48",
@@ -35607,7 +35606,7 @@
         "asn": "AS136258"
     },
     {
-        "nickname": "Hooyah",
+        "nickname": "Hooyah2",
         "asn": "AS212238"
     },
     {
