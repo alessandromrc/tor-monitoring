@@ -11845,6 +11845,10 @@
         "asn": "AS141995"
     },
     {
+        "nickname": "TacosAlPastor",
+        "asn": "AS8151"
+    },
+    {
         "nickname": "colon",
         "asn": "AS24961"
     },
@@ -13358,6 +13362,9 @@
     },
     {
         "nickname": "DecptBRExit",
+        "exit_address": [
+            "143.105.25.54"
+        ],
         "asn": "AS14061"
     },
     {
@@ -20932,6 +20939,9 @@
     },
     {
         "nickname": "feyre",
+        "exit_address": [
+            "170.205.28.112"
+        ],
         "asn": "AS22295"
     },
     {
@@ -31138,10 +31148,6 @@
     {
         "nickname": "UmbrelBerlinRelay",
         "asn": "AS3209"
-    },
-    {
-        "nickname": "JohnFilch123",
-        "asn": "AS63023"
     },
     {
         "nickname": "X224",
@@ -47798,7 +47804,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
