@@ -12986,7 +12986,6 @@
     {
         "nickname": "Vision",
         "exit_address": [
-            "150.40.125.113",
             "150.40.125.25"
         ],
         "asn": "AS211619"
@@ -24252,7 +24251,6 @@
     {
         "nickname": "Hulk",
         "exit_address": [
-            "150.40.125.113",
             "150.40.125.24"
         ],
         "asn": "AS211619"
@@ -47845,6 +47843,10 @@
     {
         "nickname": "azadisrvbasic2",
         "asn": "AS2856"
+    },
+    {
+        "nickname": "Unnamed",
+        "asn": "AS15557"
     },
     {
         "nickname": "MoorishArt",
