@@ -8298,10 +8298,6 @@
         "asn": "AS63806"
     },
     {
-        "nickname": "pkgzoneRelay",
-        "asn": "AS20055"
-    },
-    {
         "nickname": "DXV7520",
         "exit_address": [
             "31.133.0.235"
@@ -18416,6 +18412,9 @@
     },
     {
         "nickname": "turnt",
+        "exit_address": [
+            "82.221.131.71"
+        ],
         "asn": "AS50613"
     },
     {
