@@ -5773,10 +5773,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "relayforthepeeps",
-        "asn": "AS60781"
-    },
-    {
         "nickname": "Quintex411",
         "exit_address": [
             "204.8.96.101"
@@ -43352,9 +43348,6 @@
     },
     {
         "nickname": "MaxExitNode",
-        "exit_address": [
-            "185.205.194.24"
-        ],
         "asn": "AS214677"
     },
     {
@@ -50407,6 +50400,10 @@
     {
         "nickname": "hillomiddle",
         "asn": "AS20055"
+    },
+    {
+        "nickname": "azriel",
+        "asn": "AS32181"
     },
     {
         "nickname": "torcatgirlcloud",
