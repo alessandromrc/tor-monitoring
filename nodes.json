@@ -3291,6 +3291,10 @@
         "asn": "AS17552"
     },
     {
+        "nickname": "AU03Charity",
+        "asn": "AS16509"
+    },
+    {
         "nickname": "NoJustice",
         "asn": "AS36352"
     },
@@ -4924,10 +4928,6 @@
     {
         "nickname": "Ajamas",
         "asn": "AS14061"
-    },
-    {
-        "nickname": "askaTORde01",
-        "asn": "AS212508"
     },
     {
         "nickname": "monail04",
@@ -10377,7 +10377,7 @@
         "asn": "AS20473"
     },
     {
-        "nickname": "NETWORKXXII",
+        "nickname": "NETWORKXXIV",
         "asn": "AS42730"
     },
     {
@@ -13482,10 +13482,6 @@
     {
         "nickname": "Rotpo",
         "asn": "AS14061"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS8412"
     },
     {
         "nickname": "slugatm",
@@ -21665,6 +21661,9 @@
     },
     {
         "nickname": "level9000",
+        "exit_address": [
+            "194.53.137.156"
+        ],
         "asn": "AS9009"
     },
     {
@@ -25803,9 +25802,6 @@
     },
     {
         "nickname": "europeantgah",
-        "exit_address": [
-            "198.167.206.209"
-        ],
         "asn": "AS39287"
     },
     {
@@ -27190,10 +27186,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "MadridTor102",
-        "asn": "AS57269"
-    },
-    {
         "nickname": "clara",
         "asn": "AS20473"
     },
@@ -28248,6 +28240,10 @@
             "104.244.75.74"
         ],
         "asn": "AS53667"
+    },
+    {
+        "nickname": "trusted134anchor",
+        "asn": "AS14061"
     },
     {
         "nickname": "artikel10ber127",
@@ -36448,7 +36444,7 @@
         "asn": "AS20473"
     },
     {
-        "nickname": "NETWORKXXIV",
+        "nickname": "NETWORKXXII",
         "asn": "AS197540"
     },
     {
