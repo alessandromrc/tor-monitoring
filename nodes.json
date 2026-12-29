@@ -3760,6 +3760,10 @@
         "asn": "AS201838"
     },
     {
+        "nickname": "ADLRelay",
+        "asn": "AS1221"
+    },
+    {
         "nickname": "artikel10ber15",
         "exit_address": [
             "185.220.101.4"
@@ -5434,10 +5438,6 @@
     {
         "nickname": "dmx",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "trotzigundfrei2026",
-        "asn": "AS3320"
     },
     {
         "nickname": "SlimTor",
@@ -24430,10 +24430,6 @@
         "asn": "AS400226"
     },
     {
-        "nickname": "duat2",
-        "asn": "AS20115"
-    },
-    {
         "nickname": "pablito",
         "asn": "AS24940"
     },
@@ -33933,10 +33929,6 @@
             "204.8.96.158"
         ],
         "asn": "AS62744"
-    },
-    {
-        "nickname": "AgentSmith",
-        "asn": "AS14061"
     },
     {
         "nickname": "relayon0156",
@@ -46078,10 +46070,6 @@
             "185.100.86.140"
         ],
         "asn": "AS200651"
-    },
-    {
-        "nickname": "AtlLoadRelay",
-        "asn": "AS215590"
     },
     {
         "nickname": "NTH20R8",
