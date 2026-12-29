@@ -3065,7 +3065,7 @@
     },
     {
         "nickname": "forest07",
-        "asn": "AS26042"
+        "asn": "AS398493"
     },
     {
         "nickname": "TriplebitExitMO28A",
@@ -3634,10 +3634,6 @@
     {
         "nickname": "scorchedweb",
         "asn": "AS701"
-    },
-    {
-        "nickname": "SlugnetExitRelay02",
-        "asn": "AS40663"
     },
     {
         "nickname": "pakchoi",
@@ -15112,6 +15108,10 @@
             "23.191.200.20"
         ],
         "asn": "AS401401"
+    },
+    {
+        "nickname": "NETWORKXXIX",
+        "asn": "AS211619"
     },
     {
         "nickname": "Robotor3200",
@@ -37054,6 +37054,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "107.172.76.168"
+        ],
         "asn": "AS36352"
     },
     {
@@ -45056,6 +45059,10 @@
     {
         "nickname": "relaySafeYou",
         "asn": "AS62005"
+    },
+    {
+        "nickname": "plutoniumknight",
+        "asn": "AS8560"
     },
     {
         "nickname": "forest27",
