@@ -10542,6 +10542,9 @@
     },
     {
         "nickname": "DecptBRExit2",
+        "exit_address": [
+            "179.238.113.231"
+        ],
         "asn": "AS14061"
     },
     {
@@ -24656,6 +24659,10 @@
     {
         "nickname": "HwSystems",
         "asn": "AS852"
+    },
+    {
+        "nickname": "ovhmiddle",
+        "asn": "AS16276"
     },
     {
         "nickname": "UnredactedGualtieri",
@@ -43558,7 +43565,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
