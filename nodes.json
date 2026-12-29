@@ -3761,6 +3761,9 @@
     },
     {
         "nickname": "ADLRelay",
+        "exit_address": [
+            "101.185.64.3"
+        ],
         "asn": "AS1221"
     },
     {
@@ -12180,6 +12183,10 @@
     {
         "nickname": "quavo",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "sh97SE101RSPN",
+        "asn": "AS30893"
     },
     {
         "nickname": "F3Netze",
@@ -20610,10 +20617,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "KenRelay1",
-        "asn": "AS43641"
-    },
-    {
         "nickname": "theGoonRelay",
         "asn": "AS20055"
     },
@@ -20932,9 +20935,6 @@
     },
     {
         "nickname": "taiwan",
-        "exit_address": [
-            "213.210.4.3"
-        ],
         "asn": "AS401443"
     },
     {
@@ -26459,7 +26459,7 @@
         "asn": "AS201670"
     },
     {
-        "nickname": "sh97NZ101R",
+        "nickname": "sh97NZ101RSPN",
         "asn": "AS61138"
     },
     {
