@@ -10541,6 +10541,10 @@
         "asn": "AS5384"
     },
     {
+        "nickname": "DecptBRExit2",
+        "asn": "AS14061"
+    },
+    {
         "nickname": "mikrogravitation1",
         "asn": "AS206236"
     },
@@ -25118,6 +25122,9 @@
     },
     {
         "nickname": "ninjaturtle",
+        "exit_address": [
+            "178.162.175.5"
+        ],
         "asn": "AS60781"
     },
     {
@@ -48087,6 +48094,10 @@
             "193.200.229.243"
         ],
         "asn": "AS56655"
+    },
+    {
+        "nickname": "dodson",
+        "asn": "AS7922"
     },
     {
         "nickname": "eupherious",
