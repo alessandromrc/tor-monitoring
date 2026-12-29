@@ -9960,9 +9960,6 @@
     },
     {
         "nickname": "TORtelliniExit02",
-        "exit_address": [
-            "45.13.225.78"
-        ],
         "asn": "AS58087"
     },
     {
@@ -22202,6 +22199,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "107.175.202.162"
+        ],
         "asn": "AS36352"
     },
     {
@@ -29019,6 +29019,9 @@
     },
     {
         "nickname": "eden",
+        "exit_address": [
+            "194.55.167.14"
+        ],
         "asn": "AS197648"
     },
     {
@@ -29902,9 +29905,6 @@
     },
     {
         "nickname": "TORtelliniExit03",
-        "exit_address": [
-            "37.114.63.5"
-        ],
         "asn": "AS58087"
     },
     {
@@ -30499,10 +30499,6 @@
     {
         "nickname": "chlrelay",
         "asn": "AS5650"
-    },
-    {
-        "nickname": "Relay019D73F",
-        "asn": "AS36352"
     },
     {
         "nickname": "1000011",
@@ -32922,10 +32918,6 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
-    },
-    {
-        "nickname": "Query",
-        "asn": "AS394695"
     },
     {
         "nickname": "NTH104R5",
@@ -47100,6 +47092,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "107.172.76.168"
+        ],
         "asn": "AS36352"
     },
     {
@@ -47966,9 +47961,6 @@
     },
     {
         "nickname": "TORtelliniExit01",
-        "exit_address": [
-            "45.13.225.69"
-        ],
         "asn": "AS58087"
     },
     {
