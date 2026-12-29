@@ -3898,6 +3898,10 @@
         "asn": "AS213887"
     },
     {
+        "nickname": "secassistus1",
+        "asn": "AS204770"
+    },
+    {
         "nickname": "gepard",
         "exit_address": [
             "109.70.100.12"
@@ -16396,6 +16400,10 @@
         "asn": "AS8560"
     },
     {
+        "nickname": "NETWORKXXX",
+        "asn": "AS16019"
+    },
+    {
         "nickname": "landau",
         "exit_address": [
             "23.129.64.158"
@@ -21296,6 +21304,10 @@
     {
         "nickname": "RelayUli",
         "asn": "AS29222"
+    },
+    {
+        "nickname": "secassistlt2",
+        "asn": "AS16125"
     },
     {
         "nickname": "Quintex373",
@@ -33009,6 +33021,10 @@
         "asn": "AS60404"
     },
     {
+        "nickname": "secassistlt3",
+        "asn": "AS16125"
+    },
+    {
         "nickname": "suckit",
         "exit_address": [
             "162.210.173.17"
@@ -33124,10 +33140,6 @@
     {
         "nickname": "nss",
         "asn": "AS393408"
-    },
-    {
-        "nickname": "uchoRelay",
-        "asn": "AS9318"
     },
     {
         "nickname": "oniong04",
@@ -37138,10 +37150,6 @@
         "asn": "AS215125"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS399629"
-    },
-    {
         "nickname": "timmyTOR",
         "asn": "AS9009"
     },
@@ -39123,6 +39131,10 @@
             "192.42.116.118"
         ],
         "asn": "AS215125"
+    },
+    {
+        "nickname": "secassistlt1",
+        "asn": "AS16125"
     },
     {
         "nickname": "as215248tor1f",
@@ -45342,10 +45354,6 @@
     {
         "nickname": "obersee",
         "asn": "AS30083"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS399629"
     },
     {
         "nickname": "Quetzalcoatl",
