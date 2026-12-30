@@ -13333,6 +13333,10 @@
         "asn": "AS51167"
     },
     {
+        "nickname": "pigRelay",
+        "asn": "AS44512"
+    },
+    {
         "nickname": "Serenity060874e7",
         "asn": "AS29802"
     },
@@ -16848,9 +16852,6 @@
     },
     {
         "nickname": "FreedomeNode3",
-        "exit_address": [
-            "102.135.10.34"
-        ],
         "asn": "AS205397"
     },
     {
@@ -26907,9 +26908,6 @@
     },
     {
         "nickname": "e2bfe70cc1",
-        "exit_address": [
-            "185.186.76.110"
-        ],
         "asn": "AS136258"
     },
     {
@@ -40532,10 +40530,6 @@
     {
         "nickname": "harryfraud",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "airknight",
-        "asn": "AS8560"
     },
     {
         "nickname": "RCM21336",
