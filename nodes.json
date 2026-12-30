@@ -26908,6 +26908,9 @@
     },
     {
         "nickname": "e2bfe70cc1",
+        "exit_address": [
+            "185.186.76.110"
+        ],
         "asn": "AS136258"
     },
     {
@@ -29122,10 +29125,6 @@
         "asn": "AS3215"
     },
     {
-        "nickname": "ObnoxiousRelay",
-        "asn": "AS852"
-    },
-    {
         "nickname": "DFRI131",
         "exit_address": [
             "171.25.193.131"
@@ -30587,10 +30586,6 @@
     {
         "nickname": "Octogon",
         "asn": "AS9790"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS5483"
     },
     {
         "nickname": "fin",
@@ -38452,6 +38447,10 @@
         "asn": "AS1257"
     },
     {
+        "nickname": "NadiZuponu",
+        "asn": "AS24971"
+    },
+    {
         "nickname": "UnredactedAguirre",
         "exit_address": [
             "23.191.200.76"
@@ -43818,6 +43817,10 @@
         "asn": "AS197540"
     },
     {
+        "nickname": "Prolixium",
+        "asn": "AS20473"
+    },
+    {
         "nickname": "theTorDoor",
         "asn": "AS11878"
     },
@@ -47929,7 +47932,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
@@ -51152,10 +51155,6 @@
     {
         "nickname": "kashkash",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "violetknight",
-        "asn": "AS8560"
     },
     {
         "nickname": "TorNinja",
