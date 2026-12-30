@@ -1180,10 +1180,6 @@
         "asn": "AS24940"
     },
     {
-        "nickname": "poseidonRelay4",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "Guest",
         "asn": "AS212238"
     },
@@ -14411,10 +14407,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "poseidonRelay3",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "Oachkatzl",
         "asn": "AS197540"
     },
@@ -25236,10 +25228,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "poseidonRelay5",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "FaradayRelay26",
         "exit_address": [
             "78.159.121.136"
@@ -27409,6 +27397,10 @@
     {
         "nickname": "kasper",
         "asn": "AS197540"
+    },
+    {
+        "nickname": "DETL0002",
+        "asn": "AS8881"
     },
     {
         "nickname": "SyncCoreNode1",
@@ -30887,10 +30879,6 @@
         "asn": "AS20473"
     },
     {
-        "nickname": "poseidonRelay2",
-        "asn": "AS51396"
-    },
-    {
         "nickname": "Quintex473",
         "exit_address": [
             "204.8.96.162"
@@ -33066,6 +33054,10 @@
         "asn": "AS62005"
     },
     {
+        "nickname": "PrivacyComDeR1",
+        "asn": "AS15943"
+    },
+    {
         "nickname": "marcuse1",
         "exit_address": [
             "178.20.55.16"
@@ -33620,6 +33612,10 @@
             "103.17.154.213"
         ],
         "asn": "AS401332"
+    },
+    {
+        "nickname": "DETL0001",
+        "asn": "AS8881"
     },
     {
         "nickname": "TorRelay",
@@ -36104,6 +36100,10 @@
     {
         "nickname": "asprinCannon",
         "asn": "AS40676"
+    },
+    {
+        "nickname": "RoseOfJericho001",
+        "asn": "AS199654"
     },
     {
         "nickname": "theTorDoor",
@@ -47921,7 +47921,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
@@ -48627,6 +48627,10 @@
     {
         "nickname": "acehood",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "RADIOALBLASSERDAM",
+        "asn": "AS50266"
     },
     {
         "nickname": "moxie",
