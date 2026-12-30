@@ -13875,6 +13875,10 @@
         "asn": "AS3356"
     },
     {
+        "nickname": "tr8or",
+        "asn": "AS30860"
+    },
+    {
         "nickname": "beingthere2",
         "asn": "AS63949"
     },
@@ -14406,6 +14410,10 @@
             "192.42.116.55"
         ],
         "asn": "AS215125"
+    },
+    {
+        "nickname": "homestackrelay",
+        "asn": "AS394256"
     },
     {
         "nickname": "usNjBobVps4806",
@@ -25835,6 +25843,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.247",
             "198.167.206.248"
         ],
         "asn": "AS39287"
@@ -36140,6 +36149,10 @@
             "146.19.198.230"
         ],
         "asn": "AS3236"
+    },
+    {
+        "nickname": "mmacedo",
+        "asn": "AS53072"
     },
     {
         "nickname": "AppenzellAusserrhod",
