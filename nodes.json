@@ -635,6 +635,9 @@
     },
     {
         "nickname": "GokuSon",
+        "exit_address": [
+            "109.234.74.119"
+        ],
         "asn": "AS211507"
     },
     {
@@ -5735,6 +5738,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "OsaRelay",
+        "asn": "AS577"
+    },
+    {
         "nickname": "knuckspeck",
         "asn": "AS36849"
     },
@@ -10556,9 +10563,6 @@
     },
     {
         "nickname": "DecptBRExit2",
-        "exit_address": [
-            "179.238.113.231"
-        ],
         "asn": "AS14061"
     },
     {
@@ -11540,6 +11544,9 @@
     },
     {
         "nickname": "NarutoUzumaki",
+        "exit_address": [
+            "109.234.74.119"
+        ],
         "asn": "AS211507"
     },
     {
@@ -12888,6 +12895,9 @@
     },
     {
         "nickname": "TanjiroKamado",
+        "exit_address": [
+            "109.234.74.119"
+        ],
         "asn": "AS211507"
     },
     {
@@ -14850,6 +14860,9 @@
     },
     {
         "nickname": "LeviAckerman",
+        "exit_address": [
+            "109.234.74.119"
+        ],
         "asn": "AS211507"
     },
     {
@@ -19602,9 +19615,6 @@
     },
     {
         "nickname": "thealgorithm1",
-        "exit_address": [
-            "82.197.182.161"
-        ],
         "asn": "AS13030"
     },
     {
@@ -22029,6 +22039,9 @@
     },
     {
         "nickname": "LanWangji",
+        "exit_address": [
+            "45.133.73.18"
+        ],
         "asn": "AS211507"
     },
     {
@@ -29498,6 +29511,9 @@
     },
     {
         "nickname": "MonkeyDLuffy",
+        "exit_address": [
+            "109.234.74.119"
+        ],
         "asn": "AS211507"
     },
     {
@@ -34743,6 +34759,9 @@
     },
     {
         "nickname": "RoronoaZoro",
+        "exit_address": [
+            "109.234.74.119"
+        ],
         "asn": "AS211507"
     },
     {
@@ -37678,6 +37697,9 @@
     },
     {
         "nickname": "Bacon8ter",
+        "exit_address": [
+            "217.156.49.33"
+        ],
         "asn": "AS9009"
     },
     {
@@ -39551,6 +39573,9 @@
     },
     {
         "nickname": "MikasaAckerman",
+        "exit_address": [
+            "45.133.73.18"
+        ],
         "asn": "AS211507"
     },
     {
@@ -40539,6 +40564,9 @@
     },
     {
         "nickname": "KilluaZoldyck",
+        "exit_address": [
+            "45.133.73.18"
+        ],
         "asn": "AS211507"
     },
     {
@@ -47936,7 +47964,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
@@ -49363,6 +49391,9 @@
     },
     {
         "nickname": "WeiWuxian",
+        "exit_address": [
+            "45.133.73.18"
+        ],
         "asn": "AS211507"
     },
     {
@@ -50391,9 +50422,6 @@
     },
     {
         "nickname": "PROXIMA778",
-        "exit_address": [
-            "103.245.228.245"
-        ],
         "asn": "AS211619"
     },
     {
