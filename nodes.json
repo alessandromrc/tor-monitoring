@@ -3740,7 +3740,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS399646"
     },
     {
@@ -11888,10 +11888,6 @@
         "asn": "AS215248"
     },
     {
-        "nickname": "vodafone",
-        "asn": "AS30722"
-    },
-    {
         "nickname": "foolio",
         "asn": "AS36849"
     },
@@ -11983,7 +11979,7 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS399646"
     },
     {
@@ -14365,6 +14361,9 @@
     },
     {
         "nickname": "Quetzalcoatl",
+        "exit_address": [
+            "107.175.123.194"
+        ],
         "asn": "AS36352"
     },
     {
@@ -20640,6 +20639,10 @@
     {
         "nickname": "popsmoke",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "Killix",
+        "asn": "AS60781"
     },
     {
         "nickname": "artikel10ber122",
@@ -27415,7 +27418,7 @@
         "asn": "AS31103"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS399646"
     },
     {
@@ -27830,6 +27833,10 @@
     {
         "nickname": "Moonlight",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "plutoniumknight",
+        "asn": "AS8560"
     },
     {
         "nickname": "theTorDoor",
@@ -37949,7 +37956,7 @@
         "asn": "AS401332"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS399646"
     },
     {
@@ -42211,10 +42218,6 @@
         "asn": "AS16276"
     },
     {
-        "nickname": "vodafone2",
-        "asn": "AS30722"
-    },
-    {
         "nickname": "NTH56R6",
         "exit_address": [
             "192.42.116.56"
@@ -43777,10 +43780,6 @@
     {
         "nickname": "ugod",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "torxgatede",
-        "asn": "AS49855"
     },
     {
         "nickname": "poneymagic",
@@ -49534,7 +49533,7 @@
         "asn": "AS680"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS399646"
     },
     {
@@ -50248,7 +50247,7 @@
         "asn": "AS37611"
     },
     {
-        "nickname": "Killix",
+        "nickname": "KllxTest",
         "asn": "AS399646"
     },
     {
