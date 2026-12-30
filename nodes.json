@@ -2536,6 +2536,9 @@
     },
     {
         "nickname": "scolasticoExit",
+        "exit_address": [
+            "217.86.157.186"
+        ],
         "asn": "AS3320"
     },
     {
@@ -16584,6 +16587,10 @@
         "asn": "AS396507"
     },
     {
+        "nickname": "FireCudaRelay",
+        "asn": "AS13030"
+    },
+    {
         "nickname": "Digitalcourage4ipaa",
         "exit_address": [
             "185.220.101.96"
@@ -18907,10 +18914,6 @@
     {
         "nickname": "mylocXdus01",
         "asn": "AS24961"
-    },
-    {
-        "nickname": "thenicestrelay",
-        "asn": "AS2856"
     },
     {
         "nickname": "Sadako",
@@ -41657,6 +41660,9 @@
     },
     {
         "nickname": "r0cket03i3",
+        "exit_address": [
+            "45.84.107.76"
+        ],
         "asn": "AS214503"
     },
     {
@@ -43714,7 +43720,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
@@ -48085,7 +48091,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
