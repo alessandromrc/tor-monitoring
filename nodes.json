@@ -1045,10 +1045,6 @@
         "asn": "AS197540"
     },
     {
-        "nickname": "masterofdisaster",
-        "asn": "AS206996"
-    },
-    {
         "nickname": "PcServerServices",
         "asn": "AS36947"
     },
@@ -1201,6 +1197,10 @@
     {
         "nickname": "prsv",
         "asn": "AS201409"
+    },
+    {
+        "nickname": "Killix",
+        "asn": "AS201687"
     },
     {
         "nickname": "marcuse2",
@@ -3445,10 +3445,6 @@
         "asn": "AS209"
     },
     {
-        "nickname": "oldInJoke",
-        "asn": "AS2586"
-    },
-    {
         "nickname": "cryzrelay04",
         "asn": "AS29551"
     },
@@ -4366,6 +4362,10 @@
     {
         "nickname": "systm32relay",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "Killix",
+        "asn": "AS201687"
     },
     {
         "nickname": "fumo",
@@ -5763,6 +5763,10 @@
     {
         "nickname": "Assange017hu",
         "asn": "AS47325"
+    },
+    {
+        "nickname": "Killix",
+        "asn": "AS201687"
     },
     {
         "nickname": "evequefou4",
@@ -7992,6 +7996,10 @@
     {
         "nickname": "prsv",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "Killix",
+        "asn": "AS201687"
     },
     {
         "nickname": "WMrelay1",
@@ -16984,6 +16992,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "privexnl1exit2",
+        "asn": "AS210083"
+    },
+    {
         "nickname": "TorNode05",
         "asn": "AS197540"
     },
@@ -21287,6 +21299,10 @@
         "asn": "AS9416"
     },
     {
+        "nickname": "ZECESrelay02",
+        "asn": "AS206788"
+    },
+    {
         "nickname": "octavsly",
         "asn": "AS1136"
     },
@@ -23248,6 +23264,10 @@
         "asn": "AS199950"
     },
     {
+        "nickname": "Killix",
+        "asn": "AS201687"
+    },
+    {
         "nickname": "esg",
         "asn": "AS36849"
     },
@@ -23369,6 +23389,10 @@
     {
         "nickname": "lwp",
         "asn": "AS200651"
+    },
+    {
+        "nickname": "Killix",
+        "asn": "AS201687"
     },
     {
         "nickname": "eo184",
@@ -24141,6 +24165,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "Bismillah",
+        "asn": "AS8560"
+    },
+    {
         "nickname": "deadedSouth",
         "exit_address": [
             "5.255.118.218"
@@ -24859,6 +24887,10 @@
     {
         "nickname": "theTorDoor",
         "asn": "AS11878"
+    },
+    {
+        "nickname": "Killix",
+        "asn": "AS201687"
     },
     {
         "nickname": "dannenberg",
@@ -40802,6 +40834,10 @@
         "asn": "AS3215"
     },
     {
+        "nickname": "Killix",
+        "asn": "AS201687"
+    },
+    {
         "nickname": "schafgarbe",
         "exit_address": [
             "109.70.100.15"
@@ -46088,10 +46124,6 @@
             "192.42.116.12"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "masterofdisaster2",
-        "asn": "AS203446"
     },
     {
         "nickname": "TriplebitExitPL20A",
