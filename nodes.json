@@ -10470,6 +10470,10 @@
         "asn": "AS62744"
     },
     {
+        "nickname": "GCRelay",
+        "asn": "AS3269"
+    },
+    {
         "nickname": "cudast02",
         "asn": "AS60404"
     },
@@ -10986,10 +10990,6 @@
     {
         "nickname": "legalPrivacy5a8a",
         "asn": "AS701"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS3209"
     },
     {
         "nickname": "aphroditeRelay2",
@@ -42454,9 +42454,6 @@
     },
     {
         "nickname": "0pt1mUsN3t",
-        "exit_address": [
-            "46.165.194.73"
-        ],
         "asn": "AS28753"
     },
     {
@@ -43713,7 +43710,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
