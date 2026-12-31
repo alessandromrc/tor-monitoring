@@ -12666,6 +12666,10 @@
         "asn": "AS36849"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS15557"
+    },
+    {
         "nickname": "arctor",
         "asn": "AS63949"
     },
@@ -25847,8 +25851,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.247",
-            "198.167.206.248"
+            "198.167.206.247"
         ],
         "asn": "AS39287"
     },
@@ -29868,6 +29871,10 @@
     {
         "nickname": "TaushetDir1",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "Name",
+        "asn": "AS26832"
     },
     {
         "nickname": "F3Netze",
@@ -50290,9 +50297,6 @@
     },
     {
         "nickname": "MoksedurRahman",
-        "exit_address": [
-            "103.166.187.253"
-        ],
         "asn": "AS137967"
     },
     {
