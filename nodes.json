@@ -15322,6 +15322,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS62468"
+    },
+    {
         "nickname": "Zensursula",
         "asn": "AS16276"
     },
@@ -17947,6 +17951,10 @@
     {
         "nickname": "mimira14",
         "asn": "AS211507"
+    },
+    {
+        "nickname": "RpiRelay",
+        "asn": "AS5607"
     },
     {
         "nickname": "young",
@@ -41635,9 +41643,6 @@
     },
     {
         "nickname": "LocalenbyITExit",
-        "exit_address": [
-            "172.232.209.254"
-        ],
         "asn": "AS63949"
     },
     {
@@ -48064,7 +48069,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
