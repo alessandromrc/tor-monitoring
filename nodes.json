@@ -7065,10 +7065,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "RandomHelperRelay",
-        "asn": "AS33363"
-    },
-    {
         "nickname": "NTH15R3",
         "exit_address": [
             "192.42.116.15"
@@ -36646,6 +36642,10 @@
         "asn": "AS16276"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS4766"
+    },
+    {
         "nickname": "Aster5E9636AB41",
         "asn": "AS215311"
     },
@@ -38704,10 +38704,6 @@
             "185.220.101.137"
         ],
         "asn": "AS60729"
-    },
-    {
-        "nickname": "OakCottage",
-        "asn": "AS3301"
     },
     {
         "nickname": "CandleInTheDark",
