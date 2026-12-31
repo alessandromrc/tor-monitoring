@@ -16977,6 +16977,9 @@
     },
     {
         "nickname": "privexnl1exit2",
+        "exit_address": [
+            "185.130.47.58"
+        ],
         "asn": "AS210083"
     },
     {
@@ -46003,10 +46006,6 @@
     {
         "nickname": "kittybrand",
         "asn": "AS11232"
-    },
-    {
-        "nickname": "FlashPuma",
-        "asn": "AS208226"
     },
     {
         "nickname": "1blu3DEicebeer04",
