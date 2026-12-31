@@ -3173,6 +3173,9 @@
     },
     {
         "nickname": "Hermes",
+        "exit_address": [
+            "104.244.72.115"
+        ],
         "asn": "AS53667"
     },
     {
@@ -10255,10 +10258,6 @@
     {
         "nickname": "relayon1138",
         "asn": "AS60729"
-    },
-    {
-        "nickname": "DockerTorRelay",
-        "asn": "AS47583"
     },
     {
         "nickname": "Cypherpunk",
@@ -23491,10 +23490,6 @@
     {
         "nickname": "Caramelo",
         "asn": "AS136258"
-    },
-    {
-        "nickname": "WragingRelay",
-        "asn": "AS24940"
     },
     {
         "nickname": "magic848relay",
@@ -43710,7 +43705,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
@@ -44224,6 +44219,9 @@
     },
     {
         "nickname": "Baremo49",
+        "exit_address": [
+            "109.205.187.9"
+        ],
         "asn": "AS213373"
     },
     {
@@ -48065,7 +48063,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
