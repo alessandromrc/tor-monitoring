@@ -19794,6 +19794,10 @@
         "asn": "AS40994"
     },
     {
+        "nickname": "Unnamed",
+        "asn": "AS6206"
+    },
+    {
         "nickname": "artikel10ber17",
         "exit_address": [
             "185.220.101.5"
@@ -19849,6 +19853,9 @@
     },
     {
         "nickname": "america",
+        "exit_address": [
+            "79.99.78.99"
+        ],
         "asn": "AS212336"
     },
     {
@@ -24573,6 +24580,9 @@
     },
     {
         "nickname": "hazardbrain",
+        "exit_address": [
+            "212.86.121.139"
+        ],
         "asn": "AS43641"
     },
     {
