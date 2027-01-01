@@ -6436,6 +6436,10 @@
         "asn": "AS207992"
     },
     {
+        "nickname": "tspxrc1",
+        "asn": "AS9009"
+    },
+    {
         "nickname": "Quetzalcoatl",
         "exit_address": [
             "188.68.41.191"
@@ -38256,6 +38260,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.22"
+        ],
         "asn": "AS27284"
     },
     {
@@ -45270,9 +45277,6 @@
     },
     {
         "nickname": "TorExitRelay",
-        "exit_address": [
-            "216.203.20.50"
-        ],
         "asn": "AS399629"
     },
     {
@@ -47168,6 +47172,9 @@
     },
     {
         "nickname": "artikel5ev42",
+        "exit_address": [
+            "188.68.36.28"
+        ],
         "asn": "AS197540"
     },
     {
