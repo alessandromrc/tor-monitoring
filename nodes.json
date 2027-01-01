@@ -7332,6 +7332,10 @@
         "asn": "AS198093"
     },
     {
+        "nickname": "bookofthings",
+        "asn": "AS7922"
+    },
+    {
         "nickname": "artikel10ber71",
         "exit_address": [
             "185.220.101.18"
@@ -26100,8 +26104,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.182",
-            "198.167.206.247"
+            "198.167.206.182"
         ],
         "asn": "AS39287"
     },
@@ -34182,10 +34185,6 @@
     {
         "nickname": "oldInJoke",
         "asn": "AS2586"
-    },
-    {
-        "nickname": "Unnamed",
-        "asn": "AS5410"
     },
     {
         "nickname": "securenet208",
@@ -50711,6 +50710,9 @@
     },
     {
         "nickname": "MoksedurRahman",
+        "exit_address": [
+            "103.166.187.253"
+        ],
         "asn": "AS137967"
     },
     {
