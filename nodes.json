@@ -18127,7 +18127,7 @@
         "asn": "AS211507"
     },
     {
-        "nickname": "RpiRelay",
+        "nickname": "rpirelay",
         "asn": "AS5607"
     },
     {
@@ -18242,10 +18242,6 @@
             "192.42.116.56"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "oskan",
-        "asn": "AS3215"
     },
     {
         "nickname": "sarkodie",
@@ -22234,6 +22230,10 @@
             "185.220.101.22"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "murmelNet",
+        "asn": "AS3320"
     },
     {
         "nickname": "Relay",
@@ -31087,6 +31087,9 @@
     },
     {
         "nickname": "nonameRelay",
+        "exit_address": [
+            "82.153.138.184"
+        ],
         "asn": "AS215659"
     },
     {
@@ -38185,6 +38188,9 @@
     },
     {
         "nickname": "japan",
+        "exit_address": [
+            "141.11.139.101"
+        ],
         "asn": "AS212336"
     },
     {
@@ -41016,6 +41022,10 @@
     {
         "nickname": "paxtonvps01b",
         "asn": "AS16276"
+    },
+    {
+        "nickname": "DevNicolasRelay",
+        "asn": "AS3215"
     },
     {
         "nickname": "Quintex521",
@@ -44080,7 +44090,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS18881"
+        "asn": "AS28573"
     },
     {
         "nickname": "skzeblNbg",
