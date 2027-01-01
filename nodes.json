@@ -5181,6 +5181,10 @@
         "asn": "AS40676"
     },
     {
+        "nickname": "rpirelay",
+        "asn": "AS5607"
+    },
+    {
         "nickname": "tornode0",
         "asn": "AS11427"
     },
@@ -26104,7 +26108,8 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.182"
+            "198.167.206.182",
+            "198.167.206.200"
         ],
         "asn": "AS39287"
     },
@@ -39041,6 +39046,10 @@
             "185.220.101.137"
         ],
         "asn": "AS60729"
+    },
+    {
+        "nickname": "OakCottage",
+        "asn": "AS3301"
     },
     {
         "nickname": "CandleInTheDark",
