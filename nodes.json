@@ -680,6 +680,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "23.134.76.164"
+        ],
         "asn": "AS27284"
     },
     {
@@ -1344,6 +1347,9 @@
     },
     {
         "nickname": "Delphos",
+        "exit_address": [
+            "23.137.255.85"
+        ],
         "asn": "AS40663"
     },
     {
@@ -3517,6 +3523,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.213"
+        ],
         "asn": "AS27284"
     },
     {
@@ -4829,6 +4838,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.214"
+        ],
         "asn": "AS27284"
     },
     {
@@ -9846,6 +9858,9 @@
     },
     {
         "nickname": "wippvannwinkle",
+        "exit_address": [
+            "194.53.137.102"
+        ],
         "asn": "AS9009"
     },
     {
@@ -14314,6 +14329,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.213"
+        ],
         "asn": "AS27284"
     },
     {
@@ -14610,6 +14628,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.22"
+        ],
         "asn": "AS27284"
     },
     {
@@ -14748,6 +14769,9 @@
     },
     {
         "nickname": "jkimnot1",
+        "exit_address": [
+            "179.43.133.50"
+        ],
         "asn": "AS51852"
     },
     {
@@ -18840,6 +18864,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "23.134.76.164"
+        ],
         "asn": "AS27284"
     },
     {
@@ -20593,6 +20620,10 @@
     {
         "nickname": "leroybrown",
         "asn": "AS28753"
+    },
+    {
+        "nickname": "Matrixmtts19970",
+        "asn": "AS63949"
     },
     {
         "nickname": "CrewPupAndJoe",
@@ -22644,6 +22675,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.40"
+        ],
         "asn": "AS27284"
     },
     {
@@ -23968,6 +24002,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.214"
+        ],
         "asn": "AS27284"
     },
     {
@@ -25809,6 +25846,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "23.134.76.164"
+        ],
         "asn": "AS27284"
     },
     {
@@ -26046,6 +26086,7 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
+            "198.167.206.182",
             "198.167.206.247"
         ],
         "asn": "AS39287"
@@ -27161,6 +27202,9 @@
     },
     {
         "nickname": "e2bfe70cc1",
+        "exit_address": [
+            "185.186.76.110"
+        ],
         "asn": "AS136258"
     },
     {
@@ -28486,6 +28530,9 @@
     },
     {
         "nickname": "RunningOnFumes1",
+        "exit_address": [
+            "104.244.75.74"
+        ],
         "asn": "AS53667"
     },
     {
@@ -34050,6 +34097,10 @@
         "asn": "AS213873"
     },
     {
+        "nickname": "QuietLantern2",
+        "asn": "AS30600"
+    },
+    {
         "nickname": "idideditheconfig345",
         "asn": "AS12876"
     },
@@ -34959,6 +35010,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.22"
+        ],
         "asn": "AS27284"
     },
     {
@@ -35334,6 +35388,9 @@
     },
     {
         "nickname": "TangoNode",
+        "exit_address": [
+            "151.245.121.17"
+        ],
         "asn": "AS399486"
     },
     {
@@ -35620,6 +35677,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.214"
+        ],
         "asn": "AS27284"
     },
     {
@@ -37970,6 +38030,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.40"
+        ],
         "asn": "AS27284"
     },
     {
@@ -38174,6 +38237,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "23.134.76.164"
+        ],
         "asn": "AS27284"
     },
     {
@@ -43182,6 +43248,9 @@
     },
     {
         "nickname": "ProjectPrivacyX1",
+        "exit_address": [
+            "67.219.109.141"
+        ],
         "asn": "AS20473"
     },
     {
@@ -43815,6 +43884,10 @@
     {
         "nickname": "porthill",
         "asn": "AS24940"
+    },
+    {
+        "nickname": "DesertConnecTor",
+        "asn": "AS50811"
     },
     {
         "nickname": "cujo",
@@ -46816,6 +46889,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.22"
+        ],
         "asn": "AS27284"
     },
     {
@@ -46950,6 +47026,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.214"
+        ],
         "asn": "AS27284"
     },
     {
@@ -47887,6 +47966,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.40"
+        ],
         "asn": "AS27284"
     },
     {
@@ -48452,6 +48534,9 @@
     },
     {
         "nickname": "MoorishArt",
+        "exit_address": [
+            "194.53.137.42"
+        ],
         "asn": "AS9009"
     },
     {
@@ -48482,6 +48567,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.213"
+        ],
         "asn": "AS27284"
     },
     {
@@ -49338,6 +49426,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.235.40"
+        ],
         "asn": "AS27284"
     },
     {
@@ -50440,6 +50531,9 @@
     },
     {
         "nickname": "ProbablyVPNcomE01",
+        "exit_address": [
+            "5.255.118.36"
+        ],
         "asn": "AS60404"
     },
     {
@@ -50733,6 +50827,9 @@
     },
     {
         "nickname": "prsv",
+        "exit_address": [
+            "147.90.234.213"
+        ],
         "asn": "AS27284"
     },
     {
