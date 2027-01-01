@@ -3764,9 +3764,6 @@
     },
     {
         "nickname": "ADLRelay",
-        "exit_address": [
-            "101.185.64.3"
-        ],
         "asn": "AS1221"
     },
     {
@@ -10260,6 +10257,10 @@
         "asn": "AS52048"
     },
     {
+        "nickname": "glen",
+        "asn": "AS62370"
+    },
+    {
         "nickname": "grafh",
         "asn": "AS36849"
     },
@@ -11544,6 +11545,10 @@
     {
         "nickname": "dendemann",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "paloma",
+        "asn": "AS20473"
     },
     {
         "nickname": "Runaz4",
@@ -18955,6 +18960,10 @@
             "62.83.158.107"
         ],
         "asn": "AS197540"
+    },
+    {
+        "nickname": "giada",
+        "asn": "AS20473"
     },
     {
         "nickname": "TheMadHackerNodeV3",
@@ -39514,6 +39523,10 @@
         "asn": "AS5617"
     },
     {
+        "nickname": "driftwood",
+        "asn": "AS62370"
+    },
+    {
         "nickname": "sorgerecht",
         "asn": "AS202448"
     },
@@ -43021,6 +43034,10 @@
     {
         "nickname": "stovegodcooks",
         "asn": "AS36849"
+    },
+    {
+        "nickname": "elder",
+        "asn": "AS20473"
     },
     {
         "nickname": "afterbeam",
@@ -48085,7 +48102,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS12400"
+        "asn": "AS6810"
     },
     {
         "nickname": "opencommunity",
