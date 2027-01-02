@@ -5881,10 +5881,6 @@
         "asn": "AS206075"
     },
     {
-        "nickname": "duende",
-        "asn": "AS20473"
-    },
-    {
         "nickname": "blingdingding",
         "asn": "AS14956"
     },
@@ -18354,6 +18350,10 @@
             "204.8.96.78"
         ],
         "asn": "AS62744"
+    },
+    {
+        "nickname": "amren",
+        "asn": "AS30893"
     },
     {
         "nickname": "TriplebitMN5F",
@@ -38677,10 +38677,6 @@
         "asn": "AS13030"
     },
     {
-        "nickname": "cedar",
-        "asn": "AS20473"
-    },
-    {
         "nickname": "c037b3dc2eeb",
         "asn": "AS16276"
     },
@@ -43476,6 +43472,9 @@
     },
     {
         "nickname": "0pt1mUsN3t",
+        "exit_address": [
+            "46.165.194.73"
+        ],
         "asn": "AS28753"
     },
     {
@@ -45200,10 +45199,6 @@
             "192.42.116.116"
         ],
         "asn": "AS215125"
-    },
-    {
-        "nickname": "lykke",
-        "asn": "AS20473"
     },
     {
         "nickname": "prsv",
