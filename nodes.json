@@ -10811,7 +10811,8 @@
     {
         "nickname": "DecptBRExit2",
         "exit_address": [
-            "148.227.86.67"
+            "148.227.86.67",
+            "216.234.209.66"
         ],
         "asn": "AS14061"
     },
@@ -24408,6 +24409,10 @@
     {
         "nickname": "iamtor",
         "asn": "AS60404"
+    },
+    {
+        "nickname": "neubeu",
+        "asn": "AS12322"
     },
     {
         "nickname": "Quintex45",
@@ -38323,6 +38328,10 @@
         "asn": "AS215125"
     },
     {
+        "nickname": "myrelay01",
+        "asn": "AS7552"
+    },
+    {
         "nickname": "Dirtyhippy",
         "asn": "AS50673"
     },
@@ -50568,6 +50577,10 @@
     {
         "nickname": "BC3",
         "asn": "AS25653"
+    },
+    {
+        "nickname": "myrelay02",
+        "asn": "AS3800"
     },
     {
         "nickname": "GuilelNode",
