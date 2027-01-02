@@ -26305,6 +26305,10 @@
         "asn": "AS3462"
     },
     {
+        "nickname": "HKBridgePHBEZ",
+        "asn": "AS401701"
+    },
+    {
         "nickname": "UnredactedZatko",
         "exit_address": [
             "23.191.200.67"
@@ -26487,7 +26491,6 @@
     {
         "nickname": "europeantgah",
         "exit_address": [
-            "198.167.206.182",
             "198.167.206.200"
         ],
         "asn": "AS39287"
@@ -50826,6 +50829,10 @@
     {
         "nickname": "6391290208",
         "asn": "AS214677"
+    },
+    {
+        "nickname": "qcyrelay",
+        "asn": "AS137899"
     },
     {
         "nickname": "relayon0188",
