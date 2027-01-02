@@ -9567,10 +9567,6 @@
         "asn": "AS62744"
     },
     {
-        "nickname": "HjelmEnterprises07",
-        "asn": "AS199950"
-    },
-    {
         "nickname": "NTH49R3",
         "exit_address": [
             "192.42.116.49"
@@ -10811,7 +10807,6 @@
     {
         "nickname": "DecptBRExit2",
         "exit_address": [
-            "148.227.86.67",
             "216.234.209.66"
         ],
         "asn": "AS14061"
@@ -15344,10 +15339,6 @@
     {
         "nickname": "drake",
         "asn": "AS36849"
-    },
-    {
-        "nickname": "HjelmEnterprises05",
-        "asn": "AS199950"
     },
     {
         "nickname": "magixff07",
@@ -25734,10 +25725,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "HjelmEnterprises08",
-        "asn": "AS199950"
-    },
-    {
         "nickname": "NTH127R1",
         "asn": "AS215125"
     },
@@ -30869,6 +30856,10 @@
             "192.42.116.111"
         ],
         "asn": "AS215125"
+    },
+    {
+        "nickname": "TestMiddle99",
+        "asn": "AS399077"
     },
     {
         "nickname": "DerTeufel",
@@ -42484,6 +42475,10 @@
     {
         "nickname": "DavidRomanul",
         "asn": "AS8708"
+    },
+    {
+        "nickname": "TestVuln99",
+        "asn": "AS399077"
     },
     {
         "nickname": "ClaireSG",
