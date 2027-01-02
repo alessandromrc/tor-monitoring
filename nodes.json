@@ -18345,6 +18345,9 @@
     },
     {
         "nickname": "amren",
+        "exit_address": [
+            "31.22.91.57"
+        ],
         "asn": "AS30893"
     },
     {
@@ -29790,10 +29793,6 @@
         "asn": "AS218877"
     },
     {
-        "nickname": "NaiLong",
-        "asn": "AS36352"
-    },
-    {
         "nickname": "mchammer",
         "asn": "AS36849"
     },
@@ -41174,10 +41173,6 @@
         "asn": "AS36849"
     },
     {
-        "nickname": "Unnamed",
-        "asn": "AS395904"
-    },
-    {
         "nickname": "r0cket03i4",
         "exit_address": [
             "45.84.107.76"
@@ -44742,7 +44737,7 @@
     },
     {
         "nickname": "HikariL1",
-        "asn": "AS28573"
+        "asn": "AS18881"
     },
     {
         "nickname": "skzeblNbg",
@@ -49224,7 +49219,7 @@
     },
     {
         "nickname": "archandnixbtw",
-        "asn": "AS6810"
+        "asn": "AS12400"
     },
     {
         "nickname": "opencommunity",
